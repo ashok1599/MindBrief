@@ -13,6 +13,8 @@ enum BriefEdition {
 
 /// Categories for DailyPulse 5-minute smart briefs.
 enum BriefCategory {
+  india('India'),
+  leadership('Leadership'),
   techAi('Tech/AI'),
   markets('Markets'),
   science('Science'),
@@ -150,6 +152,8 @@ class BriefReel {
 /// Visual gradient fallback per publisher when offline or in tests.
 const Map<String, List<Color>> sourceGradients = {
   'Reuters': [Color(0xFF431407), Color(0xFF09090B)],
+  'Mint': [Color(0xFF7C2D12), Color(0xFF09090B)],
+  'First Round': [Color(0xFF1E3A8A), Color(0xFF09090B)],
   'Hacker News': [Color(0xFF7C2D12), Color(0xFF09090B)],
   'Podcasts': [Color(0xFF581C87), Color(0xFF09090B)],
   'Wikipedia': [Color(0xFF1E293B), Color(0xFF09090B)],

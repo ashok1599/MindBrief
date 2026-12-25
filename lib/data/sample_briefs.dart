@@ -4,6 +4,8 @@ import 'package:bitewise/models/brief_reel.dart';
 /// Default publisher toggles; Declassified Archives is opt-in by default.
 const Map<String, bool> defaultBriefSources = {
   'Reuters': true,
+  'Mint': true,
+  'First Round': true,
   'Hacker News': true,
   'Podcasts': true,
   'Wikipedia': true,
@@ -19,6 +21,137 @@ const List<BriefReel> starterBriefReels = [
 ];
 
 const List<BriefReel> _coreBriefReels = [
+  // INDIA & LEADERSHIP PROMINENT STARTERS (MORNING)
+  BriefReel(
+    id: 'in-dpi-global-2026',
+    edition: BriefEdition.morning,
+    category: BriefCategory.india,
+    source: 'Mint',
+    pubDate: 'Dec 26, 2026',
+    relatedModelId: 'mm-compounding-flywheel',
+    intuitionHook: IntuitionHook(
+      prompt: 'Quick guess: how many countries are adopting UPI-style rails?',
+      options: ['3 countries', '10+ countries', '25+ countries'],
+      correctIndex: 1,
+    ),
+    title: 'India’s Digital Public Infrastructure Is Scaling Across 10+ Nations',
+    hook: 'UPI, ONDC, and account-aggregator rails are turning into India’s highest-leverage tech export.',
+    takeaways: [
+      'Instant cross-border QR payments lower remittance fees for diaspora & travelers.',
+      'Open protocols let startups innovate without rebuilding banking settlement rails.',
+      'Formalized digital cashflow data unlocks credit for millions of small merchants.',
+    ],
+    whyItMatters:
+        'For Indian builders and investors, open public rails expand the addressable market for every fintech and SaaS product.',
+    sourceUrl: 'https://www.livemint.com/industry/banking',
+    imageUrl:
+        'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'Why do open digital public rails accelerate startup innovation in India?',
+      options: [
+        'Startups build on shared standards instead of rebuilding core rails',
+        'They require single-bank exclusivity',
+        'They increase merchant settlement fees',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Shared open protocols lower entry barriers and let teams focus on customer value.',
+    ),
+  ),
+  BriefReel(
+    id: 'lead-context-not-control',
+    edition: BriefEdition.morning,
+    category: BriefCategory.leadership,
+    source: 'First Round',
+    pubDate: 'Dec 26, 2026',
+    relatedModelId: 'mm-second-order',
+    title: 'Great Leaders Delegate Context, Not Just Tasks',
+    hook: 'Why micromanagement slows teams down—and how crisp guardrails unlock high-speed ownership.',
+    takeaways: [
+      'State the outcome, constraints, and "why"—let the owner design the "how".',
+      'Shared context eliminates 80% of back-and-forth Slack escalations.',
+      'Review decisions via post-mortems, not pre-approval bottlenecks.',
+    ],
+    whyItMatters:
+        'As teams scale past 10 people, leadership leverage shifts from personal output to decision quality across the org.',
+    sourceUrl: 'https://review.firstround.com/',
+    imageUrl:
+        'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What replaces micromanagement in high-trust, fast-moving teams?',
+      options: [
+        'Delegating full context, constraints, and clear outcomes',
+        'Adding daily status approval meetings',
+        'Keeping strategy secret from execution owners',
+      ],
+      correctIndex: 0,
+      explanation:
+          'When owners understand the goal and constraints, they make fast, aligned calls independently.',
+    ),
+  ),
+  BriefReel(
+    id: 'in-mfg-corridor-2026',
+    edition: BriefEdition.evening,
+    category: BriefCategory.india,
+    source: 'Mint',
+    pubDate: 'Dec 26, 2026',
+    relatedModelId: 'mm-switching-costs',
+    title: 'India’s Electronics & Precision Export Share Hits New Highs',
+    hook: 'Component localization and PLI-backed corridors are shifting global OEM supply chains toward India.',
+    takeaways: [
+      'Smartphone and precision sub-assembly exports are outpacing legacy sectors.',
+      'Localizing tier-2 suppliers cuts import lead times and working-capital drag.',
+      'Skilled engineering talent gives India an edge in R&D-heavy manufacturing.',
+    ],
+    whyItMatters:
+        'Long-term compounding in Indian equities increasingly favors firms owning proprietary tooling and export-grade quality.',
+    sourceUrl: 'https://www.livemint.com/companies',
+    imageUrl:
+        'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What gives Indian precision manufacturers stronger margin durability?',
+      options: [
+        'Owning localized components, tooling, and R&D',
+        'Purely importing final kits without local value-add',
+        'Short-term seasonal discounting',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Higher domestic value-add and proprietary tooling create stronger customer stickiness.',
+    ),
+  ),
+  BriefReel(
+    id: 'lead-1on1-coaching',
+    edition: BriefEdition.evening,
+    category: BriefCategory.leadership,
+    source: 'First Round',
+    pubDate: 'Dec 26, 2026',
+    relatedModelId: 'mm-echo-clarify',
+    title: 'Turn 1-on-1s From Status Updates Into Coaching Moments',
+    hook: 'If your 1-on-1s are just project checklists, you are missing the highest-leverage 30 minutes of the week.',
+    takeaways: [
+      'Move routine status updates to async written docs before the meeting.',
+      'Ask: "Where are you stuck?" and "What decision feels ambiguous right now?"',
+      'End with one clear next experiment rather than vague advice.',
+    ],
+    whyItMatters:
+        'Great managers multiply retention and growth by unblocking people—not reading status trackers aloud.',
+    sourceUrl: 'https://review.firstround.com/',
+    imageUrl:
+        'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What should replace status updates during a 1-on-1?',
+      options: [
+        'Unblocking tough decisions, feedback, and career coaching',
+        'Reading Jira tickets line by line',
+        'Canceling all async written updates',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Async updates free live 1-on-1 time for high-trust coaching and alignment.',
+    ),
+  ),
+
   // MORNING EDITION (6 reels)
   BriefReel(
     id: 'm-ai-edge-2026',

@@ -23,6 +23,8 @@ from typing import Any
 
 USER_AGENT = "DailyPulseFeedBot/1.0 (+https://github.com/dailypulse)"
 DEFAULT_IMAGES = {
+    "India": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
+    "Leadership": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
     "Tech/AI": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
     "Markets": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80",
     "Science": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
@@ -91,6 +93,105 @@ def fetch_text(url: str) -> str | None:
             return resp.read().decode("utf-8")
     except Exception:
         return None
+
+
+def build_india_reels(today_label: str) -> list[dict[str, Any]]:
+    feeds = [
+        ("Mint", "https://www.livemint.com/rss/news"),
+        ("Mint", "https://economictimes.indiatimes.com/rssfeedstopstories.cms"),
+    ]
+    reels: list[dict[str, Any]] = []
+    for source_name, url in feeds:
+        raw_xml = fetch_text(url)
+        if not raw_xml:
+            continue
+        try:
+            root = ET.fromstring(raw_xml)
+            for idx, item in enumerate(root.findall(".//item")[:2]):
+                title = clean_html(item.findtext("title") or "")
+                link = (item.findtext("link") or "").strip()
+                desc = clean_html(item.findtext("description") or "")
+                if not title or not link:
+                    continue
+                reels.append({
+                    "id": f"in-{idx}-{dt.datetime.now(dt.timezone.utc):%Y%m%d}-{len(reels)}",
+                    "edition": "morning",
+                    "category": "India",
+                    "source": source_name,
+                    "pubDate": today_label,
+                    "title": title[:110],
+                    "hook": desc[:190] + ("..." if len(desc) > 190 else ""),
+                    "takeaways": [
+                        desc[:140] if desc else "Key Indian market & policy development.",
+                        "Relevant to Indian builders, operators, and investors.",
+                        "Tap Read Original below for full coverage.",
+                    ],
+                    "whyItMatters": "Tracking India-specific policy, infra, and capital shifts early compounds decision quality.",
+                    "sourceUrl": link,
+                    "imageUrl": DEFAULT_IMAGES["India"],
+                    "relatedModelId": match_mental_model(title, desc, "India"),
+                    "quiz": {
+                        "question": "Why track local policy & infrastructure shifts alongside global tech news?",
+                        "options": [
+                            "Local rails and policy create asymmetric domestic opportunities",
+                            "Global trends apply identically everywhere",
+                            "Local execution constraints rarely matter",
+                        ],
+                        "correctIndex": 0,
+                        "explanation": "Domestic policy and digital rails directly shape unit economics and distribution.",
+                    },
+                })
+        except Exception:
+            continue
+        if len(reels) >= 3:
+            break
+    return reels
+
+
+def build_leadership_reels(today_label: str) -> list[dict[str, Any]]:
+    raw_xml = fetch_text("https://review.firstround.com/feed.xml")
+    if not raw_xml:
+        return []
+    reels: list[dict[str, Any]] = []
+    try:
+        root = ET.fromstring(raw_xml)
+        for idx, item in enumerate(root.findall(".//item")[:2]):
+            title = clean_html(item.findtext("title") or "")
+            link = (item.findtext("link") or "").strip()
+            desc = clean_html(item.findtext("description") or "")
+            if not title or not link:
+                continue
+            reels.append({
+                "id": f"lead-{idx}-{dt.datetime.now(dt.timezone.utc):%Y%m%d}",
+                "edition": "morning" if idx == 0 else "evening",
+                "category": "Leadership",
+                "source": "First Round",
+                "pubDate": today_label,
+                "title": title[:110],
+                "hook": desc[:190] + ("..." if len(desc) > 190 else ""),
+                "takeaways": [
+                    desc[:140] if desc else "Practical leadership & team operating playbook.",
+                    "Grounded in real founder and executive lessons.",
+                    "Pair with a mental model to apply in your next 1-on-1.",
+                ],
+                "whyItMatters": "Execution bottlenecks are usually clarity and leadership habits—not raw effort.",
+                "sourceUrl": link,
+                "imageUrl": DEFAULT_IMAGES["Leadership"],
+                "relatedModelId": match_mental_model(title, desc, "Leadership"),
+                "quiz": {
+                    "question": "What turns leadership articles into real team leverage?",
+                    "options": [
+                        "Applying one concrete habit in your next 1-on-1 or review",
+                        "Reading without changing team rituals",
+                        "Adding more status meetings",
+                    ],
+                    "correctIndex": 0,
+                    "explanation": "Small ritual changes compound across every person on the team.",
+                },
+            })
+    except Exception:
+        return []
+    return reels
 
 
 def build_hn_reels(today_label: str) -> list[dict[str, Any]]:
@@ -318,7 +419,9 @@ def main() -> None:
     now = dt.datetime.now(dt.timezone.utc)
     today_label = now.strftime("%b %d, %Y")
     reels = (
-        build_hn_reels(today_label)
+        build_india_reels(today_label)
+        + build_leadership_reels(today_label)
+        + build_hn_reels(today_label)
         + build_podcast_reels(today_label)
         + build_wikipedia_reels(now, today_label)
         + build_arxiv_reels(today_label)

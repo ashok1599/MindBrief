@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:bitewise/screens/home_screen.dart';
+import 'package:bitewise/screens/splash_screen.dart';
 import 'package:bitewise/state/learning_state.dart';
 
 void main() {
@@ -8,9 +9,14 @@ void main() {
 
 /// Root widget for the BiteWise micro-learning application.
 class BiteWiseApp extends StatefulWidget {
-  const BiteWiseApp({super.key, this.loadNetworkImages = true});
+  const BiteWiseApp({
+    super.key,
+    this.loadNetworkImages = true,
+    this.showSplash = true,
+  });
 
   final bool loadNetworkImages;
+  final bool showSplash;
 
   @override
   State<BiteWiseApp> createState() => _BiteWiseAppState();
@@ -18,6 +24,7 @@ class BiteWiseApp extends StatefulWidget {
 
 class _BiteWiseAppState extends State<BiteWiseApp> {
   final LearningState _learningState = LearningState();
+  late bool _showingSplash = widget.showSplash;
 
   @override
   void initState() {
@@ -72,9 +79,19 @@ class _BiteWiseAppState extends State<BiteWiseApp> {
       themeMode: ThemeMode.dark,
       theme: buildTheme(Brightness.light),
       darkTheme: buildTheme(Brightness.dark),
-      home: HomeScreen(
-        state: _learningState,
-        loadNetworkImages: widget.loadNetworkImages,
+      home: AnimatedSwitcher(
+        duration: const Duration(milliseconds: 350),
+        child: _showingSplash
+            ? SplashScreen(
+                loadNetworkImages: widget.loadNetworkImages,
+                onComplete: () {
+                  if (mounted) setState(() => _showingSplash = false);
+                },
+              )
+            : HomeScreen(
+                state: _learningState,
+                loadNetworkImages: widget.loadNetworkImages,
+              ),
       ),
     );
   }

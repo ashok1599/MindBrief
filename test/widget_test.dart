@@ -12,21 +12,33 @@ void main() {
   testWidgets(
       'Briefs supports intuition check, Share sheet, Models tab, and Progress',
       (WidgetTester tester) async {
-    await tester.pumpWidget(const BiteWiseApp(loadNetworkImages: false));
+    await tester.pumpWidget(
+      const BiteWiseApp(loadNetworkImages: false, showSplash: false),
+    );
 
-    // Switch to Morning edition and verify first reel.
+    // Switch to Morning edition and verify prominent India brief.
     await tester.tap(find.text('Morning • 7 AM'));
     await tester.pumpAndSettle();
 
     expect(
-      find.text('Small Reasoning Models Are Replacing Cloud APIs on Phones'),
+      find.text('India’s Digital Public Infrastructure Is Scaling Across 10+ Nations'),
       findsOneWidget,
     );
 
     // Answer the Slide 1 Intuition Check (+10 XP).
-    await tester.tap(find.text('Under 3 GB'));
+    await tester.tap(find.text('10+ countries'));
     await tester.pumpAndSettle();
-    expect(find.text('Under 3 GB ✓'), findsOneWidget);
+    expect(find.text('10+ countries ✓'), findsOneWidget);
+
+    // Verify prominent Leadership chip filters directly to Leadership briefs.
+    await tester.tap(find.text('Leadership'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('Great Leaders Delegate Context, Not Just Tasks'),
+      findsOneWidget,
+    );
+    await tester.tap(find.text('All').first);
+    await tester.pumpAndSettle();
 
     // Open Share Insight Card sheet.
     await tester.tap(find.text('Share'));
@@ -75,12 +87,14 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('Topic Balance'), findsOneWidget);
-    expect(find.text('Tech/AI'), findsOneWidget);
+    expect(find.text('India'), findsOneWidget);
   });
 
   testWidgets('Saving a brief supports 1-line note and spaced review',
       (WidgetTester tester) async {
-    await tester.pumpWidget(const BiteWiseApp(loadNetworkImages: false));
+    await tester.pumpWidget(
+      const BiteWiseApp(loadNetworkImages: false, showSplash: false),
+    );
 
     // Save the current brief.
     await tester.tap(find.text('Save'));
@@ -122,5 +136,21 @@ void main() {
     await tester.tap(find.byIcon(Icons.headphones_rounded));
     await tester.pumpAndSettle();
     expect(find.textContaining('Commute Audio •'), findsOneWidget);
+  });
+
+  testWidgets('Animated splash screen transitions into MindBrief home',
+      (WidgetTester tester) async {
+    await tester.pumpWidget(const BiteWiseApp(loadNetworkImages: false));
+
+    expect(find.text('MindBrief'), findsOneWidget);
+    expect(
+      find.text('5-Min Smart Briefs · Interactive Mental Models'),
+      findsOneWidget,
+    );
+
+    await tester.pump(const Duration(milliseconds: 2300));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Morning • 7 AM'), findsOneWidget);
   });
 }

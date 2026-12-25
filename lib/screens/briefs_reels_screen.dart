@@ -312,6 +312,8 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
                           return _BriefReelCard(
                             key: ValueKey(reel.id),
                             reel: reel,
+                            reelNumber: index + 1,
+                            totalReels: reels.length,
                             relatedModel: relatedModel,
                             isSaved: widget.state.isBriefSaved(reel.id),
                             isQuizDone: widget.state.isBriefQuizDone(reel.id),
@@ -351,8 +353,11 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
                         bottom: false,
                         child: Padding(
                           padding: const EdgeInsets.fromLTRB(14, 12, 14, 8),
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Row(
+                                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
                               Flexible(
                                 child: _EditionSwitcher(
@@ -425,9 +430,42 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
                               ),
                             ],
                           ),
-                        ),
+                          const SizedBox(height: 8),
+                          SizedBox(
+                            height: 30,
+                            child: ListView(
+                              scrollDirection: Axis.horizontal,
+                              children: [
+                                _QuickTopicChip(
+                                  label: 'All',
+                                  selected:
+                                      widget.state.selectedBriefCategory == null,
+                                  onTap: () {
+                                    widget.state.selectBriefCategory(null);
+                                    _resetFeedPosition();
+                                  },
+                                ),
+                                for (final cat in BriefCategory.values.where(
+                                  (c) => c != BriefCategory.mentalModels,
+                                ))
+                                  _QuickTopicChip(
+                                    label: cat.label,
+                                    selected:
+                                        widget.state.selectedBriefCategory ==
+                                            cat,
+                                    onTap: () {
+                                      widget.state.selectBriefCategory(cat);
+                                      _resetFeedPosition();
+                                    },
+                                  ),
+                              ],
+                            ),
+                          ),
+                        ],
                       ),
                     ),
+                  ),
+                ),
 
                     if (_audioPlaying && reels.isNotEmpty)
                       Positioned(
@@ -555,6 +593,8 @@ class _BriefReelCard extends StatefulWidget {
   const _BriefReelCard({
     super.key,
     required this.reel,
+    required this.reelNumber,
+    required this.totalReels,
     required this.isSaved,
     required this.isQuizDone,
     required this.isReviewDue,
@@ -570,6 +610,8 @@ class _BriefReelCard extends StatefulWidget {
   });
 
   final BriefReel reel;
+  final int reelNumber;
+  final int totalReels;
   final BriefReel? relatedModel;
   final bool isSaved;
   final bool isQuizDone;
@@ -653,6 +695,32 @@ class _BriefReelCardState extends State<_BriefReelCard> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              // Clear Reel Counter + Swipe Guide
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 0, 72, 6),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Text(
+                      'Brief ${widget.reelNumber} of ${widget.totalReels}',
+                      style: TextStyle(
+                        color: Colors.white.withOpacity(0.6),
+                        fontSize: 11,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                    Text(
+                      'Swipe ↑ for next',
+                      style: TextStyle(
+                        color: Colors.white.withOpacity(0.55),
+                        fontSize: 11,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+
               // Interactive 3-Step Self-Paced Pills (Hook · Takeaways · Why)
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 0, 72, 12),
@@ -738,12 +806,14 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                   onPageChanged: (i) => setState(() => _slideIndex = i),
                   children: [
                     // Slide 1: Hook
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisAlignment: MainAxisAlignment.end,
-                        children: [
+                    Align(
+                      alignment: Alignment.bottomLeft,
+                      child: SingleChildScrollView(
+                        padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
                           Text(
                             widget.reel.category.label.toUpperCase(),
                             style: const TextStyle(
@@ -793,16 +863,19 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                               ),
                             ),
                         ],
+                        ),
                       ),
                     ),
 
                     // Slide 2: Key Takeaways
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisAlignment: MainAxisAlignment.end,
-                        children: [
+                    Align(
+                      alignment: Alignment.bottomLeft,
+                      child: SingleChildScrollView(
+                        padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
                           const Text(
                             'KEY TAKEAWAYS',
                             style: TextStyle(
@@ -840,16 +913,19 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                               ),
                             ),
                         ],
+                        ),
                       ),
                     ),
 
                     // Slide 3: Why It Matters + Quiz CTA
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisAlignment: MainAxisAlignment.end,
-                        children: [
+                    Align(
+                      alignment: Alignment.bottomLeft,
+                      child: SingleChildScrollView(
+                        padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
                           const Text(
                             'WHY IT MATTERS',
                             style: TextStyle(
@@ -922,6 +998,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                             ],
                           ),
                         ],
+                        ),
                       ),
                     ),
                   ],
@@ -933,14 +1010,27 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                 padding: const EdgeInsets.fromLTRB(20, 14, 72, 0),
                 child: GestureDetector(
                   onTap: widget.onOpenSource,
-                  child: Text(
-                    widget.reel.source == 'Podcasts'
-                        ? '🎙️ ${widget.reel.pubDate}  ↗'
-                        : '${widget.reel.source} • ${widget.reel.pubDate}  ↗',
-                    style: TextStyle(
-                      color: Colors.white.withOpacity(0.65),
-                      fontSize: 11.5,
-                      fontWeight: FontWeight.w500,
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 10,
+                      vertical: 4,
+                    ),
+                    decoration: BoxDecoration(
+                      color: Colors.white.withOpacity(0.1),
+                      borderRadius: BorderRadius.circular(999),
+                      border: Border.all(color: Colors.white24),
+                    ),
+                    child: Text(
+                      widget.reel.source == 'Podcasts'
+                          ? '🎙️ ${widget.reel.pubDate} • Listen ↗'
+                          : '${widget.reel.source} • ${widget.reel.pubDate} • Read Original ↗',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        color: Color(0xFFE4E4E7),
+                        fontSize: 11,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                   ),
                 ),
@@ -986,6 +1076,46 @@ class _BriefReelCardState extends State<_BriefReelCard> {
   }
 }
 
+class _QuickTopicChip extends StatelessWidget {
+  const _QuickTopicChip({
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.only(right: 6),
+      child: GestureDetector(
+        onTap: onTap,
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 5),
+          decoration: BoxDecoration(
+            color: selected ? Colors.white : Colors.black.withOpacity(0.55),
+            borderRadius: BorderRadius.circular(999),
+            border: Border.all(
+              color: selected ? Colors.white : Colors.white24,
+            ),
+          ),
+          child: Text(
+            label,
+            style: TextStyle(
+              color: selected ? Colors.black : const Color(0xFFE4E4E7),
+              fontSize: 11.5,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 class _BriefFallbackVisual extends StatelessWidget {
   const _BriefFallbackVisual({required this.category});
 
@@ -993,6 +1123,10 @@ class _BriefFallbackVisual extends StatelessWidget {
 
   IconData _iconFor(BriefCategory c) {
     switch (c) {
+      case BriefCategory.india:
+        return Icons.flag_rounded;
+      case BriefCategory.leadership:
+        return Icons.groups_rounded;
       case BriefCategory.techAi:
         return Icons.memory_rounded;
       case BriefCategory.markets:
