@@ -1,0 +1,126 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:bitewise/main.dart';
+
+void main() {
+  setUp(() {
+    SharedPreferences.setMockInitialValues({});
+  });
+
+  testWidgets(
+      'Briefs supports intuition check, Share sheet, Models tab, and Progress',
+      (WidgetTester tester) async {
+    await tester.pumpWidget(const BiteWiseApp(loadNetworkImages: false));
+
+    // Switch to Morning edition and verify first reel.
+    await tester.tap(find.text('Morning • 7 AM'));
+    await tester.pumpAndSettle();
+
+    expect(
+      find.text('Small Reasoning Models Are Replacing Cloud APIs on Phones'),
+      findsOneWidget,
+    );
+
+    // Answer the Slide 1 Intuition Check (+10 XP).
+    await tester.tap(find.text('Under 3 GB'));
+    await tester.pumpAndSettle();
+    expect(find.text('Under 3 GB ✓'), findsOneWidget);
+
+    // Open Share Insight Card sheet.
+    await tester.tap(find.text('Share'));
+    await tester.pumpAndSettle();
+    expect(find.text('SHARE INSIGHT CARD'), findsOneWidget);
+    await tester.tap(find.text('Close'));
+    await tester.pumpAndSettle();
+
+    // Switch to dedicated Models tab and master The Feynman Technique (+25 XP).
+    await tester.tap(find.text('Models'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('The Feynman Technique'), findsOneWidget);
+    await tester.tap(find.text('The Feynman Technique'));
+    await tester.pumpAndSettle();
+
+    // Jump to Quiz step in the full-screen ModelReaderScreen.
+    await tester.tap(find.text('Quiz'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('To reveal hidden gaps in your understanding'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Mastered! +25 XP earned.'), findsOneWidget);
+
+    await tester.ensureVisible(find.text('Done'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Done'));
+    await tester.pumpAndSettle();
+    expect(find.text('Mastered ✓'), findsOneWidget);
+
+    // Verify XP (10 intuition + 25 model = 35 XP), Rank, Streak Freeze, and Topic Balance.
+    await tester.tap(find.text('Progress'));
+    await tester.pumpAndSettle();
+    expect(find.text('Signal Spotter'), findsOneWidget);
+    expect(find.text('35 XP'), findsOneWidget);
+
+    await tester.ensureVisible(find.text('Activate'));
+    await tester.tap(find.text('Activate'));
+    await tester.pumpAndSettle();
+    expect(find.text('Streak Protected'), findsOneWidget);
+
+    await tester.scrollUntilVisible(
+      find.text('Topic Balance'),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Topic Balance'), findsOneWidget);
+    expect(find.text('Tech/AI'), findsOneWidget);
+  });
+
+  testWidgets('Saving a brief supports 1-line note and spaced review',
+      (WidgetTester tester) async {
+    await tester.pumpWidget(const BiteWiseApp(loadNetworkImages: false));
+
+    // Save the current brief.
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+
+    // Open Saved tab and add a 1-line note.
+    await tester.tap(find.text('Saved').last);
+    await tester.pumpAndSettle();
+    expect(find.text('No saved briefs yet'), findsNothing);
+
+    await tester.tap(find.byIcon(Icons.edit_note_rounded).first);
+    await tester.pumpAndSettle();
+    await tester.enterText(
+      find.byType(TextField),
+      'Apply active recall to my weekly reading',
+    );
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('Note: Apply active recall to my weekly reading'),
+      findsOneWidget,
+    );
+
+    // Trigger spaced repetition review from Progress tab (+35 XP badge).
+    await tester.tap(find.text('Progress'));
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(
+      find.text('Test Spaced Repetition Review (+35 XP)'),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Test Spaced Repetition Review (+35 XP)'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('🔄 Review Due • +35 XP'), findsOneWidget);
+
+    // Tap headphones button to open Commute Audio Brief bar.
+    await tester.tap(find.byIcon(Icons.headphones_rounded));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Commute Audio •'), findsOneWidget);
+  });
+}
