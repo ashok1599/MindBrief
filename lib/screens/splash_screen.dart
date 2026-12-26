@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:bitewise/widgets/mindbrief_logo.dart';
 
 /// Creative animated splash screen with real-life editorial photography.
 class SplashScreen extends StatefulWidget {
@@ -128,30 +129,7 @@ class _SplashScreenState extends State<SplashScreen>
                     opacity: _logoFade,
                     child: ScaleTransition(
                       scale: _logoScale,
-                      child: Container(
-                        width: 84,
-                        height: 84,
-                        decoration: BoxDecoration(
-                          color: const Color(0xFF14141B),
-                          borderRadius: BorderRadius.circular(24),
-                          border: Border.all(
-                            color: const Color(0xFFFBBF24).withOpacity(0.55),
-                            width: 1.5,
-                          ),
-                          boxShadow: [
-                            BoxShadow(
-                              color: const Color(0xFFFBBF24).withOpacity(0.25),
-                              blurRadius: 32,
-                              spreadRadius: 2,
-                            ),
-                          ],
-                        ),
-                        child: const Icon(
-                          Icons.bolt_rounded,
-                          color: Color(0xFFFBBF24),
-                          size: 46,
-                        ),
-                      ),
+                      child: const MindBriefLogo(size: 92),
                     ),
                   ),
                   const SizedBox(height: 22),

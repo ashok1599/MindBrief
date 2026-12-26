@@ -3,6 +3,7 @@ import 'package:bitewise/models/brief_reel.dart';
 import 'package:bitewise/screens/briefs_reels_screen.dart';
 import 'package:bitewise/screens/mental_models_screen.dart';
 import 'package:bitewise/state/learning_state.dart';
+import 'package:bitewise/widgets/mindbrief_logo.dart';
 
 /// Main hub for BiteWise with Briefs, Models, Saved, and Progress tabs.
 class HomeScreen extends StatefulWidget {
@@ -348,7 +349,7 @@ class _ProgressTab extends StatelessWidget {
           ),
           child: Row(
             children: [
-              const Icon(Icons.auto_awesome_rounded, color: Colors.white, size: 28),
+              const MindBriefLogo(size: 46),
               const SizedBox(width: 12),
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,

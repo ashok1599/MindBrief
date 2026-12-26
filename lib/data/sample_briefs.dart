@@ -1,3 +1,4 @@
+import 'package:bitewise/data/extra_briefs.dart';
 import 'package:bitewise/data/mental_models_extra.dart';
 import 'package:bitewise/models/brief_reel.dart';
 
@@ -17,6 +18,7 @@ const Map<String, bool> defaultBriefSources = {
 /// Curated Morning (7 AM) and Evening (6 PM) DailyPulse smart brief reels.
 const List<BriefReel> starterBriefReels = [
   ..._coreBriefReels,
+  ...extraTopicBriefs,
   ...extraMentalModels,
 ];
 

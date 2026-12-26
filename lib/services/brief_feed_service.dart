@@ -32,8 +32,11 @@ class BriefFeedService {
     }
   }
 
+  static const String defaultFeedUrl =
+      'https://raw.githubusercontent.com/ashok1599/MindBrief/main/web/daily-reels.json';
+
   static Future<BriefFeedPayload?> fetchDailyReels({
-    String url = '/daily-reels.json',
+    String url = defaultFeedUrl,
   }) async {
     final raw = await impl.fetchJsonText(url);
     if (raw == null || raw.isEmpty) return null;

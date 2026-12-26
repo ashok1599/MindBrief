@@ -50,6 +50,7 @@ class _BiteWiseAppState extends State<BiteWiseApp> {
       );
       return ThemeData(
         useMaterial3: true,
+        splashFactory: InkRipple.splashFactory,
         colorScheme: scheme,
         scaffoldBackgroundColor: isDark ? const Color(0xFF09090B) : null,
         appBarTheme: AppBarTheme(

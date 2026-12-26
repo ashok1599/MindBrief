@@ -173,10 +173,6 @@ class LearningState extends ChangeNotifier {
         _dailyGoalXp = data['dailyGoalXp'] as int? ?? _dailyGoalXp;
         _remindersEnabled = data['remindersEnabled'] as bool? ?? true;
 
-        final savedEd = data['briefEdition'] as String?;
-        if (savedEd == 'morning') _briefEdition = BriefEdition.morning;
-        if (savedEd == 'evening') _briefEdition = BriefEdition.evening;
-
         final completed = data['completedBriefIds'] as List<dynamic>? ?? const [];
         _completedBriefIds
           ..clear()
@@ -299,14 +295,15 @@ class LearningState extends ChangeNotifier {
 
   List<BriefReel> _mergeWithEvergreenModels(List<BriefReel> dailyReels) {
     final dailyIds = dailyReels.map((r) => r.id).toSet();
-    final evergreenModels = starterBriefReels.where(
-      (r) =>
-          r.category == BriefCategory.mentalModels && !dailyIds.contains(r.id),
+    final starterExtras = starterBriefReels.where(
+      (r) => !dailyIds.contains(r.id),
     );
-    return [...dailyReels, ...evergreenModels];
+    return [...dailyReels, ...starterExtras];
   }
 
-  Future<bool> syncDailyFeed({String url = '/daily-reels.json'}) async {
+  Future<bool> syncDailyFeed({
+    String url = BriefFeedService.defaultFeedUrl,
+  }) async {
     final payload = await BriefFeedService.fetchDailyReels(url: url);
     if (payload == null || payload.reels.isEmpty) return false;
     _briefs = _mergeWithEvergreenModels(payload.reels);
@@ -339,12 +336,11 @@ class LearningState extends ChangeNotifier {
   List<BriefReel> get filteredBriefs {
     final matching = _briefs.where((reel) {
       if (_briefSources[reel.source] == false) return false;
-      if (reel.edition != _briefEdition) return false;
-      if (_selectedBriefCategory != null &&
-          reel.category != _selectedBriefCategory) {
-        return false;
+      if (_selectedBriefCategory != null) {
+        return reel.category == _selectedBriefCategory;
       }
-      return true;
+      if (reel.category == BriefCategory.mentalModels) return false;
+      return reel.edition == _briefEdition;
     }).toList();
 
     // Surface spaced-repetition due reviews at the start of the feed.
