@@ -22,16 +22,64 @@ import xml.etree.ElementTree as ET
 from typing import Any
 
 USER_AGENT = "DailyPulseFeedBot/1.0 (+https://github.com/dailypulse)"
-DEFAULT_IMAGES = {
-    "India": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
-    "Leadership": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
-    "Tech/AI": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
-    "Markets": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80",
-    "Science": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
-    "History": "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
-    "World": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=80",
-    "Podcasts": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
+IMAGE_POOLS = {
+    "India": [
+        "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
+    ],
+    "Leadership": [
+        "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80",
+    ],
+    "Tech/AI": [
+        "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=80",
+    ],
+    "Markets": [
+        "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1080&q=80",
+    ],
+    "Science": [
+        "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1080&q=80",
+    ],
+    "History": [
+        "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1080&q=80",
+    ],
+    "World": [
+        "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1080&q=80",
+    ],
+    "Podcasts": [
+        "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
+        "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1080&q=80",
+    ],
 }
+
+
+def pick_image(category: str, index: int, item: ET.Element | None = None) -> str:
+    if item is not None:
+        for elem in item.iter():
+            tag = elem.tag.lower()
+            if tag.endswith("content") or tag.endswith("thumbnail") or tag.endswith("enclosure"):
+                url = elem.attrib.get("url", "")
+                if url.startswith("http") and any(
+                    ext in url.lower() for ext in (".jpg", ".jpeg", ".png", ".webp")
+                ):
+                    return url
+    pool = IMAGE_POOLS.get(category) or IMAGE_POOLS["World"]
+    return pool[index % len(pool)]
 
 PODCAST_FEEDS = [
     ("NPR Planet Money", "https://feeds.npr.org/510289/podcast.xml", "Markets"),
@@ -128,7 +176,7 @@ def build_india_reels(today_label: str) -> list[dict[str, Any]]:
                     ],
                     "whyItMatters": "Tracking India-specific policy, infra, and capital shifts early compounds decision quality.",
                     "sourceUrl": link,
-                    "imageUrl": DEFAULT_IMAGES["India"],
+                    "imageUrl": pick_image("India", len(reels), item),
                     "relatedModelId": match_mental_model(title, desc, "India"),
                     "quiz": {
                         "question": "Why track local policy & infrastructure shifts alongside global tech news?",
@@ -176,7 +224,7 @@ def build_leadership_reels(today_label: str) -> list[dict[str, Any]]:
                 ],
                 "whyItMatters": "Execution bottlenecks are usually clarity and leadership habits—not raw effort.",
                 "sourceUrl": link,
-                "imageUrl": DEFAULT_IMAGES["Leadership"],
+                "imageUrl": pick_image("Leadership", idx, item),
                 "relatedModelId": match_mental_model(title, desc, "Leadership"),
                 "quiz": {
                     "question": "What turns leadership articles into real team leverage?",
@@ -222,7 +270,7 @@ def build_hn_reels(today_label: str) -> list[dict[str, Any]]:
             ],
             "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
             "sourceUrl": url,
-            "imageUrl": DEFAULT_IMAGES[cat],
+            "imageUrl": pick_image(cat, idx),
             "relatedModelId": match_mental_model(title, "", cat),
             "quiz": {
                 "question": "Why is tracking primary builder discussions useful for operators?",
@@ -248,7 +296,7 @@ def build_wikipedia_reels(now: dt.datetime, today_label: str) -> list[dict[str, 
     tfa = data.get("tfa")
     if isinstance(tfa, dict) and tfa.get("title"):
         extract = (tfa.get("extract") or "").strip()
-        thumb = (tfa.get("originalimage") or tfa.get("thumbnail") or {}).get("source") or DEFAULT_IMAGES["History"]
+        thumb = (tfa.get("originalimage") or tfa.get("thumbnail") or {}).get("source") or pick_image("History", 0)
         page_url = (tfa.get("content_urls") or {}).get("desktop", {}).get("page", "https://en.wikipedia.org")
         reels.append({
             "id": f"wiki-tfa-{now:%Y%m%d}",
@@ -280,12 +328,12 @@ def build_wikipedia_reels(now: dt.datetime, today_label: str) -> list[dict[str, 
         })
 
     mostread = (data.get("mostread") or {}).get("articles", [])
-    for art in mostread[:2]:
+    for idx, art in enumerate(mostread[:2]):
         title = art.get("normalizedtitle") or art.get("title")
         extract = (art.get("extract") or "").strip()
         if not title or not extract:
             continue
-        thumb = (art.get("originalimage") or art.get("thumbnail") or {}).get("source") or DEFAULT_IMAGES["World"]
+        thumb = (art.get("originalimage") or art.get("thumbnail") or {}).get("source") or pick_image("World", idx)
         page_url = (art.get("content_urls") or {}).get("desktop", {}).get("page", "https://en.wikipedia.org")
         reels.append({
             "id": f"wiki-mr-{art.get('pageid', title[:12])}",
@@ -346,7 +394,7 @@ def build_arxiv_reels(today_label: str) -> list[dict[str, Any]]:
                 ],
                 "whyItMatters": "Tracking open research papers highlights capabilities 6–12 months before commercial rollout.",
                 "sourceUrl": link,
-                "imageUrl": DEFAULT_IMAGES["Science"],
+                "imageUrl": pick_image("Science", idx, item),
                 "relatedModelId": match_mental_model(title, desc, "Science"),
                 "quiz": {
                     "question": "Why follow open-access preprints before commercial product launches?",
@@ -397,7 +445,7 @@ def build_podcast_reels(today_label: str) -> list[dict[str, Any]]:
                 "takeaways": takeaways,
                 "whyItMatters": f"Distilled from {show_name} so you get the core thesis in 60 seconds instead of 45 minutes.",
                 "sourceUrl": link,
-                "imageUrl": DEFAULT_IMAGES["Podcasts"],
+                "imageUrl": pick_image("Podcasts", len(reels), item),
                 "relatedModelId": match_mental_model(title, summary, category),
                 "quiz": {
                     "question": f"What is the main advantage of reviewing a 60-second brief from {show_name}?",
