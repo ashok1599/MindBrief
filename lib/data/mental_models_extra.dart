@@ -1,6 +1,6 @@
 import 'package:bitewise/models/brief_reel.dart';
 
-/// Additional evergreen mental models (13-25) for Builders, Operators & Investors.
+/// Additional evergreen mental models (13-35) for Builders, Operators & Investors.
 const List<BriefReel> extraMentalModels = [
   BriefReel(
     id: 'mm-first-principles',
@@ -390,6 +390,306 @@ const List<BriefReel> extraMentalModels = [
       correctIndex: 1,
       explanation:
           'Antifragile systems use feedback from stressors to upgrade their resilience.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-network-effects',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: "Network Effects & Metcalfe's Law",
+    hook: 'Every new participant makes the platform exponentially more valuable to everyone else.',
+    takeaways: [
+      'Value grows roughly with the square of connected nodes—like UPI, WhatsApp, or NSE liquidity.',
+      'Two-sided marketplaces (merchants + buyers) create moats competitors cannot easily buy.',
+      'Watch out for negative network effects: spam and congestion can reverse the flywheel.',
+    ],
+    whyItMatters:
+        'Explains why winner-take-most tech and fintech platforms compound faster once they cross critical mass.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Network_effect',
+    imageUrl:
+        'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'When does a platform gain a true network effect?',
+      options: [
+        'When ad spend doubles every quarter',
+        'When each additional user directly increases value for existing users',
+        'When server costs drop to zero',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Direct or cross-side user value makes switching away progressively harder.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-bayes-theorem',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Bayesian Updating',
+    hook: 'Start with a base rate, then update your confidence proportionally as new evidence arrives.',
+    takeaways: [
+      'Never treat one dramatic headline as 100% proof; weigh it against prior odds.',
+      'Strong evidence shifts beliefs sharply; noisy anecdotes should barely move them.',
+      'Great forecasters and AI models continuously revise probabilities instead of defending egos.',
+    ],
+    whyItMatters:
+        'Turns reactive opinion-switching into calibrated, calm decision-making under uncertainty.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Bayes%27_theorem',
+    imageUrl:
+        'https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What does Bayesian Updating ask you to do when new data appears?',
+      options: [
+        'Ignore prior base rates completely',
+        'Adjust your prior probability based on how diagnostic the new evidence is',
+        'Wait until you have 100% certainty before acting',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Combining prior odds with the strength of new evidence prevents overreacting to noise.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-mr-market',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Mr. Market',
+    hook: 'Treat daily stock prices as quotes from an emotional partner—there to serve you, not instruct you.',
+    takeaways: [
+      'Some days Mr. Market is euphoric and prices assets sky-high; other days he panics and offers bargains.',
+      'You are never forced to trade on his mood swings—you can simply ignore him.',
+      'Separate business fundamentals (earnings, cash flow, moat) from daily ticker noise.',
+    ],
+    whyItMatters:
+        'Keeps long-term investors calm during Nifty/Sensex corrections and FOMO rallies alike.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Mr._Market',
+    imageUrl:
+        'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: "How should an investor use Benjamin Graham's Mr. Market allegory?",
+      options: [
+        'Buy whenever Mr. Market is most excited',
+        'Use his panic as a buying opportunity and ignore his daily mood otherwise',
+        'Check stock prices every 15 minutes for guidance',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Price quotes are optional offers, not verdicts on the true value of a business.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-lollapalooza',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Lollapalooza Effect',
+    hook: 'When 3 or 4 independent forces align in the same direction, the outcome is explosive, not additive.',
+    takeaways: [
+      'Charlie Munger coined this for moments where incentives, social proof, and economics stack together.',
+      'In India: cheap Jio data + Aadhaar eKYC + UPI created a digital payments Lollapalooza.',
+      'In reverse, stacked biases (FOMO + leverage + groupthink) cause market bubbles.',
+    ],
+    whyItMatters:
+        'Helps you spot rare inflection points where multiple tailwinds reinforce one another.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Charlie_Munger',
+    imageUrl:
+        'https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What defines a Lollapalooza Effect?',
+      options: [
+        'A single factor working in isolation',
+        'Multiple independent forces or biases combining to produce an outsized result',
+        'Reverting slowly to the historical average',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Confluence multiplies impact far beyond the sum of individual drivers.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-opportunity-cost',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Opportunity Cost',
+    hook: 'The real cost of any choice is the best alternative you gave up to take it.',
+    takeaways: [
+      'Saying "yes" to a mediocre project or low-yield asset silently says "no" to a great one.',
+      'Judge every investment or meeting against your next-best available option, not zero.',
+      'Time is non-renewable—high-leverage builders protect their calendar ruthlessly.',
+    ],
+    whyItMatters:
+        'Sharpens capital allocation, career bets, and daily focus by making hidden trade-offs visible.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Opportunity_cost',
+    imageUrl:
+        'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'How do you measure the true opportunity cost of a decision?',
+      options: [
+        'Only by the cash spent out of pocket',
+        'By the value of the highest-return alternative foregone',
+        'By how many hours the meeting lasted',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Every resource—money, attention, engineering hours—could have been deployed elsewhere.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-regret-minimization',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Regret Minimization Framework',
+    hook: 'Project yourself to age 80 and ask which choice you would regret not trying.',
+    takeaways: [
+      'Short-term embarrassment or fear fades quickly; unattempted bold bets linger.',
+      'Jeff Bezos used this mental lens to leave Wall Street and start Amazon in 1994.',
+      'Best for irreversible, career-defining crossroads where spreadsheets feel inconclusive.',
+    ],
+    whyItMatters:
+        'Zooms out past short-term anxiety so you make courageous, high-conviction life and founder decisions.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Jeff_Bezos',
+    imageUrl:
+        'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'When is the Regret Minimization Framework most useful?',
+      options: [
+        'For routine daily grocery shopping',
+        'For major, high-stakes life or career decisions clouded by short-term fear',
+        'For optimizing SQL database indexes',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Zooming out to age 80 strips away temporary social or financial anxiety.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-eisenhower-matrix',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Eisenhower Matrix',
+    hook: 'What is important is seldom urgent, and what is urgent is seldom important.',
+    takeaways: [
+      'Do Urgent+Important now; Schedule Important+Not Urgent (strategy, health, learning).',
+      'Delegate Urgent+Not Important interruptions; Eliminate Not Urgent+Not Important noise.',
+      'High performers win in Quadrant 2—before important work turns into a fire.',
+    ],
+    whyItMatters:
+        'Stops reactive inbox/Slack firefighting from crowding out deep strategic work.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Time_management#The_Eisenhower_Method',
+    imageUrl:
+        'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'Which Eisenhower quadrant drives the biggest long-term compounding?',
+      options: [
+        'Urgent and Not Important',
+        'Important but Not Urgent (Quadrant 2)',
+        'Neither Urgent nor Important',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Strategy, relationships, skill-building, and prevention live in Quadrant 2.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-conways-law',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: "Conway's Law",
+    hook: 'Organizations inevitably ship products and software that mirror their own communication structure.',
+    takeaways: [
+      'Four siloed teams building a compiler will produce a 4-pass compiler.',
+      'If your customer journey feels fragmented, check how internal departments are split.',
+      'Use the "Inverse Conway Maneuver": design small, autonomous teams around the product you want.',
+    ],
+    whyItMatters:
+        'Tells leaders that fixing product architecture often requires fixing org boundaries first.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Conway%27s_law',
+    imageUrl:
+        'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: "What does the 'Inverse Conway Maneuver' recommend?",
+      options: [
+        'Add more approval layers between teams',
+        'Structure teams to match the desired product or system architecture',
+        'Keep engineering and product in separate timezones',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Org topology shapes system interfaces—align teams with customer-facing boundaries.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-survivorship-bias',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Survivorship Bias',
+    hook: 'Studying only the winners hides the graveyard of companies that did the exact same thing and failed.',
+    takeaways: [
+      'Dropout billionaires are celebrated; thousands of dropouts with identical habits are invisible.',
+      'Always ask: "What is missing from this dataset?" before copying a playbook.',
+      'Mutual fund rankings and startup advice are heavily distorted by dead funds and failed startups.',
+    ],
+    whyItMatters:
+        'Protects you from mistaking lucky outliers for repeatable, high-probability strategies.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Survivorship_bias',
+    imageUrl:
+        'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'How do you counter Survivorship Bias when studying successful founders?',
+      options: [
+        'Copy their morning routine word-for-word',
+        'Examine failed peers who used similar tactics to see what actually differentiated winners',
+        'Read only top-10 bestseller biographies',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Comparing winners against the full cohort (including failures) reveals true causal edges.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-skin-in-the-game',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Skin in the Game',
+    hook: 'Never trust advice or risk-taking from people who keep the upside but pay no price when wrong.',
+    takeaways: [
+      'Promoters buying shares in the open market or founders holding equity align incentives.',
+      'Asymmetric risk—commission-only advisors or bailed-out executives—breeds reckless bets.',
+      'Nassim Taleb’s rule: symmetry of upside and downside keeps systems honest.',
+    ],
+    whyItMatters:
+        'A sharp filter for evaluating fund managers, management teams, consultants, and tech vendors.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Skin_in_the_Game_(book)',
+    imageUrl:
+        'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'Why does "Skin in the Game" improve decision quality?',
+      options: [
+        'It guarantees every bet will be profitable',
+        'Decision-makers bear real downside if they are wrong, filtering out reckless advice',
+        'It eliminates the need for financial audits',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Shared downside forces rigor and honesty in forecasts and execution.',
     ),
   ),
 ];

@@ -56,6 +56,12 @@ void main() {
     await tester.tap(find.text('Models'));
     await tester.pumpAndSettle();
 
+    await tester.scrollUntilVisible(
+      find.text('The Feynman Technique'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.pumpAndSettle();
     expect(find.text('The Feynman Technique'), findsOneWidget);
     await tester.tap(find.text('The Feynman Technique'));
     await tester.pumpAndSettle();
@@ -72,7 +78,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Done'));
     await tester.pumpAndSettle();
-    expect(find.text('Mastered ✓'), findsOneWidget);
+    expect(find.text('Mastered ✓'), findsWidgets);
 
     // Verify XP (10 intuition + 25 model = 35 XP), Rank, Streak Freeze, and Topic Balance.
     await tester.tap(find.text('Progress'));

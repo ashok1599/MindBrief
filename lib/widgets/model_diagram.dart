@@ -85,12 +85,135 @@ enum DiagramKind {
         accent: const Color(0xFFFBBF24),
         caption: 'Strip assumptions down to core truth',
       );
+    case 'mm-network-effects':
+      return (
+        kind: DiagramKind.curve,
+        accent: const Color(0xFF38BDF8),
+        caption: 'Nodes² → Exponential platform moat',
+      );
+    case 'mm-bayes-theorem':
+      return (
+        kind: DiagramKind.loop,
+        accent: const Color(0xFF818CF8),
+        caption: 'Prior Odds → New Evidence → Updated Belief',
+      );
+    case 'mm-mr-market':
+      return (
+        kind: DiagramKind.barbell,
+        accent: const Color(0xFF34D399),
+        caption: 'Emotional Price ↔ Intrinsic Business Value',
+      );
+    case 'mm-lollapalooza':
+      return (
+        kind: DiagramKind.concentric,
+        accent: const Color(0xFFF472B6),
+        caption: '3+ Forces Align → Non-linear Surge',
+      );
+    case 'mm-opportunity-cost':
+      return (
+        kind: DiagramKind.split,
+        accent: const Color(0xFFFBBF24),
+        caption: 'Chosen Bet vs. Next-Best Foregone',
+      );
+    case 'mm-regret-minimization':
+      return (
+        kind: DiagramKind.curve,
+        accent: const Color(0xFFA78BFA),
+        caption: 'Short-term Fear vs. Age-80 Clarity',
+      );
+    case 'mm-eisenhower-matrix':
+      return (
+        kind: DiagramKind.split,
+        accent: const Color(0xFF38BDF8),
+        caption: 'Important × Urgent → Q2 Wins',
+      );
+    case 'mm-conways-law':
+      return (
+        kind: DiagramKind.loop,
+        accent: const Color(0xFF60A5FA),
+        caption: 'Team Topology → Product Architecture',
+      );
+    case 'mm-survivorship-bias':
+      return (
+        kind: DiagramKind.split,
+        accent: const Color(0xFFF87171),
+        caption: 'Visible Winners vs. Silent Graveyard',
+      );
+    case 'mm-skin-in-the-game':
+      return (
+        kind: DiagramKind.barbell,
+        accent: const Color(0xFFFBBF24),
+        caption: 'Shared Upside ↔ Shared Downside',
+      );
+    case 'mm-second-order':
+    case 'mm-inversion':
+    case 'mm-base-rates':
+    case 'mm-occams-razor':
+      return (
+        kind: DiagramKind.concentric,
+        accent: const Color(0xFF818CF8),
+        caption: 'Look beyond the obvious first layer',
+      );
+    case 'mm-goodharts-law':
+    case 'mm-chestertons-fence':
+    case 'mm-parkinsons-law':
+    case 'mm-context-prompts':
+      return (
+        kind: DiagramKind.loop,
+        accent: const Color(0xFF38BDF8),
+        caption: 'Incentives & Constraints shape behavior',
+      );
+    case 'mm-hanlons-razor':
+    case 'mm-map-territory':
+    case 'mm-confirmation-bias':
+    case 'mm-sunk-cost':
+    case 'mm-attention-residue':
+      return (
+        kind: DiagramKind.split,
+        accent: const Color(0xFF34D399),
+        caption: 'Bias Filter • Objective Reality Check',
+      );
     default:
       return (
         kind: DiagramKind.split,
         accent: const Color(0xFF818CF8),
         caption: 'Signal vs. Noise • Mental Lens',
       );
+  }
+}
+
+/// Groups each mental model into a practical learning domain.
+String modelDomainFor(String id) {
+  switch (id) {
+    case 'mm-rule-of-72':
+    case 'mm-compounding-flywheel':
+    case 'mm-margin-of-safety':
+    case 'mm-asymmetric-barbell':
+    case 'mm-mr-market':
+    case 'mm-opportunity-cost':
+    case 'mm-skin-in-the-game':
+    case 'mm-sunk-cost':
+    case 'mm-switching-costs':
+    case 'mm-lollapalooza':
+      return 'Markets & Risk';
+    case 'mm-network-effects':
+    case 'mm-conways-law':
+    case 'mm-context-prompts':
+    case 'mm-goodharts-law':
+    case 'mm-chestertons-fence':
+    case 'mm-antifragility':
+    case 'mm-first-principles':
+      return 'Systems & AI';
+    case 'mm-echo-clarify':
+    case 'mm-hanlons-razor':
+    case 'mm-eisenhower-matrix':
+    case 'mm-parkinsons-law':
+    case 'mm-attention-residue':
+    case 'mm-feynman-technique':
+    case 'mm-ooda-loop':
+      return 'Leadership';
+    default:
+      return 'Decision';
   }
 }
 

@@ -12,6 +12,7 @@ Outputs `web/daily-reels.json` matching the Flutter `BriefReel.fromJson` schema.
 
 from __future__ import annotations
 
+import argparse
 import datetime as dt
 import html
 import json
@@ -96,12 +97,11 @@ def pick_image(category: str, index: int, item: ET.Element | None = None) -> str
     return pool[index % len(pool)]
 
 PODCAST_FEEDS = [
-    ("Paisa Vaisa (India Finance)", "https://feeds.megaphone.fm/IVM4997101997", "Markets"),
-    ("The Seen & The Unseen (India)", "https://feeds.megaphone.fm/IVM2697458735", "India"),
-    ("NPR Planet Money", "https://feeds.npr.org/510289/podcast.xml", "Markets"),
-    ("NPR The Indicator", "https://feeds.npr.org/510325/podcast.xml", "Markets"),
-    ("a16z Podcast", "https://feeds.simplecast.com/JGE3yC0V", "Tech/AI"),
-    ("Y Combinator Startup Podcast", "https://feeds.transistor.fm/y-combinator-podcast", "Leadership"),
+    ("Finshots Daily", "https://anchor.fm/s/37a76020/podcast/rss", "Markets"),
+    ("Paisa Vaisa", "https://www.omnycontent.com/d/playlist/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/e2ba1850-2b92-4a77-b08f-af4e0097d46c/podcast.rss", "Markets"),
+    ("Indian Silicon Valley", "https://anchor.fm/s/b025ebc/podcast/rss", "Tech/AI"),
+    ("The Seen & The Unseen", "https://rss.libsyn.com/shows/91647/destinations/458496.xml", "India"),
+    ("WTF is with Nikhil Kamath", "https://feeds.hubhopper.com/664690fdea0d7a6f61a052da119934d3.rss", "Leadership"),
 ]
 
 
@@ -121,6 +121,16 @@ MODEL_MATCH_RULES = [
     (("sunk", "abandon", "pivot", "cut loss"), "mm-sunk-cost"),
     (("shock", "stress", "resilien", "adapt"), "mm-antifragility"),
     (("simple", "debug", "complex", "theory"), "mm-occams-razor"),
+    (("upi", "marketplace", "platform", "ecosystem", "network"), "mm-network-effects"),
+    (("sensex", "nifty", "valuation", "selloff", "rally", "panic"), "mm-mr-market"),
+    (("bayesian", "odds", "evidence", "signal", "update"), "mm-bayes-theorem"),
+    (("confluence", "tailwind", "boom", "surge"), "mm-lollapalooza"),
+    (("tradeoff", "trade-off", "capex", "allocate", "budget"), "mm-opportunity-cost"),
+    (("promoter", "insider", "stake", "equity", "skin in the game"), "mm-skin-in-the-game"),
+    (("winner", "survivor", "ipo", "unicorn", "ranking"), "mm-survivorship-bias"),
+    (("org", "team", "silo", "reorg", "architecture"), "mm-conways-law"),
+    (("urgent", "important", "roadmap", "backlog"), "mm-eisenhower-matrix"),
+    (("career", "founder", "leap", "conviction"), "mm-regret-minimization"),
 ]
 
 
@@ -674,9 +684,26 @@ def build_podcast_reels(today_label: str) -> list[dict[str, Any]]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--edition",
+        choices=["auto", "morning", "evening", "both"],
+        default="auto",
+    )
+    args = parser.parse_args()
+
     now = dt.datetime.now(dt.timezone.utc)
-    today_label = now.strftime("%b %d, %Y")
-    reels = (
+    ist_now = now + dt.timedelta(hours=5, minutes=30)
+    today_label = ist_now.strftime("%b %d, %Y")
+
+    if args.edition == "auto":
+        target_edition = (
+            "evening" if (ist_now.hour >= 17 or ist_now.hour < 5) else "morning"
+        )
+    else:
+        target_edition = args.edition
+
+    fresh_reels = (
         build_bse_filings_reels(now, today_label)
         + build_india_reels(today_label)
         + build_current_affairs_reels(today_label)
@@ -689,12 +716,32 @@ def main() -> None:
 
     out_path = pathlib.Path(__file__).resolve().parent.parent / "web" / "daily-reels.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
+
+    existing_reels: list[dict[str, Any]] = []
+    if out_path.exists():
+        try:
+            existing_data = json.loads(out_path.read_text(encoding="utf-8"))
+            existing_reels = existing_data.get("reels") or []
+        except Exception:
+            existing_reels = []
+
+    if target_edition in ("morning", "evening"):
+        # Tag newly fetched reels for this edition, and preserve the previous other edition.
+        for r in fresh_reels:
+            r["edition"] = target_edition
+        preserved_other = [
+            r for r in existing_reels if r.get("edition") != target_edition
+        ]
+        reels = fresh_reels + preserved_other
+    else:
+        reels = fresh_reels
+
     payload = {
         "generatedAt": now.isoformat(),
         "reels": reels,
     }
     out_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    print(f"Wrote {len(reels)} reels to {out_path}")
+    print(f"Wrote {len(reels)} reels (updated {target_edition}) to {out_path}")
 
 
 if __name__ == "__main__":

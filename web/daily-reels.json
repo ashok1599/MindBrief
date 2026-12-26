@@ -1,20 +1,47 @@
 {
-  "generatedAt": "2026-12-26T08:19:38.664358+00:00",
+  "generatedAt": "2026-12-26T08:31:48.986959+00:00",
   "reels": [
     {
-      "id": "bse-539837-20261226-0",
+      "id": "bse-544942-20261226-0",
       "edition": "morning",
       "category": "Markets",
       "source": "BSE Filings",
       "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Raghav Productivity Enhancers Ltd: Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SA",
-      "hook": "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+      "title": "Varmora Granito Ltd: Varmora Granito Ltd - 544942 - Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) ",
+      "hook": "Varmora Granito Ltd - 544942 - Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
       "takeaways": [
-        "29(2) of SEBI (SAST) Regulations, 2011",
-        "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg."
+        "31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+        "Varmora Granito Ltd - 544942 - Disclosures under Reg."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/539837/",
+      "sourceUrl": "https://www.screener.in/company/544942/",
+      "imageUrl": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-532854-20261226-1",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Company Update \u2022 Dec 26, 2026",
+      "title": "Nitin Fire Protection Industries Ltd: Nitin Fire Protection Industries Ltd - 532854 - Disclosure Under Regulation 30 - Rece",
+      "hook": "Nitin Fire Protection Industries Ltd - 532854 - Disclosure Under Regulation 30 - Receipt Of Purchase Order",
+      "takeaways": [
+        "Nitin Fire Protection Industries Ltd - 532854 - Disclosure Under Regulation 30 - Receipt Of Purchase Order",
+        "Official BSE exchange disclosure under Company Update."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.screener.in/company/532854/",
       "imageUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
@@ -29,46 +56,19 @@
       }
     },
     {
-      "id": "bse-531456-20261226-1",
-      "edition": "evening",
-      "category": "Markets",
-      "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Minaxi Textiles Ltd: Minaxi Textiles Ltd - 531456 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulation",
-      "hook": "Minaxi Textiles Ltd - 531456 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
-      "takeaways": [
-        "29(2) of SEBI (SAST) Regulations, 2011",
-        "Minaxi Textiles Ltd - 531456 - Disclosures under Reg."
-      ],
-      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/531456/",
-      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "Why check primary exchange filings (BSE/NSE) directly?",
-        "options": [
-          "They deliver verified disclosures and numbers before market rumors",
-          "They replace reading financial statements",
-          "They guarantee short-term price gains"
-        ],
-        "correctIndex": 0,
-        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
-      }
-    },
-    {
-      "id": "bse-542665-20261226-2",
+      "id": "bse-539837-20261226-2",
       "edition": "morning",
       "category": "Markets",
       "source": "BSE Filings",
       "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Neogen Chemicals Ltd: Neogen Chemicals Ltd - 542665 - Disclosures under Reg. 29(1) of SEBI (SAST) Regulatio",
-      "hook": "Neogen Chemicals Ltd - 542665 - Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011",
+      "title": "Raghav Productivity Enhancers Ltd: Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SA",
+      "hook": "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
       "takeaways": [
-        "29(1) of SEBI (SAST) Regulations, 2011",
-        "Neogen Chemicals Ltd - 542665 - Disclosures under Reg."
+        "29(2) of SEBI (SAST) Regulations, 2011",
+        "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/542665/",
+      "sourceUrl": "https://www.screener.in/company/539837/",
       "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
@@ -83,21 +83,21 @@
       }
     },
     {
-      "id": "bse-500243-20261226-3",
+      "id": "bse-539837-20261226-3",
       "edition": "evening",
       "category": "Markets",
       "source": "BSE Filings",
-      "pubDate": "Company Update \u2022 Dec 26, 2026",
-      "title": "Kirloskar Industries Ltd: Kirloskar Industries Ltd - 500243 - Update Of Material Subsidiary.",
-      "hook": "Kirloskar Industries Ltd - 500243 - Update Of Material Subsidiary.",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Raghav Productivity Enhancers Ltd: Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SA",
+      "hook": "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
       "takeaways": [
-        "Kirloskar Industries Ltd - 500243 - Update Of Material Subsidiary.",
-        "Official BSE exchange disclosure under Company Update."
+        "29(2) of SEBI (SAST) Regulations, 2011",
+        "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/500243/",
-      "imageUrl": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-second-order",
+      "sourceUrl": "https://www.screener.in/company/539837/",
+      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
       "quiz": {
         "question": "Why check primary exchange filings (BSE/NSE) directly?",
         "options": [
@@ -110,19 +110,19 @@
       }
     },
     {
-      "id": "bse-539837-20261226-4",
+      "id": "bse-501833-20261226-4",
       "edition": "morning",
       "category": "Markets",
       "source": "BSE Filings",
       "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Raghav Productivity Enhancers Ltd: Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SA",
-      "hook": "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+      "title": "Chowgule Steamships Ltd: Chowgule Steamships Ltd - 501833 - Disclosures under Reg. 29(2) of SEBI (SAST) Regula",
+      "hook": "Chowgule Steamships Ltd - 501833 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
       "takeaways": [
         "29(2) of SEBI (SAST) Regulations, 2011",
-        "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg."
+        "Chowgule Steamships Ltd - 501833 - Disclosures under Reg."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/539837/",
+      "sourceUrl": "https://www.screener.in/company/501833/",
       "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
@@ -137,19 +137,19 @@
       }
     },
     {
-      "id": "bse-531550-20261226-5",
+      "id": "bse-531456-20261226-5",
       "edition": "evening",
       "category": "Markets",
       "source": "BSE Filings",
-      "pubDate": "Company Update \u2022 Dec 26, 2026",
-      "title": "Jhaveri Credits & Capital Ltd: Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Chan",
-      "hook": "Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Change in Management",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Minaxi Textiles Ltd: Minaxi Textiles Ltd - 531456 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulation",
+      "hook": "Minaxi Textiles Ltd - 531456 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
       "takeaways": [
-        "Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Change in Management",
-        "Official BSE exchange disclosure under Company Update."
+        "29(2) of SEBI (SAST) Regulations, 2011",
+        "Minaxi Textiles Ltd - 531456 - Disclosures under Reg."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/531550/",
+      "sourceUrl": "https://www.screener.in/company/531456/",
       "imageUrl": "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
@@ -166,6 +166,87 @@
     {
       "id": "in-0-20261226-0",
       "edition": "morning",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Mallikarjun Kharge recalls his five-decade-long friendship with former CM Dharam Singh",
+      "hook": "Recalling their long association, Mr. Kharge recalled that Dharam Singh had visited him on his birthday despite being unwell and despite Kharge asking him not to make the effort.",
+      "takeaways": [
+        "Recalling their long association, Mr.",
+        "Kharge recalled that Dharam Singh had visited him on his birthday despite being unwell and despite Kharge asking him not to make the effort."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/mallikarjun-kharge-recalls-his-five-decade-long-friendship-with-former-cm-dharam-singh/article71856610.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/fg0p82/article71858669.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_16_31_13_1_MALLIKARJUN_KHARGE_2.JPG",
+      "relatedModelId": "mm-parkinsons-law",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-1-20261226-1",
+      "edition": "evening",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Vasantha Mohan Foundation honours 17th Vishishta Puraskarams recipients in Visakhapatnam",
+      "hook": "Presiding over the programme, Acharya Balamohan, President of Vasantha Mohan Foundation and former Vice-Chancellor of Acharya Nagarjuna University, explained the objectives and activities of...",
+      "takeaways": [
+        "He spoke about the organisation\u2019s commitment to carrying forward its mission with the support of its members",
+        "Presiding over the programme, Acharya Balamohan, President of Vasantha Mohan Foundation and former Vice-Chancellor of Acharya Nagarjuna Universit"
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/cities/Visakhapatnam/vishishta-sahiti-puraskarams-presented-under-the-auspices-of-vasantha-mohan-foundation/article71858621.ece",
+      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-2-20261226-2",
+      "edition": "morning",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Uncertainty over Nimisha Priya\u2019s fate resurfaces as Yemeni family rejects reports of blood money deal",
+      "hook": "Abdul Fatah Mahdi, the brother of Talal Abdo Mahdi, termed the latest reports in the Indian media a \u2018repeat version of the series of continuous lies\u2019. He was responding to reports claiming t...",
+      "takeaways": [
+        "He was responding to reports claiming that the family had agreed to pardon the nurse in lieu of blood money of around $1.5 million (roughly \u20b913.8",
+        "Abdul Fatah Mahdi, the brother of Talal Abdo Mahdi, termed the latest reports in the Indian media a \u2018repeat version of the series of continuous l"
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/j3txqk/article71858540.ece/alternates/LANDSCAPE_1200/IMG_IMG_Nimisha_Priya_4__2_1_VOEQJSHB.jpg",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-3-20261226-3",
+      "edition": "evening",
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -191,8 +272,8 @@
       }
     },
     {
-      "id": "in-1-20261226-1",
-      "edition": "evening",
+      "id": "in-4-20261226-4",
+      "edition": "morning",
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -218,8 +299,8 @@
       }
     },
     {
-      "id": "in-2-20261226-2",
-      "edition": "morning",
+      "id": "in-5-20261226-5",
+      "edition": "evening",
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -245,89 +326,35 @@
       }
     },
     {
-      "id": "in-3-20261226-3",
-      "edition": "evening",
-      "category": "India",
-      "source": "The Hindu",
-      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Political, social Leaders pay tribute to Dr. Mukhtar Ahmad Ansari on 146th birth anniversary",
-      "hook": "The occasion was also marked by the Annual Function of the institution, bringing together prominent political leaders, social representatives, educationists and a large number of local resid...",
-      "takeaways": [
-        "The occasion was also marked by the Annual Function of the institution, bringing together prominent political leaders, social representatives, ed",
-        "Reported by The Hindu on Dec 26, 2026."
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/uttar-pradesh/political-social-leaders-pay-tribute-to-dr-mukhtar-ahmad-ansari-on-146th-birth-anniversary/article71856959.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/e048s9/article71858642.ece/alternates/LANDSCAPE_1200/ansari.jpg",
-      "relatedModelId": "mm-map-territory",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
-      "id": "in-4-20261226-4",
-      "edition": "morning",
-      "category": "India",
-      "source": "The Hindu",
-      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "UP man booked for allegedly making objectionable remarks about Christianity in videos",
-      "hook": "The accused allegedly posted videos from outside a church in Ballia on Christmas, making remarks about establishing a Hindu nation and accusing Christian missionaries of religious conversion...",
-      "takeaways": [
-        "The accused allegedly posted videos from outside a church in Ballia on Christmas, making remarks about establishing a Hindu nation and accusing C",
-        "Reported by The Hindu on Dec 26, 2026."
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/uttar-pradesh/up-man-booked-for-allegedly-making-objectionable-remarks-about-christianity-in-videos/article71858585.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/vua0av/article71858616.ece/alternates/LANDSCAPE_1200/iStock-1323017775%201.jpg",
-      "relatedModelId": "mm-map-territory",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
-      "id": "in-5-20261226-5",
-      "edition": "evening",
-      "category": "India",
-      "source": "The Hindu",
-      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Why is DRDO developing High Endurance Autonomous Underwater Vehicle? | Explained",
-      "hook": "The indigenous underwater platform is designed to undertake prolonged surveillance, map the seabed and improve India\u2019s underwater domain awareness",
-      "takeaways": [
-        "The indigenous underwater platform is designed to undertake prolonged surveillance, map the seabed and improve India\u2019s underwater domain awarenes",
-        "Reported by The Hindu on Dec 26, 2026."
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/why-is-drdo-developing-high-endurance-autonomous-underwater-vehicle-explained/article71858640.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/9bq8i6/article71858614.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000223B.jpg",
-      "relatedModelId": "mm-map-territory",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
       "id": "in-0-20261226-6",
       "edition": "morning",
+      "category": "India",
+      "source": "Mint",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "PM Surya Ghar Muft Bijli Yojana 2.0: Govt may include energy storage in scheme if rolled out in second phase",
+      "hook": "The Centre is considering battery storage integration in the proposed second phase of the PM Surya Ghar Muft Bijli Yojana, with higher targets and a larger outlay likely. Meanwhile, fresh ap...",
+      "takeaways": [
+        "Meanwhile, fresh applications under the existing scheme will reopen on January 4, 2027.",
+        "The Centre is considering battery storage integration in the proposed second phase of the PM Surya Ghar Muft Bijli Yojana, with higher targets an"
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/news/india/pm-surya-ghar-muft-bijli-yojana-2-0-govt-may-include-energy-storage-in-scheme-if-rolled-out-in-second-phase-11798273031971.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PM_Surya_ghar_muft-bijli-yojana-AI-image_1798273509852_ClUp_1798273509978_E3zK_914a974a-84c8-4eb1-a8cf-8e4ea318159d_Xo6L.jpg",
+      "relatedModelId": "mm-goodharts-law",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-1-20261226-7",
+      "edition": "evening",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -353,8 +380,8 @@
       }
     },
     {
-      "id": "in-1-20261226-7",
-      "edition": "evening",
+      "id": "in-2-20261226-8",
+      "edition": "morning",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -380,8 +407,8 @@
       }
     },
     {
-      "id": "in-2-20261226-8",
-      "edition": "morning",
+      "id": "in-3-20261226-9",
+      "edition": "evening",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -407,8 +434,8 @@
       }
     },
     {
-      "id": "in-3-20261226-9",
-      "edition": "evening",
+      "id": "in-4-20261226-10",
+      "edition": "morning",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -434,8 +461,8 @@
       }
     },
     {
-      "id": "in-4-20261226-10",
-      "edition": "morning",
+      "id": "in-5-20261226-11",
+      "edition": "evening",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -461,33 +488,6 @@
       }
     },
     {
-      "id": "in-5-20261226-11",
-      "edition": "evening",
-      "category": "India",
-      "source": "Mint",
-      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "More than 400 US flights canceled, thousands left without power as storms stretch into Christmas Day: Report",
-      "hook": "Holiday air travel was affected as airlines worked to get back on track after disruptions the day before. Bad weather complicated the journeys of more than 121 million people expected to tra...",
-      "takeaways": [
-        "Bad weather complicated the journeys of more than 121 million people expected to travel before and after Christmas.",
-        "Holiday air travel was affected as airlines worked to get back on track after disruptions the day before."
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.livemint.com/news/world/more-than-400-us-flights-canceled-thousands-left-without-power-as-storms-stretch-into-christmas-day-report-11798248216611.html",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/storm_1798248323422_r38b_1798248323561_VkOB_1e0e2107-302b-4f07-8eb1-d33d2a11db8b_B6kd.jpg",
-      "relatedModelId": "mm-map-territory",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
       "id": "in-0-20261226-12",
       "edition": "morning",
       "category": "Markets",
@@ -501,7 +501,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -528,7 +528,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -555,7 +555,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -583,7 +583,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-base-rates",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -611,7 +611,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "Lu Wang",
-      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-goodharts-law",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -638,7 +638,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -874,15 +874,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "hook": "Trending among builders today with 1920 points and 694 technical comments.",
+      "hook": "Trending among builders today with 1923 points and 694 technical comments.",
       "takeaways": [
-        "Community signal: 1920 upvotes from engineers and founders.",
+        "Community signal: 1923 upvotes from engineers and founders.",
         "Active discussion (694 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -910,7 +910,7 @@
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://eieio.games/shellvetica/",
-      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -930,15 +930,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Freenet 1.0",
-      "hook": "Trending among builders today with 1020 points and 337 technical comments.",
+      "hook": "Trending among builders today with 1029 points and 340 technical comments.",
       "takeaways": [
-        "Community signal: 1020 upvotes from engineers and founders.",
-        "Active discussion (337 comments) debating real-world trade-offs.",
+        "Community signal: 1029 upvotes from engineers and founders.",
+        "Active discussion (340 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://freenet.org/about/news/freenet-1-0/",
-      "imageUrl": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -958,15 +958,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "The Grug Brained Developer (2022)",
-      "hook": "Trending among builders today with 640 points and 201 technical comments.",
+      "hook": "Trending among builders today with 642 points and 201 technical comments.",
       "takeaways": [
-        "Community signal: 640 upvotes from engineers and founders.",
+        "Community signal: 642 upvotes from engineers and founders.",
         "Active discussion (201 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://grugbrain.dev/",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -986,15 +986,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Found a backdoor on my NixOS laptop",
-      "hook": "Trending among builders today with 574 points and 463 technical comments.",
+      "hook": "Trending among builders today with 580 points and 463 technical comments.",
       "takeaways": [
-        "Community signal: 574 upvotes from engineers and founders.",
+        "Community signal: 580 upvotes from engineers and founders.",
         "Active discussion (463 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -1014,15 +1014,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "hook": "Trending among builders today with 359 points and 571 technical comments.",
+      "hook": "Trending among builders today with 364 points and 581 technical comments.",
       "takeaways": [
-        "Community signal: 359 upvotes from engineers and founders.",
-        "Active discussion (571 comments) debating real-world trade-offs.",
+        "Community signal: 364 upvotes from engineers and founders.",
+        "Active discussion (581 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://news.ycombinator.com/item?id=51053147",
-      "imageUrl": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -1042,15 +1042,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Inference Cooperative",
-      "hook": "Trending among builders today with 358 points and 121 technical comments.",
+      "hook": "Trending among builders today with 360 points and 121 technical comments.",
       "takeaways": [
-        "Community signal: 358 upvotes from engineers and founders.",
+        "Community signal: 360 upvotes from engineers and founders.",
         "Active discussion (121 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://docs.inference.coop/",
-      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -1070,15 +1070,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "hook": "Trending among builders today with 349 points and 225 technical comments.",
+      "hook": "Trending among builders today with 351 points and 227 technical comments.",
       "takeaways": [
-        "Community signal: 349 upvotes from engineers and founders.",
-        "Active discussion (225 comments) debating real-world trade-offs.",
+        "Community signal: 351 upvotes from engineers and founders.",
+        "Active discussion (227 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "imageUrl": "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -1092,192 +1092,23 @@
       }
     },
     {
-      "id": "pod-npr-planet-money-0-20261226",
+      "id": "pod-finshots-daily-0-20261226",
       "edition": "morning",
       "category": "Markets",
       "source": "Podcasts",
-      "pubDate": "NPR Planet Money \u2022 Dec 26, 2026",
-      "title": "The most economic holiday movie (Classic)",
-      "hook": "Go to: donate.npr.org to give to NPR plus.npr.org to join NPR+ for bonus episodes. Hee-haw! Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 classic 'It...",
+      "pubDate": "Finshots Daily \u2022 Dec 26, 2026",
+      "title": "The curious case of FMCG companies making more but earning less",
+      "hook": "In today\u2019s episode, we explore why FMCG companies are reporting strong revenue growth but struggling to grow their profits at the same pace. Sign up for the FREE insurance masterclass from D...",
       "takeaways": [
-        "(Note: This episode originally ran in 2023 .) Mentioned in this episode: - The cost of free donuts - The Indicator from Planet Money where Kenny",
-        "Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 classic 'It's A Wonderful Life' with some very Planet Mone",
-        "(Why not click follow on Planet Money in this app right now too while you\u2019re at it.) Read: - Our weekly longform Planet Money newsletter - Our we"
+        "Sign up for the FREE insurance masterclass from Ditto",
+        "In today\u2019s episode, we explore why FMCG companies are reporting strong revenue growth but struggling to grow their profits at the same pace."
       ],
-      "whyItMatters": "Distilled from NPR Planet Money so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6090506/wonderful-life-bank-run-movie-club",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc4%2F3e%2F5d1819944c90bcd19ceacb21d1ee%2F5e27f4a0-0ac3-45c5-8781-6a43a425a052.png",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from NPR Planet Money?",
-        "options": [
-          "Captures the core thesis quickly and links to the full episode if you want depth",
-          "Replaces all primary thinking",
-          "Removes the need for active recall"
-        ],
-        "correctIndex": 0,
-        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
-      }
-    },
-    {
-      "id": "pod-npr-planet-money-1-20261226",
-      "edition": "evening",
-      "category": "Markets",
-      "source": "Podcasts",
-      "pubDate": "NPR Planet Money \u2022 Dec 26, 2026",
-      "title": "The Santa Suit (update)",
-      "hook": "This old lawsuit turned out to predict a lot about how business would behave in 2026. The fight was over the following: Are Santa suits clothing? This is a serious question that affects all ...",
-      "takeaways": [
-        "We did a show in 2015 about this case.",
-        "This old lawsuit turned out to predict a lot about how business would behave in 2026.",
-        "(Note: A version of this episode originally ran in 2015 .) Read: Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life Our"
-      ],
-      "whyItMatters": "Distilled from NPR Planet Money so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F90%2F1334ecb5456fa908531d79da3761%2Fa23312d6-f480-4231-991b-c1ebe9675605.png",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from NPR Planet Money?",
-        "options": [
-          "Captures the core thesis quickly and links to the full episode if you want depth",
-          "Replaces all primary thinking",
-          "Removes the need for active recall"
-        ],
-        "correctIndex": 0,
-        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
-      }
-    },
-    {
-      "id": "pod-npr-planet-money-2-20261226",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "Podcasts",
-      "pubDate": "NPR Planet Money \u2022 Dec 26, 2026",
-      "title": "Beware: the skincare sales trap",
-      "hook": "This episode is a warning for holiday shoppers. If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French ...",
-      "takeaways": [
-        "If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French nam",
-        "Read: - Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life - Our weekly longform Planet Money newsletter - Our weekly In",
-        "Learn more at plus.npr.org ."
-      ],
-      "whyItMatters": "Distilled from NPR Planet Money so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2Fc3%2F72ca2050424f8202a6fa4d1c1191%2Fde108d91-f6de-4519-8671-08bf39bd802a.png",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from NPR Planet Money?",
-        "options": [
-          "Captures the core thesis quickly and links to the full episode if you want depth",
-          "Replaces all primary thinking",
-          "Removes the need for active recall"
-        ],
-        "correctIndex": 0,
-        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
-      }
-    },
-    {
-      "id": "pod-npr-the-indicator-0-20261226",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "Podcasts",
-      "pubDate": "NPR The Indicator \u2022 Dec 26, 2026",
-      "title": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
-      "hook": "Rage. That\u2019s what consumers are feeling right now. Just think about the modern consumer experience: hidden fees, ballooning customer support wait times (perpetually experiencing higher call ...",
-      "takeaways": [
-        "Support public media by subscribing to NPR+ and enjoy perks for over 25 podcasts like this one.",
-        "Your Next Listen \u2013Over 2,000 episodes in our archive on the NPR App Connect with The Indicator from Planet Money \u2013 The Indicator newsletter \u2014 a w",
-        "Learn more at plus.npr.org ."
-      ],
-      "whyItMatters": "Distilled from NPR The Indicator so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6081630/consumers-are-mad-as-hell-and-arent-going-to-take-it-anymore-encore",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+2+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff7%2F66%2F7b086767441f8946c19f9fd548a6%2F5cbaa84a-8d23-4eea-8500-28268305882e.jpg",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from NPR The Indicator?",
-        "options": [
-          "Captures the core thesis quickly and links to the full episode if you want depth",
-          "Replaces all primary thinking",
-          "Removes the need for active recall"
-        ],
-        "correctIndex": 0,
-        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
-      }
-    },
-    {
-      "id": "pod-npr-the-indicator-1-20261226",
-      "edition": "evening",
-      "category": "Markets",
-      "source": "Podcasts",
-      "pubDate": "NPR The Indicator \u2022 Dec 26, 2026",
-      "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
-      "hook": "Help us pick the economic story that defined 2026! Was it sky high oil prices? An increasingly AI-centered stock market? Or the 10-Year Treasury yield? Let us know who made the best argument...",
-      "takeaways": [
-        "Or the 10-Year Treasury yield?",
-        "An increasingly AI-centered stock market?",
-        "Help us pick the economic story that defined 2026!"
-      ],
-      "whyItMatters": "Distilled from NPR The Indicator so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F06%2F926434fa471bb9e0e3372dbc4033%2Fe87afbad-37d0-409e-994a-3be1169233d8.jpg",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from NPR The Indicator?",
-        "options": [
-          "Captures the core thesis quickly and links to the full episode if you want depth",
-          "Replaces all primary thinking",
-          "Removes the need for active recall"
-        ],
-        "correctIndex": 0,
-        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
-      }
-    },
-    {
-      "id": "pod-npr-the-indicator-2-20261226",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "Podcasts",
-      "pubDate": "NPR The Indicator \u2022 Dec 26, 2026",
-      "title": "Is Cheesecake Factory the G.O.A.T. of restaurant chains?",
-      "hook": "Perhaps no business is having a swaggier year than The Cheesecake Factory. From memes to share price, the notoriously expansive American restaurant chain is everywhere in popular culture. Ho...",
-      "takeaways": [
-        "Episode description here.",
-        "Support public media by subscribing to NPR+ and enjoy perks for over 25 podcasts like this one.",
-        "Your Next Listen \u2013 Chasing the American Dream at Outback Steakhouse \u2013Over 2,000 episodes in our archive on the NPR App Connect with The Indicator"
-      ],
-      "whyItMatters": "Distilled from NPR The Indicator so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6085752/is-cheesecake-factory-the-g-o-a-t-of-restaurant-chains",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F6f%2Fe74a4fd94074abb95d3ad3f02b81%2F374542e1-99ce-4bc4-a302-888b752abcb8.jpg",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from NPR The Indicator?",
-        "options": [
-          "Captures the core thesis quickly and links to the full episode if you want depth",
-          "Replaces all primary thinking",
-          "Removes the need for active recall"
-        ],
-        "correctIndex": 0,
-        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
-      }
-    },
-    {
-      "id": "pod-a16z-podcast-0-20261226",
-      "edition": "morning",
-      "category": "Tech/AI",
-      "source": "Podcasts",
-      "pubDate": "a16z Podcast \u2022 Dec 26, 2026",
-      "title": "REPLAY: Inside Apple Software Design [2019]",
-      "hook": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple devel...",
-      "takeaways": [
-        "For more details please see a16z.com/disclosures.",
-        "a16z and its affiliates may maintain investments in the companies discussed.",
-        "Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple develo"
-      ],
-      "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+      "whyItMatters": "Distilled from Finshots Daily so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/finshots/episodes/The-curious-case-of-FMCG-companies-making-more-but-earning-less-e3ut6ub",
       "imageUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-base-rates",
+      "relatedModelId": "mm-second-order",
       "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
+        "question": "What is the main advantage of reviewing a 60-second brief from Finshots Daily?",
         "options": [
           "Captures the core thesis quickly and links to the full episode if you want depth",
           "Replaces all primary thinking",
@@ -1288,24 +1119,23 @@
       }
     },
     {
-      "id": "pod-a16z-podcast-1-20261226",
+      "id": "pod-finshots-daily-1-20261226",
       "edition": "evening",
-      "category": "Tech/AI",
+      "category": "Markets",
       "source": "Podcasts",
-      "pubDate": "a16z Podcast \u2022 Dec 26, 2026",
-      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
-      "hook": "What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, f...",
+      "pubDate": "Finshots Daily \u2022 Dec 26, 2026",
+      "title": "Why Kwality Wall's wants to scoop up Go Zero",
+      "hook": "In today\u2019s episode, we explore why an established ice cream brand like Kwality Wall\u2019s decided to acquire a relatively small startup like Go Zero. Sign up for the FREE insurance masterclass f...",
       "takeaways": [
-        "For more details please see a16z.com/disclosures.",
-        "a16z and its affiliates may maintain investments in the companies discussed.",
-        "This conversation originally appeared on Starting Greatness and was cross-posted to the a16z feed."
+        "In today\u2019s episode, we explore why an established ice cream brand like Kwality Wall\u2019s decided to acquire a relatively small startup like Go Zero.",
+        "Sign up for the FREE insurance masterclass from Ditto"
       ],
-      "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
+      "whyItMatters": "Distilled from Finshots Daily so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/finshots/episodes/Why-Kwality-Walls-wants-to-scoop-up-Go-Zero-e3uqu2o",
       "imageUrl": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-occams-razor",
+      "relatedModelId": "mm-second-order",
       "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
+        "question": "What is the main advantage of reviewing a 60-second brief from Finshots Daily?",
         "options": [
           "Captures the core thesis quickly and links to the full episode if you want depth",
           "Replaces all primary thinking",
@@ -1316,24 +1146,359 @@
       }
     },
     {
-      "id": "pod-a16z-podcast-2-20261226",
+      "id": "pod-finshots-daily-2-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "Finshots Daily \u2022 Dec 26, 2026",
+      "title": "Why is India celebrating a 17% US tariff?",
+      "hook": "In today's episode, we unpack the unusual math behind the new India-US interim trade deal and what it actually means for India. Sign up for the FREE insurance masterclass from Ditto",
+      "takeaways": [
+        "Sign up for the FREE insurance masterclass from Ditto",
+        "In today's episode, we unpack the unusual math behind the new India-US interim trade deal and what it actually means for India."
+      ],
+      "whyItMatters": "Distilled from Finshots Daily so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/finshots/episodes/Why-is-India-celebrating-a-17-US-tariff-e3uo379",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from Finshots Daily?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-paisa-vaisa-0-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "Paisa Vaisa \u2022 Dec 26, 2026",
+      "title": "How to Build Wealth with Mutual Funds: SIPs, Investing Mistakes and More",
+      "hook": "Are you investing in mutual funds the right way? Is chasing higher returns actually helping you build wealth? In this episode of Paisa Vaisa, Anupam Gupta sits down with Madhu Nair, CEO of B...",
+      "takeaways": [
+        "Tune in to Paisa Vaisa for an insightful conversation on money, investing and wealth creation.",
+        "Drawing on nearly three decades of experience in asset management, Madhu shares his outlook on Indian equities, the growing power of SIPs, and ho",
+        "In this episode of Paisa Vaisa, Anupam Gupta sits down with Madhu Nair, CEO of Baroda BNP Paribas Mutual Fund, to explore the changing landscape"
+      ],
+      "whyItMatters": "Distilled from Paisa Vaisa so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://omny.fm/shows/paisa-vaisa-with-anupam-gupta/how-to-build-wealth-with-mutual-funds-sips-investing-mistakes-and-more",
+      "imageUrl": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/8794787a-579f-41c7-ac32-b51f0146277f/image.jpg?t=1797191810&size=Large",
+      "relatedModelId": "mm-compounding-flywheel",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from Paisa Vaisa?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-paisa-vaisa-1-20261226",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "Paisa Vaisa \u2022 Dec 26, 2026",
+      "title": "What Warren Buffett Understood About Compounding With Kalpen Parekh | Paisa Vaisa",
+      "hook": "What can Warren Buffett teach us about building wealth beyond picking the right stocks? Kalpen Parekh\u2019s answer starts with time and the discipline to stay invested. Kalpen Parekh, Managing D...",
+      "takeaways": [
+        "He also shares his own \u20b9100 investment allocation and the Buffett lesson he believes every investor should understand.",
+        "Listen on Spotify, Apple Podcasts, Amazon Music, JioSaavn, Gaana & more Watch full episodes right here on YouTube Explore more at ivmpodcasts.com",
+        "Why does an SIP sometimes feel like it isn\u2019t working?"
+      ],
+      "whyItMatters": "Distilled from Paisa Vaisa so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://omny.fm/shows/paisa-vaisa-with-anupam-gupta/what-warren-buffett-understood-about-compounding-with-kalpen-parekh-paisa-vaisa",
+      "imageUrl": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/3a6f5a3e-5a58-4b47-80bb-b518010b8826/image.jpg?t=1796624216&size=Large",
+      "relatedModelId": "mm-compounding-flywheel",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from Paisa Vaisa?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-paisa-vaisa-2-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "Paisa Vaisa \u2022 Dec 26, 2026",
+      "title": "Why a Great Business Can Become Its Own Biggest Threat | Paisa Vaisa",
+      "hook": "A great company can still disappoint its investors. So what separates a business that creates wealth for decades from one that loses its way? Saurabh Mukherjea, Founder and CIO, and Salil De...",
+      "takeaways": [
+        "So what separates a business that creates wealth for decades from one that loses its way?",
+        "Drawing from their book The Art of Enduring - How Great Companies Turn Crisis into Opportunity , they explore five familiar names: Bajaj Finance",
+        "Listen on Spotify, Apple Podcasts, Amazon Music, JioSaavn, Gaana & more Watch full episodes right here on YouTube Explore more at ivmpodcasts.com"
+      ],
+      "whyItMatters": "Distilled from Paisa Vaisa so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://omny.fm/shows/paisa-vaisa-with-anupam-gupta/why-a-great-business-can-become-its-own-biggest-threat-paisa-vaisa",
+      "imageUrl": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/fc5c1e53-77c5-4929-b856-b51101650f13/image.jpg?t=1795989114&size=Large",
+      "relatedModelId": "mm-compounding-flywheel",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from Paisa Vaisa?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-indian-silicon-valley-0-20261226",
       "edition": "morning",
       "category": "Tech/AI",
       "source": "Podcasts",
-      "pubDate": "a16z Podcast \u2022 Dec 26, 2026",
-      "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
-      "hook": "For this holiday replay, we\u2019re revisiting our 2022 conversation with Neal Stephenson, who coined the term \u201cmetaverse\u201d in Snow Crash three decades earlier and was then building Lamina1, a blo...",
+      "pubDate": "Indian Silicon Valley \u2022 Dec 26, 2026",
+      "title": "E258 - He Is Fixing India\u2019s Hair Loss Problem | Anand Dureja, Evoke",
+      "hook": "Most people dealing with hair loss feel alone. Embarrassed. Like they\u2019re the only one. Anand Dureja felt that too, and built an entire company so nobody else has to go through it alone. Anan...",
       "takeaways": [
-        "For more details please see a16z.com/disclosures.",
-        "a16z and its affiliates may maintain investments in the companies discussed.",
-        "For this holiday replay, we\u2019re revisiting our 2022 conversation with Neal Stephenson, who coined the term \u201cmetaverse\u201d in Snow Crash three decades"
+        "In 2022, he co-founded Evoke, a tech-enabled, affordable hair loss clinic chain built for the 60% of Indian men who will experience significant h",
+        "In just two years, Evoke has scaled to multiple cities, cracked single-unit economics, and built a repeat patient model where trust does what mar",
+        "\ud83d\udccc Timestamps 00:00 \u2013 Trailer 01:11 \u2013 Introduction 03:33 \u2013 Why Evoke Was Built to Solve Hair Loss 07:26 \u2013 Understanding the Hair Loss Customer 12"
       ],
-      "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
-      "sourceUrl": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea",
-      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-goodharts-law",
+      "whyItMatters": "Distilled from Indian Silicon Valley so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/indian-silicon-valley/episodes/E258---He-Is-Fixing-Indias-Hair-Loss-Problem--Anand-Dureja--Evoke-e3qkf6p",
+      "imageUrl": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-compounding-flywheel",
       "quiz": {
-        "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
+        "question": "What is the main advantage of reviewing a 60-second brief from Indian Silicon Valley?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-indian-silicon-valley-1-20261226",
+      "edition": "evening",
+      "category": "Tech/AI",
+      "source": "Podcasts",
+      "pubDate": "Indian Silicon Valley \u2022 Dec 26, 2026",
+      "title": "E257 - India's Most Profitable Unicorn Nobody Talks About | Vasant, OfBusiness On ISV",
+      "hook": "\u20b922,000 Crore revenue. \u20b9603 Crore profit. Profitable from day one. And most people have never heard of them. This is India's biggest secret startup. Vasant Sridhar is the Co-Founder & CSO of...",
+      "takeaways": [
+        "\u20b922,000 Crore revenue.",
+        "45% of India's exports.",
+        "40% of India's employment."
+      ],
+      "whyItMatters": "Distilled from Indian Silicon Valley so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/indian-silicon-valley/episodes/E257---Indias-Most-Profitable-Unicorn-Nobody-Talks-About--Vasant--OfBusiness-On-ISV-e3qkevd",
+      "imageUrl": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from Indian Silicon Valley?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-indian-silicon-valley-2-20261226",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Podcasts",
+      "pubDate": "Indian Silicon Valley \u2022 Dec 26, 2026",
+      "title": "E256 - The Milkbasket Founder Is Back - With a $15M Bet Against Quick Commerce | Anant Goel, Handpickd",
+      "hook": "Your spices were ground 3 months ago. Your milk lasts 15 days. And nobody told you. Anant Goel found out \u2014 and built an entire company to fix it. Anant Goel co-founded Milkbasket in 2015 \u2014 p...",
+      "takeaways": [
+        "Your milk lasts 15 days.",
+        "Your spices were ground 3 months ago.",
+        "What if the milk in your fridge lasts 15 days because of what they put in \u2014 or took out?"
+      ],
+      "whyItMatters": "Distilled from Indian Silicon Valley so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/indian-silicon-valley/episodes/E256---The-Milkbasket-Founder-Is-Back---With-a-15M-Bet-Against-Quick-Commerce--Anant-Goel--Handpickd-e3qkeq6",
+      "imageUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-compounding-flywheel",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from Indian Silicon Valley?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-the-seen-the-unseen-0-20261226",
+      "edition": "morning",
+      "category": "India",
+      "source": "Podcasts",
+      "pubDate": "The Seen & The Unseen \u2022 Dec 26, 2026",
+      "title": "Ep 459: Sadanand Dhume Casts a Clear Eye on India",
+      "hook": "There are many reasons to worry about India, such as the threats to our pluralism, our economy and our democracy. Sadanand Dhume joins Amit Varma in episode 459 of The Seen and the Unseen to...",
+      "takeaways": [
+        "300 Ramayanas \u2014 AK Ramanujan.",
+        "Use the code UNSEEN for Rs 2500 off.",
+        "Subscribe right away to The India Uncut Newsletter !"
+      ],
+      "whyItMatters": "Distilled from The Seen & The Unseen so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://seenunseen.in/",
+      "imageUrl": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-compounding-flywheel",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from The Seen & The Unseen?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-the-seen-the-unseen-1-20261226",
+      "edition": "evening",
+      "category": "India",
+      "source": "Podcasts",
+      "pubDate": "The Seen & The Unseen \u2022 Dec 26, 2026",
+      "title": "Ep 458: Meher Mirza's Love Letter to Mumbai",
+      "hook": "How can we truly understand the past and present of a city? Through food! Meher Mirza joins Amit Varma in episode 458 of The Seen and the Unseen to take us through the rich history of Mumbai...",
+      "takeaways": [
+        "Subscribe right away to The India Uncut Newsletter !",
+        "The Surface Area of Serendipity -- Episode 39 of Everything is Everything.",
+        "From Cairo to Delhi With Max Rodenbeck \u2014 Episode 281 of The Seen and the Unseen."
+      ],
+      "whyItMatters": "Distilled from The Seen & The Unseen so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://seenunseen.in/",
+      "imageUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from The Seen & The Unseen?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-the-seen-the-unseen-2-20261226",
+      "edition": "morning",
+      "category": "India",
+      "source": "Podcasts",
+      "pubDate": "The Seen & The Unseen \u2022 Dec 26, 2026",
+      "title": "Ep 457: Sandeep Menon Enters the Heart of Indian Sport",
+      "hook": "Does India have a sporting culture? Are we a footballing nation? Yes and yes, emphatically so. Sandeep Menon joins Amit Varma in episode 457 of The Seen and the Unseen to share his insights ...",
+      "takeaways": [
+        "The Commonwealth Of Cricket -- Ramachandra Guha.",
+        "Subscribe right away to The India Uncut Newsletter !",
+        "The Sharda Ugra Files \u2014 Episode 220 of The Seen and the Unseen."
+      ],
+      "whyItMatters": "Distilled from The Seen & The Unseen so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://seenunseen.in/",
+      "imageUrl": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from The Seen & The Unseen?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-wtf-is-with-nikhil-kamath-0-20261226",
+      "edition": "morning",
+      "category": "Leadership",
+      "source": "Podcasts",
+      "pubDate": "WTF is with Nikhil Kamath \u2022 Dec 26, 2026",
+      "title": "The Price of Being an Entrepreneur | The Other Side of Entrepreneurship | Official Trailer",
+      "hook": "One of the suggestions that came up in this conversation was that we need role models for failure. Try naming one. Did the person you thought of go on to become very successful? If you have ...",
+      "takeaways": [
+        "Gaurav Munjal, Founder of Unacademy LinkedIn: https://www.linkedin.com/in/gauravmunjal8/ Twitter: https://x.com/gauravmunjal Instagram: https://w",
+        "Full episode coming soon.",
+        "The Other Side of Entrepreneurship."
+      ],
+      "whyItMatters": "Distilled from WTF is with Nikhil Kamath so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://listen.hubhopper.com/episode/the-price-of-being-an-entrepreneur-the-other-side-of-entrepreneurship-official-trailer/33078016",
+      "imageUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-parkinsons-law",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from WTF is with Nikhil Kamath?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-wtf-is-with-nikhil-kamath-1-20261226",
+      "edition": "evening",
+      "category": "Leadership",
+      "source": "Podcasts",
+      "pubDate": "WTF is with Nikhil Kamath \u2022 Dec 26, 2026",
+      "title": "If UPI Is Free, Who Pays for It? | PhonePe, Razorpay & NPCI | WTF is Payments?",
+      "hook": "Access the full data and references used in this episode below. Open the Canva Research Document Please open this alongside the episode while watching. We scan a QR code, enter a PIN, and mo...",
+      "takeaways": [
+        "2:57:57 Is AI in a bubble?",
+        "3:16:01 Who benefits from AI?",
+        "1:33:08 Can new banks and startups compete in India?"
+      ],
+      "whyItMatters": "Distilled from WTF is with Nikhil Kamath so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://listen.hubhopper.com/episode/if-upi-is-free-who-pays-for-it-phonepe-razorpay-npci-wtf-is-payments/33064988",
+      "imageUrl": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-asymmetric-barbell",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from WTF is with Nikhil Kamath?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-wtf-is-with-nikhil-kamath-2-20261226",
+      "edition": "morning",
+      "category": "Leadership",
+      "source": "Podcasts",
+      "pubDate": "WTF is with Nikhil Kamath \u2022 Dec 26, 2026",
+      "title": "Is AI a Bubble? I Asked the People Building It | WTF is AI?",
+      "hook": "Access the full data and references used in this episode below. Please open this alongside the episode while watching. https://canva.link/jzw1hvv14z38mew Footage Credits & Sources 1. Elon Mu...",
+      "takeaways": [
+        "2:07:10 Are AI Safety Warnings Sincere?",
+        "2:14:41 What Comes After the Smartphone?",
+        "2:09:04 How Would You Spend Your Last Month?"
+      ],
+      "whyItMatters": "Distilled from WTF is with Nikhil Kamath so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://listen.hubhopper.com/episode/is-ai-a-bubble-i-asked-the-people-building-it-wtf-is-ai/33064039",
+      "imageUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-margin-of-safety",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from WTF is with Nikhil Kamath?",
         "options": [
           "Captures the core thesis quickly and links to the full episode if you want depth",
           "Replaces all primary thinking",
@@ -1634,7 +1799,7 @@
       ],
       "whyItMatters": "Tracking open research papers highlights capabilities 6\u201312 months before commercial rollout.",
       "sourceUrl": "https://arxiv.org/abs/2612.39780",
-      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-goodharts-law",
       "quiz": {
         "question": "Why follow open-access preprints before commercial product launches?",
@@ -1662,7 +1827,7 @@
       ],
       "whyItMatters": "Tracking open research papers highlights capabilities 6\u201312 months before commercial rollout.",
       "sourceUrl": "https://arxiv.org/abs/2612.39815",
-      "imageUrl": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-compounding-flywheel",
       "quiz": {
         "question": "Why follow open-access preprints before commercial product launches?",

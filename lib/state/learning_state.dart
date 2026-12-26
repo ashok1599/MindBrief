@@ -143,6 +143,8 @@ class LearningState extends ChangeNotifier {
 
   String savedNoteFor(String briefId) => _savedNotes[briefId] ?? '';
 
+  List<BriefReel> get allBriefs => List.unmodifiable(_briefs);
+
   List<BriefReel> get mentalModels => _briefs
       .where((reel) => reel.category == BriefCategory.mentalModels)
       .toList();

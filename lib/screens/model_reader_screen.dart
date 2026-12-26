@@ -176,6 +176,30 @@ class _ModelReaderScreenState extends State<ModelReaderScreen> {
                               });
                             },
                             onDone: () => Navigator.of(context).pop(),
+                            onNextModel: () {
+                              final models = widget.state.mentalModels;
+                              final next = models.firstWhere(
+                                (m) =>
+                                    m.id != widget.model.id &&
+                                    !widget.state.isBriefQuizDone(m.id),
+                                orElse: () => models.firstWhere(
+                                  (m) => m.id != widget.model.id,
+                                  orElse: () => widget.model,
+                                ),
+                              );
+                              if (next.id == widget.model.id) {
+                                Navigator.of(context).pop();
+                                return;
+                              }
+                              Navigator.of(context).pushReplacement(
+                                MaterialPageRoute<void>(
+                                  builder: (_) => ModelReaderScreen(
+                                    model: next,
+                                    state: widget.state,
+                                  ),
+                                ),
+                              );
+                            },
                           ),
                         ],
                       ),
@@ -227,6 +251,19 @@ class _VisualConceptCardState extends State<_VisualConceptCard> {
       case 'mm-margin-of-safety':
         final buffer = (1.2 + _slider * 1.8).toStringAsFixed(1);
         return '${buffer}x Safety Buffer against unexpected shocks';
+      case 'mm-network-effects':
+        final users = (10 + _slider * 90).round();
+        final links = (users * (users - 1) / 200).round();
+        return '$users users → ~${links}x connection density';
+      case 'mm-bayes-theorem':
+        final prior = (20 + _slider * 65).round();
+        return 'Evidence Weight → Confidence shifts to $prior%';
+      case 'mm-mr-market':
+        final discount = (5 + _slider * 35).round();
+        return 'Market Dip -$discount% → Margin of Safety widens';
+      case 'mm-eisenhower-matrix':
+        final q2 = (20 + _slider * 60).round();
+        return '$q2% Focus on Quadrant 2 (Important, Not Urgent)';
       default:
         final step = (_slider * 3.99).floor().clamp(0, 3) + 1;
         return 'Interactive Lens • Stage $step / 4';
@@ -508,6 +545,7 @@ class _VisualQuizCard extends StatelessWidget {
     required this.earnedNow,
     required this.onSelect,
     required this.onDone,
+    required this.onNextModel,
   });
 
   final BriefReel model;
@@ -516,6 +554,7 @@ class _VisualQuizCard extends StatelessWidget {
   final int earnedNow;
   final ValueChanged<int> onSelect;
   final VoidCallback onDone;
+  final VoidCallback onNextModel;
 
   @override
   Widget build(BuildContext context) {
@@ -607,20 +646,38 @@ class _VisualQuizCard extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 16),
-            SizedBox(
-              width: double.infinity,
-              child: FilledButton(
-                onPressed: onDone,
-                style: FilledButton.styleFrom(
-                  backgroundColor: Colors.white,
-                  foregroundColor: Colors.black,
-                  padding: const EdgeInsets.symmetric(vertical: 14),
+            Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton(
+                    onPressed: onDone,
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: Colors.white,
+                      side: const BorderSide(color: Colors.white24),
+                      padding: const EdgeInsets.symmetric(vertical: 14),
+                    ),
+                    child: const Text(
+                      'Done',
+                      style: TextStyle(fontWeight: FontWeight.w600),
+                    ),
+                  ),
                 ),
-                child: const Text(
-                  'Done',
-                  style: TextStyle(fontWeight: FontWeight.w700),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: FilledButton(
+                    onPressed: onNextModel,
+                    style: FilledButton.styleFrom(
+                      backgroundColor: Colors.white,
+                      foregroundColor: Colors.black,
+                      padding: const EdgeInsets.symmetric(vertical: 14),
+                    ),
+                    child: const Text(
+                      'Next Model →',
+                      style: TextStyle(fontWeight: FontWeight.w700),
+                    ),
+                  ),
                 ),
-              ),
+              ],
             ),
           ],
         ],

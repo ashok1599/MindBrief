@@ -163,13 +163,15 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
   Future<void> _openOriginalSourceSheet(BriefReel reel) async {
     final uri = Uri.tryParse(reel.sourceUrl);
     if (uri != null && (uri.scheme == 'http' || uri.scheme == 'https')) {
-      try {
-        final launched = await launchUrl(
-          uri,
-          mode: LaunchMode.externalApplication,
-        );
-        if (launched) return;
-      } catch (_) {}
+      for (final mode in const [
+        LaunchMode.externalApplication,
+        LaunchMode.inAppBrowserView,
+      ]) {
+        try {
+          final launched = await launchUrl(uri, mode: mode);
+          if (launched) return;
+        } catch (_) {}
+      }
     }
     if (!mounted) return;
     await showModalBottomSheet<void>(
@@ -704,10 +706,11 @@ class _BriefReelCardState extends State<_BriefReelCard> {
           ),
         ),
 
-        // Eye-level Editorial Reading Card (leaves top ~30% photo clearly visible)
+        // Eye-level Editorial Reading Card (~75% of screen, top ~20% photo visible)
         Positioned(
           left: 12,
           right: 68,
+          top: (MediaQuery.sizeOf(context).height * 0.19).clamp(104.0, 200.0),
           bottom: 14,
           child: Container(
             padding: const EdgeInsets.fromLTRB(0, 12, 0, 12),
@@ -724,7 +727,6 @@ class _BriefReelCardState extends State<_BriefReelCard> {
               ],
             ),
             child: Column(
-              mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 // Clear Reel Counter + First-Card Swipe Guide
@@ -839,9 +841,8 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                     ),
                   ),
 
-                // 3-Slide Carousel sized cleanly to content
-                SizedBox(
-                  height: widget.reel.intuitionHook != null ? 275 : 195,
+                // 3-Slide Carousel filling ~75% screen card
+                Expanded(
                   child: PageView(
                   controller: _slideController,
                   onPageChanged: (i) => setState(() => _slideIndex = i),
@@ -1665,11 +1666,9 @@ class _ShareInsightSheet extends StatelessWidget {
                   onPressed: () async {
                     Navigator.of(context).pop();
                     try {
-                      await SharePlus.instance.share(
-                        ShareParams(
-                          text: _formattedText(),
-                          subject: reel.title,
-                        ),
+                      await Share.share(
+                        _formattedText(),
+                        subject: reel.title,
                       );
                     } catch (_) {
                       await Clipboard.setData(
