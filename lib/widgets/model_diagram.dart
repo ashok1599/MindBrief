@@ -145,6 +145,43 @@ enum DiagramKind {
         accent: const Color(0xFFFBBF24),
         caption: 'Shared Upside ↔ Shared Downside',
       );
+    case 'mm-loss-aversion':
+    case 'mm-black-swan':
+    case 'mm-mean-reversion':
+      return (
+        kind: DiagramKind.curve,
+        accent: const Color(0xFFF87171),
+        caption: 'Asymmetric Pain & Tail Reality',
+      );
+    case 'mm-anchoring-bias':
+    case 'mm-availability-heuristic':
+    case 'mm-social-proof':
+    case 'mm-fundamental-attribution':
+    case 'mm-steelmanning':
+      return (
+        kind: DiagramKind.split,
+        accent: const Color(0xFFA78BFA),
+        caption: 'Perception Bias vs. Objective Base Rate',
+      );
+    case 'mm-dunning-kruger':
+    case 'mm-galls-law':
+    case 'mm-brooks-law':
+    case 'mm-bottleneck-toc':
+      return (
+        kind: DiagramKind.loop,
+        accent: const Color(0xFF38BDF8),
+        caption: 'System Evolution & Throughput Limits',
+      );
+    case 'mm-moats-porter':
+    case 'mm-prisoners-dilemma':
+    case 'mm-tragedy-commons':
+    case 'mm-bikeshedding':
+    case 'mm-two-way-doors':
+      return (
+        kind: DiagramKind.concentric,
+        accent: const Color(0xFF34D399),
+        caption: 'Incentives, Moats & Decision Speed',
+      );
     case 'mm-second-order':
     case 'mm-inversion':
     case 'mm-base-rates':
@@ -195,6 +232,11 @@ String modelDomainFor(String id) {
     case 'mm-sunk-cost':
     case 'mm-switching-costs':
     case 'mm-lollapalooza':
+    case 'mm-loss-aversion':
+    case 'mm-anchoring-bias':
+    case 'mm-moats-porter':
+    case 'mm-black-swan':
+    case 'mm-mean-reversion':
       return 'Markets & Risk';
     case 'mm-network-effects':
     case 'mm-conways-law':
@@ -203,6 +245,9 @@ String modelDomainFor(String id) {
     case 'mm-chestertons-fence':
     case 'mm-antifragility':
     case 'mm-first-principles':
+    case 'mm-galls-law':
+    case 'mm-bottleneck-toc':
+    case 'mm-tragedy-commons':
       return 'Systems & AI';
     case 'mm-echo-clarify':
     case 'mm-hanlons-razor':
@@ -211,6 +256,11 @@ String modelDomainFor(String id) {
     case 'mm-attention-residue':
     case 'mm-feynman-technique':
     case 'mm-ooda-loop':
+    case 'mm-fundamental-attribution':
+    case 'mm-brooks-law':
+    case 'mm-bikeshedding':
+    case 'mm-two-way-doors':
+    case 'mm-steelmanning':
       return 'Leadership';
     default:
       return 'Decision';

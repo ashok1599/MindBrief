@@ -1,6 +1,6 @@
 import 'package:bitewise/models/brief_reel.dart';
 
-/// Additional evergreen mental models (13-35) for Builders, Operators & Investors.
+/// Additional evergreen mental models (13-52) for Builders, Operators & Investors.
 const List<BriefReel> extraMentalModels = [
   BriefReel(
     id: 'mm-first-principles',
@@ -690,6 +690,516 @@ const List<BriefReel> extraMentalModels = [
       correctIndex: 1,
       explanation:
           'Shared downside forces rigor and honesty in forecasts and execution.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-loss-aversion',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Loss Aversion',
+    hook: 'Losing ₹10,000 hurts roughly twice as much psychologically as gaining ₹10,000 feels good.',
+    takeaways: [
+      'Kahneman & Tversky showed humans take irrational risks to avoid locking in a loss.',
+      'In markets, loss aversion makes investors hold falling losers too long and sell winners early.',
+      'Pre-commit exit rules and position sizing before entering any trade or project.',
+    ],
+    whyItMatters:
+        'Recognizing loss aversion stops emotional panic-holding and sharpens risk discipline.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Loss_aversion',
+    imageUrl:
+        'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'How does Loss Aversion distort investing decisions?',
+      options: [
+        'It makes investors ignore all risk',
+        'People feel losses ~2x more strongly than gains, leading to holding losers too long',
+        'It guarantees higher returns on index funds',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Pain of realizing a loss often traps investors in declining positions.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-anchoring-bias',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Anchoring Bias',
+    hook: 'The first number you hear silently pulls every estimate and negotiation that follows.',
+    takeaways: [
+      'A stock’s 52-week high or an initial salary quote anchors your sense of "fair value."',
+      'Always value an asset or offer from fresh fundamentals before looking at past prices.',
+      'In negotiations, set a well-researched first anchor early.',
+    ],
+    whyItMatters:
+        'Prevents irrelevant historical numbers from hijacking pricing, hiring, and investing judgment.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Anchoring_effect',
+    imageUrl:
+        'https://images.unsplash.com/photo-1554224154-22dec7ec8818?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'How do you defend against Anchoring Bias when evaluating a stock?',
+      options: [
+        'Compare only against its all-time high price',
+        'Estimate intrinsic value from cash flows and multiples before checking past highs',
+        'Wait for a round-number price target',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Independent bottom-up valuation breaks the pull of arbitrary reference prices.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-dunning-kruger',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Dunning–Kruger Effect',
+    hook: 'Beginners often feel most confident right before they discover how deep a field really is.',
+    takeaways: [
+      'A little knowledge creates "Mount Stupid" overconfidence because you cannot yet see what you miss.',
+      'Intermediate learners hit the "Valley of Despair" as complexity becomes visible.',
+      'Seek feedback from true domain veterans and test predictions against reality.',
+    ],
+    whyItMatters:
+        'Keeps founders and learners humble early and resilient when complex realities show up.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect',
+    imageUrl:
+        'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'Why do novices sometimes overestimate their skill in a new domain?',
+      options: [
+        'They lack the meta-skill needed to see their own blind spots',
+        'Novices always outperform experts',
+        'Experts deliberately hide basic rules',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Competence is required not just to do well, but also to judge what good looks like.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-availability-heuristic',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Availability Heuristic',
+    hook: 'Your brain confuses "easy to recall" with "statistically probable."',
+    takeaways: [
+      'Dramatic news crashes feel common while silent, steady risks go unnoticed.',
+      'Recent outages or viral tweets distort team priorities away from high-frequency bugs.',
+      'Always check actual base-rate frequency before reacting to vivid anecdotes.',
+    ],
+    whyItMatters:
+        'Stops sensational headlines from driving your portfolio, roadmap, or anxiety.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Availability_heuristic',
+    imageUrl:
+        'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What mistake does the Availability Heuristic cause?',
+      options: [
+        'Underweighting vivid stories',
+        'Judging probability by how easily dramatic examples come to mind',
+        'Relying too heavily on spreadsheets',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Media salience is a poor proxy for real-world statistical frequency.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-fundamental-attribution',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Fundamental Attribution Error',
+    hook: 'We blame others’ character when they stumble, but blame circumstances when we do.',
+    takeaways: [
+      'If a teammate misses a deadline, we assume laziness; if we miss, we blame traffic or overload.',
+      'Ask "What system, incentive, or constraint shaped this behavior?" before judging.',
+      'Great managers fix environments rather than labeling people.',
+    ],
+    whyItMatters:
+        'Builds empathy, sharper hiring diagnostics, and healthier cross-team trust.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Fundamental_attribution_error',
+    imageUrl:
+        'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'How does Fundamental Attribution Error skew team feedback?',
+      options: [
+        'It over-attributes others’ mistakes to personality instead of situational constraints',
+        'It ignores character completely',
+        'It makes everyone overly forgiving',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Checking situational bottlenecks reveals fixable process issues.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-social-proof',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Social Proof',
+    hook: 'In uncertainty, humans look sideways at the crowd—even when the crowd is wrong.',
+    takeaways: [
+      'Used wisely, reviews and adoption signals save research time.',
+      'Used blindly, social proof fuels IPO manias, hype cycles, and herd mistakes.',
+      'Separate genuine product utility from FOMO momentum.',
+    ],
+    whyItMatters:
+        'Helps you harness social proof in growth while staying independent in investing.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Social_proof',
+    imageUrl:
+        'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'When is Social Proof most dangerous for decision-makers?',
+      options: [
+        'When independent analysis is replaced by copying a hyped crowd',
+        'When checking verified customer retention metrics',
+        'When asking two domain experts for feedback',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Crowds amplify sentiment; verify fundamentals independently.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-galls-law',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: "Gall's Law",
+    hook: 'A complex system that works invariably evolved from a simple system that worked.',
+    takeaways: [
+      'Complex systems designed from scratch in one giant leap almost always fail.',
+      'Start with a small, working end-to-end loop—then iterate complexity only where needed.',
+      'Applies equally to microservices, startups, and personal habits.',
+    ],
+    whyItMatters:
+        'Saves months of over-engineering by forcing a working v1 before scaling architecture.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/John_Gall_(author)#Gall\'s_law',
+    imageUrl:
+        'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: "What does Gall's Law advise when building a large platform?",
+      options: [
+        'Design every future subsystem upfront before launching',
+        'Ship a simple working core first and evolve complexity step by step',
+        'Skip testing until version 3.0',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Working simple systems provide real feedback for safe evolution.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-brooks-law',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: "Brooks's Law",
+    hook: 'Adding engineers to a late software project usually makes it even later.',
+    takeaways: [
+      'New teammates need ramp-up time from your best builders, slowing output first.',
+      'Communication channels grow quadratically: n(n−1)/2 paths as headcount rises.',
+      'When behind schedule, cut scope or clarify ownership before adding headcount.',
+    ],
+    whyItMatters:
+        'Prevents panic hiring from turning a 2-week slip into a 2-month coordination jam.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Brooks%27s_law',
+    imageUrl:
+        'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: "Why does adding people to a late project often delay it further?",
+      options: [
+        'Onboarding overhead and rising communication paths slow existing builders',
+        'Computers run slower with more users',
+        'Codebases cannot be branched',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Ramp-up and coordination tax outweigh raw headcount in the short term.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-bottleneck-toc',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Theory of Constraints',
+    hook: 'Any improvement made anywhere other than the system’s bottleneck is an illusion.',
+    takeaways: [
+      'Every pipeline—factory, sales funnel, or app—has one primary throughput constraint.',
+      'Speeding up non-bottleneck steps just piles up inventory in front of the real choke point.',
+      'Identify the #1 constraint, elevate it, and repeat when the bottleneck shifts.',
+    ],
+    whyItMatters:
+        'Focuses engineering and ops effort on the single lever that actually increases output.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Theory_of_constraints',
+    imageUrl:
+        'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'According to Theory of Constraints, where should optimization focus?',
+      options: [
+        'Equally across every team regardless of throughput',
+        'Directly on the single bottleneck limiting total system flow',
+        'On the fastest step to make it even faster',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Total throughput can only rise when the limiting constraint is widened.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-moats-porter',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: "Porter's Five Forces & Moats",
+    hook: 'High profits attract fierce competition unless structural barriers protect your economics.',
+    takeaways: [
+      'Evaluate rivalry, new entrants, substitutes, buyer power, and supplier power.',
+      'Durable moats come from scale economies, network effects, switching costs, or brand.',
+      'Great management in a brutal industry rarely beats average management in a strong moat.',
+    ],
+    whyItMatters:
+        'Essential lens for picking compounding businesses and defensible startup markets.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis',
+    imageUrl:
+        'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: "Why do Porter's Five Forces matter for long-term investors?",
+      options: [
+        'They reveal whether industry structure lets a company keep high returns on capital',
+        'They predict tomorrow’s intraday stock price',
+        'They measure only marketing spend',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Competitive structure determines whether profits compound or get competed away.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-prisoners-dilemma',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: "Prisoner's Dilemma",
+    hook: 'When rivals cannot trust each other, both defect into a price war that hurts everyone.',
+    takeaways: [
+      'One-shot games reward defection; repeated games reward cooperation and reputation.',
+      'Price wars in telecom or ride-hailing are classic multi-player Prisoner’s Dilemmas.',
+      'Build transparent rules and repeat-game trust to escape race-to-the-bottom traps.',
+    ],
+    whyItMatters:
+        'Explains competitor pricing, geopolitics, and how to design win-win partnerships.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Prisoner%27s_dilemma',
+    imageUrl:
+        'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: "What changes the outcome of a Prisoner's Dilemma toward cooperation?",
+      options: [
+        'Playing anonymously once',
+        'Repeated interactions with memory, reputation, and accountability',
+        'Hiding all terms of the agreement',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Iterated games make long-term trust more profitable than one-time defection.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-tragedy-commons',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Tragedy of the Commons',
+    hook: 'Shared resources deplete when individuals keep 100% of the benefit and share the cost.',
+    takeaways: [
+      'From groundwater and fisheries to shared Slack channels and cloud budgets—unpriced commons get spammed.',
+      'Solve it with clear quotas, ownership, or usage pricing.',
+      'In engineering, shared test environments break unless teams own their hygiene.',
+    ],
+    whyItMatters:
+        'Helps leaders design sustainable incentives for shared budgets, teams, and public goods.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Tragedy_of_the_commons',
+    imageUrl:
+        'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'Why do unpriced shared resources tend to get overused?',
+      options: [
+        'Each user captures full personal gain while spreading the cost across everyone',
+        'Shared resources have infinite capacity',
+        'Users prefer paying higher fees',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Aligning usage with clear quotas or ownership prevents depletion.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-black-swan',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Black Swan Events',
+    hook: 'Rare, unpredicted outliers carry massive impact—and look obvious only in hindsight.',
+    takeaways: [
+      'Bell-curve averages fail when a single tail event wipes out 10 years of steady gains.',
+      'Don’t try to predict every Black Swan; build robustness so you survive them.',
+      'Keep liquidity, low leverage, and diverse backups.',
+    ],
+    whyItMatters:
+        'Protects portfolios and businesses from "100-year storms" that happen every decade.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Black_swan_theory',
+    imageUrl:
+        'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What is the smartest defense against Black Swan events?',
+      options: [
+        'Use maximum leverage during calm markets',
+        'Stay resilient with liquidity buffers and low fragility rather than relying on forecasts',
+        'Assume historical averages will never break',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Resilience beats prediction when extreme tail events strike.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-mean-reversion',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Regression to the Mean',
+    hook: 'Extreme hot streaks and slumps naturally drift back toward the underlying average.',
+    takeaways: [
+      'An unusually booming quarter or a top-decile mutual fund year often includes luck.',
+      'Expect extreme outliers to cool down rather than extrapolating them forever.',
+      'Judge skill over multi-cycle baselines, not single-year spikes.',
+    ],
+    whyItMatters:
+        'Stops you from buying at peak euphoria or firing a great team after one unlucky month.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Regression_toward_the_mean',
+    imageUrl:
+        'https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What does Regression to the Mean warn against?',
+      options: [
+        'Assuming extreme recent outperformance will continue indefinitely',
+        'Tracking long-term averages',
+        'Diversifying across sectors',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Extreme results blend skill with luck, and the luck component fades over time.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-steelmanning',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'Steelmanning',
+    hook: 'Articulate the strongest possible version of the opposing view before you critique it.',
+    takeaways: [
+      'Strawmanning attacks a weak caricature and teaches you nothing.',
+      'If you can state a critic’s case better than they can, you earn real credibility—and spot your own blind spots.',
+      'Ideal for architecture reviews, investment memos, and board debates.',
+    ],
+    whyItMatters:
+        'Upgrades decision quality and turns tense debates into high-trust problem solving.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Straw_man#Steelmanning',
+    imageUrl:
+        'https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'What is the core habit of Steelmanning?',
+      options: [
+        'Mocking the weakest point in a rival’s argument',
+        'Formulating the strongest, most charitable version of the opposing view before responding',
+        'Avoiding all disagreement in meetings',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Testing your thesis against the best counter-argument exposes real weaknesses.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-bikeshedding',
+    edition: BriefEdition.evening,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: "Bikeshedding (Law of Triviality)",
+    hook: 'Committees spend 45 minutes debating button colors and 2 minutes approving a ₹50 Cr budget.',
+    takeaways: [
+      'Everyone understands trivial details, so everyone weighs in; complex risks intimidate people into silence.',
+      'Notice when a meeting stalls on low-stakes bikesheds and redirect to the core risk.',
+      'Timebox cosmetic debates and assign clear single-threaded owners.',
+    ],
+    whyItMatters:
+        'Reclaims hours of leadership attention for decisions that actually move the needle.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Law_of_triviality',
+    imageUrl:
+        'https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'Why do teams spend disproportionate time on trivial topics?',
+      options: [
+        'Trivial topics are easy for everyone to opine on compared to complex core risks',
+        'Trivial topics always have higher ROI',
+        'Complex decisions require no discussion',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Accessibility invites opinions; leaders must guard time for high-stakes complexity.',
+    ),
+  ),
+  BriefReel(
+    id: 'mm-two-way-doors',
+    edition: BriefEdition.morning,
+    category: BriefCategory.mentalModels,
+    source: 'BiteWise',
+    pubDate: 'Evergreen',
+    title: 'One-Way vs. Two-Way Doors',
+    hook: 'Move fast on reversible two-way doors; save deep deliberation for irreversible one-way doors.',
+    takeaways: [
+      'Jeff Bezos’s decision speed rule: most product and UI experiments are easily reversible.',
+      'Treating two-way doors like one-way doors creates slow bureaucracy.',
+      'Reserve heavy sign-offs for irreversible bets: debt, M&A, or public trust.',
+    ],
+    whyItMatters:
+        'Doubles execution velocity without sacrificing rigor on company-defining bets.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Decision-making',
+    imageUrl:
+        'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'How should a team handle a reversible "two-way door" decision?',
+      options: [
+        'Run a 6-week committee review',
+        'Decide quickly with ~70% information and iterate from real feedback',
+        'Wait for 100% consensus across all departments',
+      ],
+      correctIndex: 1,
+      explanation:
+          'Reversible experiments are cheaper to test in reality than to debate endlessly.',
     ),
   ),
 ];

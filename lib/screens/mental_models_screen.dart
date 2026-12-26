@@ -31,17 +31,17 @@ class _MentalModelsScreenState extends State<MentalModelsScreen> {
   ];
 
   String _rankFor(int mastered) {
-    if (mastered >= 25) return 'Latticework Master';
-    if (mastered >= 15) return 'Systems Strategist';
-    if (mastered >= 6) return 'Pattern Spotter';
+    if (mastered >= 40) return 'Latticework Master';
+    if (mastered >= 24) return 'Systems Strategist';
+    if (mastered >= 10) return 'Pattern Spotter';
     return 'Apprentice Thinker';
   }
 
   String _nextMilestoneFor(int mastered, int total) {
     if (mastered >= total) return 'All $total models mastered!';
-    if (mastered < 6) return '${6 - mastered} more to reach Pattern Spotter';
-    if (mastered < 15) return '${15 - mastered} more to reach Systems Strategist';
-    if (mastered < 25) return '${25 - mastered} more to reach Latticework Master';
+    if (mastered < 10) return '${10 - mastered} more to reach Pattern Spotter';
+    if (mastered < 24) return '${24 - mastered} more to reach Systems Strategist';
+    if (mastered < 40) return '${40 - mastered} more to reach Latticework Master';
     return '${total - mastered} left to complete the full latticework';
   }
 

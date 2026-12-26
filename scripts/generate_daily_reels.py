@@ -131,6 +131,11 @@ MODEL_MATCH_RULES = [
     (("org", "team", "silo", "reorg", "architecture"), "mm-conways-law"),
     (("urgent", "important", "roadmap", "backlog"), "mm-eisenhower-matrix"),
     (("career", "founder", "leap", "conviction"), "mm-regret-minimization"),
+    (("loss", "selloff", "drawdown", "stop-loss"), "mm-loss-aversion"),
+    (("moat", "competitor", "margin", "barrier"), "mm-moats-porter"),
+    (("bottleneck", "supply chain", "constraint", "throughput"), "mm-bottleneck-toc"),
+    (("black swan", "tail risk", "shock", "pandemic"), "mm-black-swan"),
+    (("price war", "rivalry", "tariff", "game theory"), "mm-prisoners-dilemma"),
 ]
 
 
@@ -150,6 +155,8 @@ def match_mental_model(title: str, summary: str, category: str) -> str:
 
 def clean_html(raw: str) -> str:
     text = re.sub(r"<[^>]+>", " ", html.unescape(raw or ""))
+    text = text.replace("\u200b", "").replace("\xa0", " ")
+    text = re.sub(r"\s+([,.;:!?])", r"\1", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -174,12 +181,12 @@ def extract_item_link(item: ET.Element, fallback_url: str = "") -> str:
     return ""
 
 
-def trim_words(text: str, max_chars: int = 320) -> str:
+def trim_words(text: str, max_chars: int = 320, ellipsis: bool = True) -> str:
     cleaned = re.sub(r"\s+", " ", text).strip()
     if len(cleaned) <= max_chars:
         return cleaned
-    cut = cleaned[:max_chars].rsplit(" ", 1)[0].rstrip(" ,;:")
-    return f"{cut}..."
+    cut = cleaned[:max_chars].rsplit(" ", 1)[0].rstrip(" ,;:.")
+    return f"{cut}..." if ellipsis else cut
 
 
 def extract_punchy_takeaways(title: str, summary: str, context_note: str) -> list[str]:
@@ -259,6 +266,7 @@ def build_bse_filings_reels(now: dt.datetime, today_label: str) -> list[dict[str
         "certificate under reg",
     )
     reels: list[dict[str, Any]] = []
+    seen_companies: set[str] = set()
     for idx, row in enumerate((data.get("Table") or [])[:40]):
         company = (row.get("SLONGNAME") or "").strip()
         subject = clean_html(row.get("NEWSSUB") or "")
@@ -266,8 +274,12 @@ def build_bse_filings_reels(now: dt.datetime, today_label: str) -> list[dict[str
         scrip_cd = str(row.get("SCRIP_CD") or "").strip()
         if not company or not subject:
             continue
+        dedup_key = scrip_cd or company.lower()
+        if dedup_key in seen_companies:
+            continue
         if any(noise in subject.lower() for noise in skip_noise):
             continue
+        seen_companies.add(dedup_key)
         # Screener company page loads reliably on mobile with financials, AGM & filings.
         company_url = (
             f"https://www.screener.in/company/{scrip_cd}/"
@@ -280,8 +292,8 @@ def build_bse_filings_reels(now: dt.datetime, today_label: str) -> list[dict[str
             "category": "Markets",
             "source": "BSE Filings",
             "pubDate": f"{cat_name} • {today_label}",
-            "title": f"{company}: {subject[:85]}",
-            "hook": subject[:190] + ("..." if len(subject) > 190 else ""),
+            "title": trim_words(f"{company}: {subject}", 108, ellipsis=False),
+            "hook": trim_words(subject, 320),
             "takeaways": extract_punchy_takeaways(
                 company,
                 subject,
@@ -326,7 +338,7 @@ def build_india_reels(today_label: str) -> list[dict[str, Any]]:
                 title = clean_html(item.findtext("title") or "")
                 link = extract_item_link(item)
                 desc = clean_html(item.findtext("description") or "")
-                if not title or not link:
+                if not title or not link or desc.lower() in ("photo being uploaded", "image being uploaded"):
                     continue
                 reels.append({
                     "id": f"in-{idx}-{dt.datetime.now(dt.timezone.utc):%Y%m%d}-{len(reels)}",
@@ -334,7 +346,7 @@ def build_india_reels(today_label: str) -> list[dict[str, Any]]:
                     "category": category,
                     "source": source_name,
                     "pubDate": f"India Current Affairs • {today_label}" if category == "India" else today_label,
-                    "title": title[:110],
+                    "title": trim_words(title, 108, ellipsis=False),
                     "hook": trim_words(desc, 320),
                     "takeaways": extract_punchy_takeaways(
                         title,
@@ -705,9 +717,9 @@ def build_arxiv_reels(today_label: str) -> list[dict[str, Any]]:
     try:
         root = ET.fromstring(raw_xml)
         for idx, item in enumerate(root.findall(".//item")[:2]):
-            title = (item.findtext("title") or "").strip().replace("\n", " ")
+            title = clean_html(item.findtext("title") or "")
             link = extract_item_link(item)
-            desc = (item.findtext("description") or "").strip().replace("\n", " ")
+            desc = clean_html(item.findtext("description") or "")
             if not title or not link:
                 continue
             reels.append({
@@ -716,7 +728,7 @@ def build_arxiv_reels(today_label: str) -> list[dict[str, Any]]:
                 "category": "Science",
                 "source": "Nature",
                 "pubDate": today_label,
-                "title": title[:110],
+                "title": trim_words(title, 108, ellipsis=False),
                 "hook": trim_words(desc, 320),
                 "takeaways": [
                     "Fresh open-access AI research preprint from arXiv cs.AI.",

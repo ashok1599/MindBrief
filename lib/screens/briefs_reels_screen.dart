@@ -667,8 +667,11 @@ class _BriefReelCardState extends State<_BriefReelCard> {
   int _slideIndex = 0;
 
   String _ensureSentence(String raw) {
-    final s = raw.trim();
+    var s = raw.trim().replaceAll(RegExp(r'\s+'), ' ');
     if (s.isEmpty) return '';
+    if (s.endsWith('...')) {
+      s = s.substring(0, s.length - 3).trimRight();
+    }
     if (s.endsWith('.') || s.endsWith('!') || s.endsWith('?')) return s;
     return '$s.';
   }

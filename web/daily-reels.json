@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-26T08:51:21.585424+00:00",
+  "generatedAt": "2026-12-26T10:03:38.816536+00:00",
   "reels": [
     {
-      "id": "bse-503127-20261226-0",
+      "id": "bse-543942-20261226-0",
       "edition": "morning",
       "category": "Markets",
       "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Raja Bahadur International Ltd: Raja Bahadur International Ltd - 503127 - Disclosures under Reg. 29(2) of SEBI (SAST)",
-      "hook": "Raja Bahadur International Ltd - 503127 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+      "pubDate": "Company Update \u2022 Dec 26, 2026",
+      "title": "Utkarsh Small Finance Bank Ltd: Utkarsh Small Finance Bank Ltd - 543942 - Announcement under Regulation 30",
+      "hook": "Utkarsh Small Finance Bank Ltd - 543942 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
       "takeaways": [
-        "Raja Bahadur International Ltd - 503127 - Disclosures under Reg.",
-        "29(2) of SEBI (SAST) Regulations, 2011"
+        "Utkarsh Small Finance Bank Ltd - 543942 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
+        "Official BSE exchange disclosure under Company Update."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/503127/",
+      "sourceUrl": "https://www.screener.in/company/543942/",
       "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
@@ -29,73 +29,19 @@
       }
     },
     {
-      "id": "bse-503127-20261226-1",
+      "id": "bse-543654-20261226-1",
       "edition": "evening",
       "category": "Markets",
       "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Raja Bahadur International Ltd: Raja Bahadur International Ltd - 503127 - Disclosures under Reg. 29(2) of SEBI (SAST)",
-      "hook": "Raja Bahadur International Ltd - 503127 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+      "pubDate": "Company Update \u2022 Dec 26, 2026",
+      "title": "Global Health Ltd: Global Health Ltd - 543654 - Announcement under Regulation 30 (LODR)-Analyst / Investor",
+      "hook": "Global Health Ltd - 543654 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
       "takeaways": [
-        "Raja Bahadur International Ltd - 503127 - Disclosures under Reg.",
-        "29(2) of SEBI (SAST) Regulations, 2011"
+        "Global Health Ltd - 543654 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+        "Official BSE exchange disclosure under Company Update."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/503127/",
-      "imageUrl": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "Why check primary exchange filings (BSE/NSE) directly?",
-        "options": [
-          "They deliver verified disclosures and numbers before market rumors",
-          "They replace reading financial statements",
-          "They guarantee short-term price gains"
-        ],
-        "correctIndex": 0,
-        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
-      }
-    },
-    {
-      "id": "bse-532376-20261226-2",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "MRO-Tek Networks Ltd: MRO-Tek Networks Ltd - 532376 - Disclosures under Reg. 29(1) of SEBI (SAST) Regulatio",
-      "hook": "MRO-Tek Networks Ltd - 532376 - Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011",
-      "takeaways": [
-        "MRO-Tek Networks Ltd - 532376 - Disclosures under Reg.",
-        "29(1) of SEBI (SAST) Regulations, 2011"
-      ],
-      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/532376/",
-      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "Why check primary exchange filings (BSE/NSE) directly?",
-        "options": [
-          "They deliver verified disclosures and numbers before market rumors",
-          "They replace reading financial statements",
-          "They guarantee short-term price gains"
-        ],
-        "correctIndex": 0,
-        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
-      }
-    },
-    {
-      "id": "bse-503127-20261226-3",
-      "edition": "evening",
-      "category": "Markets",
-      "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Raja Bahadur International Ltd: Raja Bahadur International Ltd - 503127 - Disclosures under Reg. 29(2) of SEBI (SAST)",
-      "hook": "Raja Bahadur International Ltd - 503127 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
-      "takeaways": [
-        "Raja Bahadur International Ltd - 503127 - Disclosures under Reg.",
-        "29(2) of SEBI (SAST) Regulations, 2011"
-      ],
-      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/503127/",
+      "sourceUrl": "https://www.screener.in/company/543654/",
       "imageUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
@@ -110,20 +56,20 @@
       }
     },
     {
-      "id": "bse-503127-20261226-4",
+      "id": "bse-540358-20261226-2",
       "edition": "morning",
       "category": "Markets",
       "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Raja Bahadur International Ltd: Raja Bahadur International Ltd - 503127 - Disclosures under Reg. 29(2) of SEBI (SAST)",
-      "hook": "Raja Bahadur International Ltd - 503127 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+      "pubDate": "Company Update \u2022 Dec 26, 2026",
+      "title": "RMC Switchgears Ltd: RMC Switchgears Ltd - 540358 - Announcement under Regulation 30 (LODR)-Press Release /",
+      "hook": "RMC Switchgears Ltd - 540358 - Announcement under Regulation 30 (LODR)-Press Release / Media Release",
       "takeaways": [
-        "Raja Bahadur International Ltd - 503127 - Disclosures under Reg.",
-        "29(2) of SEBI (SAST) Regulations, 2011"
+        "RMC Switchgears Ltd - 540358 - Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+        "Official BSE exchange disclosure under Company Update."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/503127/",
-      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
+      "sourceUrl": "https://www.screener.in/company/540358/",
+      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
         "question": "Why check primary exchange filings (BSE/NSE) directly?",
@@ -137,19 +83,73 @@
       }
     },
     {
-      "id": "bse-501833-20261226-5",
+      "id": "bse-535667-20261226-3",
       "edition": "evening",
       "category": "Markets",
       "source": "BSE Filings",
       "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Chowgule Steamships Ltd: Chowgule Steamships Ltd - 501833 - Disclosures under Reg. 29(2) of SEBI (SAST) Regula",
-      "hook": "Chowgule Steamships Ltd - 501833 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+      "title": "India Finsec Ltd: India Finsec Ltd - 535667 - Disclosures of reasons for encumbrance by promoter of listed",
+      "hook": "India Finsec Ltd - 535667 - Disclosures of reasons for encumbrance by promoter of listed companies under Reg. 31(1) read with Regulation 28(3) of SEBI (SAST) Regulations, 2011.",
       "takeaways": [
-        "Chowgule Steamships Ltd - 501833 - Disclosures under Reg.",
-        "29(2) of SEBI (SAST) Regulations, 2011"
+        "India Finsec Ltd - 535667 - Disclosures of reasons for encumbrance by promoter of listed companies under Reg.",
+        "31(1) read with Regulation 28(3) of SEBI (SAST) Regulations, 2011."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.screener.in/company/501833/",
+      "sourceUrl": "https://www.screener.in/company/535667/",
+      "imageUrl": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-544740-20261226-4",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "AGM/EGM \u2022 Dec 26, 2026",
+      "title": "Tipco Engineering India Ltd: Tipco Engineering India Ltd - 544740 - Shareholder Meeting / Postal",
+      "hook": "Tipco Engineering India Ltd - 544740 - Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+      "takeaways": [
+        "Tipco Engineering India Ltd - 544740 - Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+        "Official BSE exchange disclosure under AGM/EGM."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.screener.in/company/544740/",
+      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-attention-residue",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-532145-20261226-5",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Company Update \u2022 Dec 26, 2026",
+      "title": "H S India Ltd: H S India Ltd - 532145 - DISCLOSURE UNDER REGULATION 30 (4)",
+      "hook": "H S India Ltd - 532145 - DISCLOSURE UNDER REGULATION 30 (4)",
+      "takeaways": [
+        "H S India Ltd - 532145 - DISCLOSURE UNDER REGULATION 30 (4)",
+        "Official BSE exchange disclosure under Company Update."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.screener.in/company/532145/",
       "imageUrl": "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
@@ -165,60 +165,6 @@
     },
     {
       "id": "in-0-20261226-0",
-      "edition": "morning",
-      "category": "India",
-      "source": "The Hindu",
-      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "J&K CM expresses grief over 7 deaths in avalanche, boulder strike incidents",
-      "hook": "The avalanche struck Angaikote village in the Tulail area around 2 a.m. on Saturday, claiming three lives, including that of a five-year-old child",
-      "takeaways": [
-        "The avalanche struck Angaikote village in the Tulail area around 2 a.m.",
-        "on Saturday, claiming three lives, including that of a five-year-old child"
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/jk-cm-expresses-grief-over-7-deaths-in-avalanche-boulder-strike-incidents/article71858662.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/7d4y24/article71858671.ece/alternates/LANDSCAPE_1200/iStock-926715786.jpg",
-      "relatedModelId": "mm-map-territory",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
-      "id": "in-1-20261226-1",
-      "edition": "evening",
-      "category": "India",
-      "source": "The Hindu",
-      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Research focuses on brain tumors based on blood samples",
-      "hook": "Photo being uploaded",
-      "takeaways": [
-        "Photo being uploaded",
-        "Reported by The Hindu on Dec 26, 2026."
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/research-focuses-on-brain-tumors-based-on-blood-samples/article71858357.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/7v5vyz/article71858682.ece/alternates/LANDSCAPE_1200/10215_26_12_2026_9_30_55_1_IMG_20261226_WA0008.JPG",
-      "relatedModelId": "mm-attention-residue",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
-      "id": "in-2-20261226-2",
       "edition": "morning",
       "category": "India",
       "source": "The Hindu",
@@ -245,21 +191,75 @@
       }
     },
     {
+      "id": "in-1-20261226-1",
+      "edition": "evening",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Coimbatore police obtain transit warrant in Goa to bring back suspect who fled there after beheading",
+      "hook": "",
+      "takeaways": [
+        "Reported by The Hindu on Dec 26, 2026.",
+        "Reported by The Hindu on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-police-obtain-transit-warrant-in-goa-to-bring-back-suspect-who-fled-there-after-beheading-girlfriend/article71858757.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/q4v1yk/article71858772.ece/alternates/LANDSCAPE_1200/DSC_7241.JPG",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-2-20261226-2",
+      "edition": "morning",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "NCP(SP) to step up organisational activities in Maharashtra from January, to hold fortnightly meets",
+      "hook": "NCP(SP) state chief Shashikant Shinde said the gathering attended by senior leaders including Supriya Sule, was part of the party's regular organisational exercise and should not be linked to any particular political development",
+      "takeaways": [
+        "NCP(SP) state chief Shashikant Shinde said the gathering attended by senior leaders including Supriya Sule, was part of the party's regular organisational exercise and should not be linked to any particular...",
+        "Reported by The Hindu on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/ncpsp-to-step-up-organisational-activities-in-maharashtra-from-january-to-hold-fortnightly-meets/article71858769.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/xdzte5/article71858782.ece/alternates/LANDSCAPE_1200/11908_27_4_2024_20_35_43_1_DSC_7514.JPG",
+      "relatedModelId": "mm-conways-law",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
       "id": "in-3-20261226-3",
       "edition": "evening",
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Vasantha Mohan Foundation honours 17th Vishishta Puraskarams recipients in Visakhapatnam",
-      "hook": "Presiding over the programme, Acharya Balamohan, President of Vasantha Mohan Foundation and former Vice-Chancellor of Acharya Nagarjuna University, explained the objectives and activities of the Foundation. He spoke about the organisation\u2019s commitment to carrying forward its mission with the support of its members",
+      "title": "J&K CM expresses grief over 7 deaths in avalanche, boulder strike incidents",
+      "hook": "The avalanche struck Angaikote village in the Tulail area around 2 a.m. on Saturday, claiming three lives, including that of a five-year-old child",
       "takeaways": [
-        "Presiding over the programme, Acharya Balamohan, President of Vasantha Mohan Foundation and former Vice-Chancellor of Acharya Nagarjuna University, explained the objectives and activities of the Foundation.",
-        "He spoke about the organisation\u2019s commitment to carrying forward its mission with the support of its members"
+        "The avalanche struck Angaikote village in the Tulail area around 2 a.m.",
+        "on Saturday, claiming three lives, including that of a five-year-old child"
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/cities/Visakhapatnam/vishishta-sahiti-puraskarams-presented-under-the-auspices-of-vasantha-mohan-foundation/article71858621.ece",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-conways-law",
+      "sourceUrl": "https://www.thehindu.com/news/national/jk-cm-expresses-grief-over-7-deaths-in-avalanche-boulder-strike-incidents/article71858662.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/7d4y24/article71858671.ece/alternates/LANDSCAPE_1200/iStock-926715786.jpg",
+      "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -277,15 +277,15 @@
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Uncertainty over Nimisha Priya\u2019s fate resurfaces as Yemeni family rejects reports of blood money deal",
-      "hook": "Abdul Fatah Mahdi, the brother of Talal Abdo Mahdi, termed the latest reports in the Indian media a \u2018repeat version of the series of continuous lies\u2019. He was responding to reports claiming that the family had agreed to pardon the nurse in lieu of blood money of around $1.5 million (roughly \u20b913.85 crore)",
+      "title": "Naidu unveils Assembly calender, themed on AP Rivers",
+      "hook": "Photo being uploaded CM Naidu described the emergence of Amaravati as a world-class people\u2019s capital on the banks of the Krishna as historically significant, given the river\u2019s association with the Satavahana dynasty and the spread of Buddhist culture",
       "takeaways": [
-        "He was responding to reports claiming that the family had agreed to pardon the nurse in lieu of blood money of around $1.5 million (roughly \u20b913.85 crore)",
-        "Abdul Fatah Mahdi, the brother of Talal Abdo Mahdi, termed the latest reports in the Indian media a \u2018repeat version of the series of continuous lies\u2019."
+        "Photo being uploaded CM Naidu described the emergence of Amaravati as a world-class people\u2019s capital on the banks of the Krishna as historically significant, given the river\u2019s association with the Satavahana...",
+        "Reported by The Hindu on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/j3txqk/article71858540.ece/alternates/LANDSCAPE_1200/IMG_IMG_Nimisha_Priya_4__2_1_VOEQJSHB.jpg",
+      "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-unveils-assembly-calender-themed-on-ap-rivers/article71858696.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/vm14ys/article71858764.ece/alternates/LANDSCAPE_1200/Near-space-sectGRNGVUCKN.3.jpg.jpg",
       "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -304,16 +304,16 @@
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "50 acres to be donated for setting up Knowledge City in Jewargi: Ajay Dharam Singh",
-      "hook": "The Minister was speaking at a mass wedding ceremony organised by the Dharam Singh Foundation in Jewargi, Kalaburagi district, to mark the 90th birth anniversary of his father and former CM late N. Dharam Singh, on December 25.",
+      "title": "Naveen Patnaik accuses BJP of compromising Odisha\u2019s interests, says BJD will return to power in 2029",
+      "hook": "At the party\u2019s 30th foundation day celebrations, the former Chief Minister alleges a lack of accountability in the State government and vows to lead the BJD back to office",
       "takeaways": [
-        "The Minister was speaking at a mass wedding ceremony organised by the Dharam Singh Foundation in Jewargi, Kalaburagi district, to mark the 90th birth anniversary of his father and former CM late N.",
-        "Dharam Singh, on December 25."
+        "At the party\u2019s 30th foundation day celebrations, the former Chief Minister alleges a lack of accountability in the State government and vows to lead the BJD back to office",
+        "Reported by The Hindu on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/50-acres-to-be-donated-for-setting-up-knowledge-city-in-jewargi-ajay-dharam-singh/article71856480.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/q3uh73/article71858645.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_18_30_14_2_AJAY_DHARAM_SINGH_2.JPEG",
-      "relatedModelId": "mm-conways-law",
+      "sourceUrl": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-accuses-bjp-of-compromising-odishas-interests-says-bjd-will-return-to-power-in-2029/article71858737.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/mkfpbx/article71858762.ece/alternates/LANDSCAPE_1200/BJD-welcomes-paGGAGSPJ9F.3.jpg.jpg",
+      "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -328,6 +328,33 @@
     {
       "id": "in-0-20261226-6",
       "edition": "morning",
+      "category": "India",
+      "source": "Mint",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Who is Anil Agrawal? Meet key suspect in Mahadev betting case brought back from Dubai | Here\u2019s what he is",
+      "hook": "The CBI has brought back Anil Agrawal, also known as Atul Agrawal, from Dubai in connection with the \u20b96,000 crore Mahadev betting scam. He allegedly managed the syndicate's technical operations from the UAE.",
+      "takeaways": [
+        "The CBI has brought back Anil Agrawal, also known as Atul Agrawal, from Dubai in connection with the \u20b96,000 crore Mahadev betting scam.",
+        "He allegedly managed the syndicate's technical operations from the UAE."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/news/india/who-is-anil-agrawal-meet-key-suspect-in-mahadev-betting-case-brought-back-from-dubai-here-s-what-he-is-accused-of-11798275955565.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PTI12-25-2026-000270B-0_1798276035044_9AF1_1798276050222_hpmB_1deec29c-7a27-4ccf-a421-7a38a21d74c2_Cxxi.jpg",
+      "relatedModelId": "mm-asymmetric-barbell",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-1-20261226-7",
+      "edition": "evening",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -353,12 +380,12 @@
       }
     },
     {
-      "id": "in-1-20261226-7",
-      "edition": "evening",
+      "id": "in-2-20261226-8",
+      "edition": "morning",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "\u2018Sick after the first night\u2019: Entrepreneur slams Goa's expensive taxis, poor hotel conditions and contaminated",
+      "title": "\u2018Sick after the first night\u2019: Entrepreneur slams Goa's expensive taxis, poor hotel conditions and",
       "hook": "LawSikho CEO Ramanuj Mukherjee criticised Goa\u2019s tourism infrastructure after a recent visit, citing costly taxis, poor hotel conditions and suspected sewage contamination at beaches.&nbsp;",
       "takeaways": [
         "LawSikho CEO Ramanuj Mukherjee criticised Goa\u2019s tourism infrastructure after a recent visit, citing costly taxis, poor hotel conditions and suspected sewage contamination at beaches.&nbsp;",
@@ -380,12 +407,12 @@
       }
     },
     {
-      "id": "in-2-20261226-8",
-      "edition": "morning",
+      "id": "in-3-20261226-9",
+      "edition": "evening",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "'We are open': Ashwini Vaishnaw on criminal punishment against online platforms, calls for algorithm transpare",
+      "title": "'We are open': Ashwini Vaishnaw on criminal punishment against online platforms, calls for algorithm",
       "hook": "Asked if the algorithm model was fundamentally a problem, Union Minister Ashwini Vaishnaw agreed, saying that it's because \u201cthe entire algorithm, the recommendation systems, are basically designed to keep the user hooked\u201d.",
       "takeaways": [
         "Asked if the algorithm model was fundamentally a problem, Union Minister Ashwini Vaishnaw agreed, saying that it's because \u201cthe entire algorithm, the recommendation systems, are basically designed to keep the...",
@@ -407,12 +434,12 @@
       }
     },
     {
-      "id": "in-3-20261226-9",
-      "edition": "evening",
+      "id": "in-4-20261226-10",
+      "edition": "morning",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Meghalaya rat-hole coal mine blast: At least 8 people from Assam feared dead, several trapped | What we know s",
+      "title": "Meghalaya rat-hole coal mine blast: At least 8 people from Assam feared dead, several trapped | What we",
       "hook": "At least eight workers from Assam are feared dead after an explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills district. While Assam officials have reported casualties, Meghalaya Police say no bodies have been recovered and the death toll remains unverified.",
       "takeaways": [
         "At least eight workers from Assam are feared dead after an explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills district.",
@@ -434,8 +461,8 @@
       }
     },
     {
-      "id": "in-4-20261226-10",
-      "edition": "morning",
+      "id": "in-5-20261226-11",
+      "edition": "evening",
       "category": "India",
       "source": "Mint",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
@@ -461,48 +488,22 @@
       }
     },
     {
-      "id": "in-5-20261226-11",
-      "edition": "evening",
-      "category": "India",
-      "source": "Mint",
-      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Amazon leads H-1B approval for new employment with 6,000 petitions among 25 companies: Check full list",
-      "hook": "Amazon topped H-1B approvals for new employment among 25 major US companies in FY26, while Google, Infosys and TCS also recorded significant gains. The NFAP report highlights changing approval trends, denial rates and the growing role of smaller employers.",
-      "takeaways": [
-        "Amazon topped H-1B approvals for new employment among 25 major US companies in FY26, while Google, Infosys and TCS also recorded significant gains.",
-        "The NFAP report highlights changing approval trends, denial rates and the growing role of smaller employers."
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.livemint.com/news/india/amazon-leads-h-1b-approval-for-new-employment-with-6-000-petitions-among-25-companies-check-full-list-11798248589231.html",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/H-1B_visa_approvals_AI_image_1798249210678_Rdea_1798249210839_w5mO_e98aadc9-f6ea-4440-8cce-de47aa24724f_7tvz.jpg",
-      "relatedModelId": "mm-base-rates",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
       "id": "in-0-20261226-12",
       "edition": "morning",
       "category": "Markets",
       "source": "ET Markets",
       "pubDate": "Dec 26, 2026",
-      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-      "hook": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
+      "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
+      "hook": "Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains. The index closed near its weekly low, while India VIX fell 5.45 percent to 12.66 despite market weakness. Analysts identify resistance at 25,750\u201326,000 and support around 25,000, with a break below that...",
       "takeaways": [
-        "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
-        "Reported by ET Markets on Dec 26, 2026."
+        "Analysts identify resistance at 25,750\u201326,000 and support around 25,000, with a break below that level risking further declines.",
+        "Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains.",
+        "The index closed near its weekly low, while India VIX fell 5.45 percent to 12.66 despite market weakness."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
       "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-second-order",
+      "relatedModelId": "mm-asymmetric-barbell",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -520,16 +521,16 @@
       "category": "Markets",
       "source": "ET Markets",
       "pubDate": "Dec 26, 2026",
-      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
-      "hook": "Here are the biggest laggards that have dragged the index down this year.",
+      "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+      "hook": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth.",
       "takeaways": [
-        "Here are the biggest laggards that have dragged the index down this year.",
-        "Reported by ET Markets on Dec 26, 2026."
+        "Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth.",
+        "Are you searching for stocks with the highest dividend yield?"
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-mr-market",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -547,16 +548,16 @@
       "category": "Markets",
       "source": "ET Markets",
       "pubDate": "Dec 26, 2026",
-      "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
-      "hook": "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+      "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
+      "hook": "The rally in defence stocks comes amid a sharp rise in domestic production and exports.",
       "takeaways": [
-        "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+        "The rally in defence stocks comes amid a sharp rise in domestic production and exports.",
         "Reported by ET Markets on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-second-order",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-mr-market",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -574,17 +575,16 @@
       "category": "Markets",
       "source": "ET Markets",
       "pubDate": "Dec 26, 2026",
-      "title": "EM stocks, currencies gain as US-China trade truce extended",
-      "hook": "Emerging-market stocks and currencies rallied after an extension of the US-China trade truce eased global-commerce fears. MSCI\u2019s emerging-market index gained 1%, while Taiwan\u2019s shares rose 2% on technology strength. SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted. A...",
+      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "hook": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
       "takeaways": [
-        "SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted.",
-        "MSCI\u2019s emerging-market index gained 1%, while Taiwan\u2019s shares rose 2% on technology strength.",
-        "A weaker dollar lifted currencies, with the yuan reaching its highest level since July 2022."
+        "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
+        "Reported by ET Markets on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-base-rates",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -597,20 +597,20 @@
       }
     },
     {
-      "id": "in-5-20261226-16",
+      "id": "in-4-20261226-16",
       "edition": "morning",
       "category": "Markets",
       "source": "ET Markets",
       "pubDate": "Dec 26, 2026",
-      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
-      "hook": "Here are the 10 biggest Nifty gainers of 2026.",
+      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+      "hook": "Here are the biggest laggards that have dragged the index down this year.",
       "takeaways": [
-        "Here are the 10 biggest Nifty gainers of 2026.",
+        "Here are the biggest laggards that have dragged the index down this year.",
         "Reported by ET Markets on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-mr-market",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -624,12 +624,95 @@
       }
     },
     {
-      "id": "in-0-20261226-17",
+      "id": "in-5-20261226-17",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "ET Markets",
+      "pubDate": "Dec 26, 2026",
+      "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "hook": "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+      "takeaways": [
+        "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+        "Reported by ET Markets on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-0-20261226-18",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Mint",
+      "pubDate": "Dec 26, 2026",
+      "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to",
+      "hook": "TCS, Infosys, HCLTech, ITC, NTPC, ONGC, Power Grid, Coal India, Indian Oil and CRISIL have paid dividends every year for the past decade. Payout amounts varied, with several state-run companies distributing dividends multiple times annually. The stocks recorded mixed one-year performance.",
+      "takeaways": [
+        "TCS, Infosys, HCLTech, ITC, NTPC, ONGC, Power Grid, Coal India, Indian Oil and CRISIL have paid dividends every year for the past decade.",
+        "Payout amounts varied, with several state-run companies distributing dividends multiple times annually.",
+        "The stocks recorded mixed one-year performance."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Fghhhhh_1798278364990_XuBK_1798278378506_9rRt_c51d746e-4614-486a-b378-0890cd2f5355_97Zf.png",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-1-20261226-19",
       "edition": "evening",
       "category": "Markets",
       "source": "Mint",
       "pubDate": "Dec 26, 2026",
-      "title": "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportuni",
+      "title": "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
+      "hook": "High dividend paying stock: Maharashtra Scooters name has been changed, with effective from October. Maharashtra Scooters new name is now Bajaj Nivesh. The company has already paid dividend on two occasions in 2026, aggregating to \u20b9220 per share.",
+      "takeaways": [
+        "The company has already paid dividend on two occasions in 2026, aggregating to \u20b9220 per share.",
+        "High dividend paying stock: Maharashtra Scooters name has been changed, with effective from October.",
+        "Maharashtra Scooters new name is now Bajaj Nivesh."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/high-dividend-paying-stock-maharashtra-scooters-name-changed-check-new-scrip-symbol-on-nse-11798276389682.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/maharashtra_scooter_name_change_1798276788194_e1FS_1798276793572_JdoO_a697fbfb-4c4d-4248-a19f-4e6a5b018b65_xsgV.jpg",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-2-20261226-20",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Mint",
+      "pubDate": "Dec 26, 2026",
+      "title": "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode",
       "hook": "AI-driven cyberattacks are increasing demand for cybersecurity services, creating a potential growth opportunity for Wipro and HCLTech. Cybersecurity accounts for an estimated 10% of Wipro revenue and 8% of HCLTech revenue, though neither reports it separately.&nbsp;",
       "takeaways": [
         "AI-driven cyberattacks are increasing demand for cybersecurity services, creating a potential growth opportunity for Wipro and HCLTech.",
@@ -651,12 +734,12 @@
       }
     },
     {
-      "id": "in-1-20261226-18",
-      "edition": "morning",
+      "id": "in-3-20261226-21",
+      "edition": "evening",
       "category": "Markets",
       "source": "Mint",
       "pubDate": "Dec 26, 2026",
-      "title": "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels ",
+      "title": "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance",
       "hook": "Nifty prediction for Monday by experts: Stock market experts said that the Nifty index breached its four-week consolidation range of 25,500\u201326,000 and clsed below 20 DMA. Experts said that Nifty may fall up to 25,000 in short-term, while resistance is at 25,500.",
       "takeaways": [
         "Nifty prediction for Monday by experts: Stock market experts said that the Nifty index breached its four-week consolidation range of 25,500\u201326,000 and clsed below 20 DMA.",
@@ -678,12 +761,12 @@
       }
     },
     {
-      "id": "in-2-20261226-19",
-      "edition": "evening",
+      "id": "in-4-20261226-22",
+      "edition": "morning",
       "category": "Markets",
       "source": "Mint",
       "pubDate": "Dec 26, 2026",
-      "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happen",
+      "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what",
       "hook": "Karur Vysya Bank has restored its DLite mobile banking app after briefly suspending services over suspicious IP activity. The bank says it blocked the identified IPs, is monitoring the situation, and found no material impact on banking operations.",
       "takeaways": [
         "The bank says it blocked the identified IPs, is monitoring the situation, and found no material impact on banking operations.",
@@ -705,12 +788,12 @@
       }
     },
     {
-      "id": "in-3-20261226-20",
-      "edition": "morning",
+      "id": "in-5-20261226-23",
+      "edition": "evening",
       "category": "Markets",
       "source": "Mint",
       "pubDate": "Dec 26, 2026",
-      "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns",
+      "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow",
       "hook": "Transline Technologies IPO date: The mainboard issue is set to open on 28 December 2026, and will remain open until 30 Ddecember 2026",
       "takeaways": [
         "Transline Technologies IPO date: The mainboard issue is set to open on 28 December 2026, and will remain open until 30 Ddecember 2026",
@@ -732,74 +815,20 @@
       }
     },
     {
-      "id": "in-4-20261226-21",
-      "edition": "evening",
-      "category": "Markets",
-      "source": "Mint",
-      "pubDate": "Dec 26, 2026",
-      "title": "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
-      "hook": "Investors will watch whether Berkshire Hathaway becomes a sustained net buyer of stocks, increases buybacks and reduces its cash balance below $350 billion.&nbsp;",
-      "takeaways": [
-        "Investors will watch whether Berkshire Hathaway becomes a sustained net buyer of stocks, increases buybacks and reduces its cash balance below $350 billion.&nbsp;",
-        "Reported by Mint on Dec 26, 2026."
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.livemint.com/market/stock-market-news/can-greg-abel-recreate-buffetts-market-bottom-signal-what-berkshires-357-billion-cash-pile-tells-investors-11798258116779.html",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/dd_w_1746454061198_1798262280060_QNn0_063816d2-220a-4cc5-836f-f1a6e1c01968_l0o4.jpg",
-      "relatedModelId": "mm-bayes-theorem",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
-      "id": "in-5-20261226-22",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "Mint",
-      "pubDate": "Dec 26, 2026",
-      "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and oth",
-      "hook": "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard offerings: Oswal Cables, Shriram Food Industries and Transline Technologies.&nbsp;",
-      "takeaways": [
-        "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard offerings: Oswal Cables, Shriram Food Industries and Transline Technologies.&nbsp;",
-        "Reported by Mint on Dec 26, 2026."
-      ],
-      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/gagg_1798261284279_V4ep_1798261294871_hlPV_3c8e675b-2806-451d-b7dc-4b8fd687a381_wkTC.png",
-      "relatedModelId": "mm-asymmetric-barbell",
-      "quiz": {
-        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
-        "options": [
-          "Domestic policy, governance, and capital flows directly shape outcomes",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
-      }
-    },
-    {
       "id": "ca-world-0-20261226",
       "edition": "morning",
       "category": "World",
       "source": "Reuters",
       "pubDate": "Current Affairs \u2022 Dec 26, 2026",
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "hook": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "hook": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
       "takeaways": [
-        "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+        "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
         "Global current affairs update (Dec 26, 2026)."
       ],
       "whyItMatters": "Global policy and geopolitical shifts ripple quickly into energy, trade, and currency markets.",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
       "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why follow global current affairs alongside local market news?",
@@ -846,10 +875,10 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "hook": "Trending among builders today with 1926 points and 695 technical comments.",
+      "hook": "Trending among builders today with 1933 points and 699 technical comments.",
       "takeaways": [
-        "Community signal: 1926 upvotes from engineers and founders.",
-        "Active discussion (695 comments) debating real-world trade-offs.",
+        "Community signal: 1933 upvotes from engineers and founders.",
+        "Active discussion (699 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
@@ -874,9 +903,9 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Shellvetica",
-      "hook": "Trending among builders today with 1452 points and 168 technical comments.",
+      "hook": "Trending among builders today with 1456 points and 168 technical comments.",
       "takeaways": [
-        "Community signal: 1452 upvotes from engineers and founders.",
+        "Community signal: 1456 upvotes from engineers and founders.",
         "Active discussion (168 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
@@ -902,10 +931,10 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Freenet 1.0",
-      "hook": "Trending among builders today with 1042 points and 344 technical comments.",
+      "hook": "Trending among builders today with 1112 points and 374 technical comments.",
       "takeaways": [
-        "Community signal: 1042 upvotes from engineers and founders.",
-        "Active discussion (344 comments) debating real-world trade-offs.",
+        "Community signal: 1112 upvotes from engineers and founders.",
+        "Active discussion (374 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
@@ -930,10 +959,10 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "The Grug Brained Developer (2022)",
-      "hook": "Trending among builders today with 646 points and 202 technical comments.",
+      "hook": "Trending among builders today with 662 points and 206 technical comments.",
       "takeaways": [
-        "Community signal: 646 upvotes from engineers and founders.",
-        "Active discussion (202 comments) debating real-world trade-offs.",
+        "Community signal: 662 upvotes from engineers and founders.",
+        "Active discussion (206 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
@@ -958,10 +987,10 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Found a backdoor on my NixOS laptop",
-      "hook": "Trending among builders today with 592 points and 465 technical comments.",
+      "hook": "Trending among builders today with 601 points and 470 technical comments.",
       "takeaways": [
-        "Community signal: 592 upvotes from engineers and founders.",
-        "Active discussion (465 comments) debating real-world trade-offs.",
+        "Community signal: 601 upvotes from engineers and founders.",
+        "Active discussion (470 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
@@ -986,43 +1015,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "hook": "Trending among builders today with 378 points and 597 technical comments.",
+      "hook": "Trending among builders today with 415 points and 642 technical comments.",
       "takeaways": [
-        "Community signal: 378 upvotes from engineers and founders.",
-        "Active discussion (597 comments) debating real-world trade-offs.",
+        "Community signal: 415 upvotes from engineers and founders.",
+        "Active discussion (642 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://news.ycombinator.com/item?id=51053147",
       "imageUrl": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-first-principles",
-      "quiz": {
-        "question": "Why is tracking primary builder discussions useful for operators?",
-        "options": [
-          "It surfaces early technical & adoption shifts before mainstream consensus",
-          "It replaces talking to customers",
-          "It guarantees zero market risk"
-        ],
-        "correctIndex": 0,
-        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
-      }
-    },
-    {
-      "id": "hn-51050669",
-      "edition": "morning",
-      "category": "Tech/AI",
-      "source": "Hacker News",
-      "pubDate": "Dec 26, 2026",
-      "title": "Inference Cooperative",
-      "hook": "Trending among builders today with 364 points and 121 technical comments.",
-      "takeaways": [
-        "Community signal: 364 upvotes from engineers and founders.",
-        "Active discussion (121 comments) debating real-world trade-offs.",
-        "Tap Read Original below to inspect the primary source directly."
-      ],
-      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
-      "sourceUrl": "https://docs.inference.coop/",
-      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -1042,16 +1043,44 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "End of an Era",
-      "hook": "Trending among builders today with 358 points and 298 technical comments.",
+      "hook": "Trending among builders today with 415 points and 358 technical comments.",
       "takeaways": [
-        "Community signal: 358 upvotes from engineers and founders.",
-        "Active discussion (298 comments) debating real-world trade-offs.",
+        "Community signal: 415 upvotes from engineers and founders.",
+        "Active discussion (358 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "imageUrl": "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
+      "quiz": {
+        "question": "Why is tracking primary builder discussions useful for operators?",
+        "options": [
+          "It surfaces early technical & adoption shifts before mainstream consensus",
+          "It replaces talking to customers",
+          "It guarantees zero market risk"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
+      }
+    },
+    {
+      "id": "hn-51053188",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Hacker News",
+      "pubDate": "Dec 26, 2026",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "hook": "Trending among builders today with 375 points and 240 technical comments.",
+      "takeaways": [
+        "Community signal: 375 upvotes from engineers and founders.",
+        "Active discussion (240 comments) debating real-world trade-offs.",
+        "Tap Read Original below to inspect the primary source directly."
+      ],
+      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
+      "sourceUrl": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "imageUrl": "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
         "options": [
@@ -1207,10 +1236,10 @@
       "source": "Podcasts",
       "pubDate": "Paisa Vaisa \u2022 Dec 26, 2026",
       "title": "Why a Great Business Can Become Its Own Biggest Threat | Paisa Vaisa",
-      "hook": "A great company can still disappoint its investors. So what separates a business that creates wealth for decades from one that loses its way? Saurabh Mukherjea, Founder and CIO, and Salil Desai, Head of Research at Marcellus Investment Managers, join Anupam Gupta to unpack the businesses behind the share prices....",
+      "hook": "A great company can still disappoint its investors. So what separates a business that creates wealth for decades from one that loses its way? Saurabh Mukherjea, Founder and CIO, and Salil Desai, Head of Research at Marcellus Investment Managers, join Anupam Gupta to unpack the businesses behind the share prices...",
       "takeaways": [
         "Listen on Spotify, Apple Podcasts, Amazon Music, JioSaavn, Gaana & more Watch full episodes right here on YouTube Explore more at ivmpodcasts.com Connect with Anupam Gupta: Twitter: @b50 Instagram: @b_50...",
-        "Drawing from their book The Art of Enduring - How Great Companies Turn Crisis into Opportunity , they explore five familiar names: Bajaj Finance, Divi\u2019s Labs, Dr Lal PathLabs, Tata Elxsi and Titan.",
+        "Drawing from their book The Art of Enduring - How Great Companies Turn Crisis into Opportunity, they explore five familiar names: Bajaj Finance, Divi\u2019s Labs, Dr Lal PathLabs, Tata Elxsi and Titan.",
         "So what separates a business that creates wealth for decades from one that loses its way?"
       ],
       "whyItMatters": "Distilled from Paisa Vaisa so you get the core thesis in 60 seconds instead of 45 minutes.",
@@ -1347,7 +1376,7 @@
       "source": "Podcasts",
       "pubDate": "The Seen & The Unseen \u2022 Dec 26, 2026",
       "title": "Ep 458: Meher Mirza's Love Letter to Mumbai",
-      "hook": "How can we truly understand the past and present of a city? Through food! Meher Mirza joins Amit Varma in episode 458 of The Seen and the Unseen to take us through the rich history of Mumbai: how its people lived, and what they ate. (FOR FULL LINKED SHOW NOTES, GO TO SEENUNSEEN.IN. ) Also check out : 1. Meher Mirza on...",
+      "hook": "How can we truly understand the past and present of a city? Through food! Meher Mirza joins Amit Varma in episode 458 of The Seen and the Unseen to take us through the rich history of Mumbai: how its people lived, and what they ate. (FOR FULL LINKED SHOW NOTES, GO TO SEENUNSEEN.IN. ) Also check out: 1. Meher Mirza on...",
       "takeaways": [
         "Meher Mirza joins Amit Varma in episode 458 of The Seen and the Unseen to take us through the rich history of Mumbai: how its people lived, and what they ate.",
         "Make Me a Canteen for My Soul \u2014 Episode 304 of The Seen and the Unseen (w Sameer Seth and Yash Bhanage).",
@@ -1375,7 +1404,7 @@
       "source": "Podcasts",
       "pubDate": "The Seen & The Unseen \u2022 Dec 26, 2026",
       "title": "Ep 457: Sandeep Menon Enters the Heart of Indian Sport",
-      "hook": "Does India have a sporting culture? Are we a footballing nation? Yes and yes, emphatically so. Sandeep Menon joins Amit Varma in episode 457 of The Seen and the Unseen to share his insights from his deep dives into many local footballs. (FOR FULL LINKED SHOW NOTES, GO TO SEENUNSEEN.IN. ) Also check out : 1. Sandeep...",
+      "hook": "Does India have a sporting culture? Are we a footballing nation? Yes and yes, emphatically so. Sandeep Menon joins Amit Varma in episode 457 of The Seen and the Unseen to share his insights from his deep dives into many local footballs. (FOR FULL LINKED SHOW NOTES, GO TO SEENUNSEEN.IN. ) Also check out: 1. Sandeep...",
       "takeaways": [
         "Sandeep Menon joins Amit Varma in episode 457 of The Seen and the Unseen to share his insights from his deep dives into many local footballs.",
         "A Wishlist for Independence Day -- Episode 3 of Watching the Wheels, with a section on cinema ticket prices.",
@@ -2102,7 +2131,7 @@
       "hook": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences...",
       "takeaways": [
         "Fresh open-access AI research preprint from arXiv cs.AI.",
-        "arXiv:2612.39780v1 Announce Type: new  Abstract: Recent work reports that language-model agents can infer properties of neural networks",
+        "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks ",
         "Open the original paper link to inspect benchmarks and code."
       ],
       "whyItMatters": "Tracking open research papers highlights capabilities 6\u201312 months before commercial rollout.",
@@ -2130,7 +2159,7 @@
       "hook": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy...",
       "takeaways": [
         "Fresh open-access AI research preprint from arXiv cs.AI.",
-        "arXiv:2612.39815v1 Announce Type: new  Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we f",
+        "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we fa",
         "Open the original paper link to inspect benchmarks and code."
       ],
       "whyItMatters": "Tracking open research papers highlights capabilities 6\u201312 months before commercial rollout.",
