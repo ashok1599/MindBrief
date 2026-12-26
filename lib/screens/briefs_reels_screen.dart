@@ -161,11 +161,15 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
   }
 
   Future<void> _openOriginalSourceSheet(BriefReel reel) async {
-    final uri = Uri.tryParse(reel.sourceUrl);
-    if (uri != null && (uri.scheme == 'http' || uri.scheme == 'https')) {
+    final rawUrl = reel.sourceUrl.trim();
+    final uri = Uri.tryParse(rawUrl);
+    if (uri != null &&
+        (uri.scheme == 'http' || uri.scheme == 'https') &&
+        uri.host.isNotEmpty) {
       for (final mode in const [
         LaunchMode.externalApplication,
         LaunchMode.inAppBrowserView,
+        LaunchMode.platformDefault,
       ]) {
         try {
           final launched = await launchUrl(uri, mode: mode);
@@ -653,6 +657,37 @@ class _BriefReelCardState extends State<_BriefReelCard> {
   final PageController _slideController = PageController();
   int _slideIndex = 0;
 
+  String _ensureSentence(String raw) {
+    final s = raw.trim();
+    if (s.isEmpty) return '';
+    if (s.endsWith('.') || s.endsWith('!') || s.endsWith('?')) return s;
+    return '$s.';
+  }
+
+  String _buildCohesiveBrief(BriefReel reel) {
+    final parts = <String>[];
+    final seen = <String>{};
+    void addPart(String text) {
+      final cleaned = _ensureSentence(text);
+      if (cleaned.isEmpty) return;
+      final key = cleaned.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]'), '');
+      if (key.length < 8) return;
+      // Skip if substantially already covered by an earlier part
+      for (final prev in seen) {
+        if (prev.contains(key) || key.contains(prev)) return;
+      }
+      seen.add(key);
+      parts.add(cleaned);
+    }
+
+    addPart(reel.hook);
+    for (final t in reel.takeaways) {
+      addPart(t);
+    }
+    addPart(reel.whyItMatters);
+    return parts.join(' ');
+  }
+
   @override
   void dispose() {
     _slideController.dispose();
@@ -769,7 +804,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                     children: [
                       for (final entry in const [
                         (0, 'Hook'),
-                        (1, 'Takeaways'),
+                        (1, 'Brief'),
                         (2, 'Why'),
                       ])
                         Expanded(
@@ -880,8 +915,10 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                           const SizedBox(height: 6),
                           Text(
                             widget.reel.hook,
-                            maxLines: widget.reel.intuitionHook != null ? 2 : 4,
-                            overflow: TextOverflow.ellipsis,
+                            maxLines: widget.reel.intuitionHook != null ? 2 : null,
+                            overflow: widget.reel.intuitionHook != null
+                                ? TextOverflow.ellipsis
+                                : null,
                             style: const TextStyle(
                               color: Color(0xFFE4E4E7),
                               fontSize: 14,
@@ -909,7 +946,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                       ),
                     ),
 
-                    // Slide 2: Key Takeaways
+                    // Slide 2: ~100-Word Cohesive Brief Summary
                     Align(
                       alignment: Alignment.topLeft,
                       child: SingleChildScrollView(
@@ -918,43 +955,43 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                          const Text(
-                            'KEY TAKEAWAYS',
-                            style: TextStyle(
-                              color: Color(0xFF6EE7B7),
-                              fontSize: 11,
-                              fontWeight: FontWeight.w700,
-                              letterSpacing: 1.0,
-                            ),
-                          ),
-                          const SizedBox(height: 12),
-                          for (final point in widget.reel.takeaways)
-                            Padding(
-                              padding: const EdgeInsets.only(bottom: 10),
-                              child: Row(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  const Text(
-                                    '▸ ',
-                                    style: TextStyle(
-                                      color: Color(0xFF6EE7B7),
-                                      fontWeight: FontWeight.bold,
-                                    ),
-                                  ),
-                                  Expanded(
-                                    child: Text(
-                                      point,
-                                      style: TextStyle(
-                                        color: Colors.white.withOpacity(0.92),
-                                        fontSize: 14,
-                                        height: 1.42,
-                                      ),
-                                    ),
-                                  ),
-                                ],
+                            const Text(
+                              '100-WORD BRIEF',
+                              style: TextStyle(
+                                color: Color(0xFF6EE7B7),
+                                fontSize: 11,
+                                fontWeight: FontWeight.w700,
+                                letterSpacing: 1.0,
                               ),
                             ),
-                        ],
+                            const SizedBox(height: 10),
+                            Text(
+                              _buildCohesiveBrief(widget.reel),
+                              style: TextStyle(
+                                color: Colors.white.withOpacity(0.93),
+                                fontSize: 14.5,
+                                height: 1.55,
+                              ),
+                            ),
+                            const SizedBox(height: 12),
+                            Container(
+                              width: double.infinity,
+                              padding: const EdgeInsets.all(10),
+                              decoration: BoxDecoration(
+                                color: Colors.white.withOpacity(0.06),
+                                borderRadius: BorderRadius.circular(12),
+                                border: Border.all(color: Colors.white12),
+                              ),
+                              child: Text(
+                                'Source: ${widget.reel.source} • ${widget.reel.pubDate}',
+                                style: const TextStyle(
+                                  color: Colors.white70,
+                                  fontSize: 11.5,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                            ),
+                          ],
                         ),
                       ),
                     ),

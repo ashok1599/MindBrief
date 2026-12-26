@@ -153,8 +153,37 @@ def clean_html(raw: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def extract_item_link(item: ET.Element, fallback_url: str = "") -> str:
+    """Extract a valid HTTP(S) URL from an RSS/Atom item, avoiding author/text noise."""
+    candidates: list[str] = []
+    link_text = (item.findtext("link") or "").strip()
+    if link_text:
+        candidates.append(link_text)
+    for elem in item.findall("link"):
+        href = (elem.attrib.get("href") or "").strip()
+        if href:
+            candidates.append(href)
+    guid_text = (item.findtext("guid") or "").strip()
+    if guid_text:
+        candidates.append(guid_text)
+    for candidate in candidates:
+        if candidate.startswith(("http://", "https://")) and " " not in candidate:
+            return candidate
+    if fallback_url.startswith(("http://", "https://")) and " " not in fallback_url:
+        return fallback_url
+    return ""
+
+
+def trim_words(text: str, max_chars: int = 320) -> str:
+    cleaned = re.sub(r"\s+", " ", text).strip()
+    if len(cleaned) <= max_chars:
+        return cleaned
+    cut = cleaned[:max_chars].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return f"{cut}..."
+
+
 def extract_punchy_takeaways(title: str, summary: str, context_note: str) -> list[str]:
-    """Extract up to 3 crisp factual sentences, prioritizing hard numbers."""
+    """Extract up to 3 rich factual sentences (~90-110 words combined), prioritizing hard numbers."""
     raw_sentences = [
         s.strip()
         for s in re.split(r"(?<=[.!?])\s+", summary)
@@ -165,19 +194,19 @@ def extract_punchy_takeaways(title: str, summary: str, context_note: str) -> lis
         raw_sentences,
         key=lambda s: (
             1 if re.search(r"(\d|%|₹|Cr|crore|lakh|\$|bn|mn)", s, re.I) else 0,
-            -len(s),
+            len(s),
         ),
         reverse=True,
     )
     picks: list[str] = []
     for s in scored:
-        cleaned = s[:145].rstrip(" ,;:")
+        cleaned = trim_words(s, 210)
         if cleaned and cleaned not in picks:
             picks.append(cleaned)
         if len(picks) == 3:
             break
     if not picks and summary:
-        picks.append(summary[:145])
+        picks.append(trim_words(summary, 220))
     while len(picks) < 2:
         picks.append(context_note)
     return picks[:3]
@@ -295,7 +324,7 @@ def build_india_reels(today_label: str) -> list[dict[str, Any]]:
             root = ET.fromstring(raw_xml)
             for idx, item in enumerate(root.findall(".//item")[:6]):
                 title = clean_html(item.findtext("title") or "")
-                link = (item.findtext("link") or "").strip()
+                link = extract_item_link(item)
                 desc = clean_html(item.findtext("description") or "")
                 if not title or not link:
                     continue
@@ -306,7 +335,7 @@ def build_india_reels(today_label: str) -> list[dict[str, Any]]:
                     "source": source_name,
                     "pubDate": f"India Current Affairs • {today_label}" if category == "India" else today_label,
                     "title": title[:110],
-                    "hook": desc[:190] + ("..." if len(desc) > 190 else ""),
+                    "hook": trim_words(desc, 320),
                     "takeaways": extract_punchy_takeaways(
                         title,
                         desc,
@@ -343,7 +372,7 @@ def build_leadership_reels(today_label: str) -> list[dict[str, Any]]:
         root = ET.fromstring(raw_xml)
         for idx, item in enumerate(root.findall(".//item")[:2]):
             title = clean_html(item.findtext("title") or "")
-            link = (item.findtext("link") or "").strip()
+            link = extract_item_link(item)
             desc = clean_html(item.findtext("description") or "")
             if not title or not link:
                 continue
@@ -354,7 +383,7 @@ def build_leadership_reels(today_label: str) -> list[dict[str, Any]]:
                 "source": "First Round",
                 "pubDate": today_label,
                 "title": title[:110],
-                "hook": desc[:190] + ("..." if len(desc) > 190 else ""),
+                "hook": trim_words(desc, 320),
                 "takeaways": [
                     desc[:140] if desc else "Practical leadership & team operating playbook.",
                     "Grounded in real founder and executive lessons.",
@@ -433,7 +462,7 @@ def build_current_affairs_reels(today_label: str) -> list[dict[str, Any]]:
         root = ET.fromstring(raw_xml)
         for idx, item in enumerate(root.findall(".//item")[:2]):
             title = clean_html(item.findtext("title") or "")
-            link = (item.findtext("link") or "").strip()
+            link = extract_item_link(item)
             desc = clean_html(item.findtext("description") or "")
             if not title or not link:
                 continue
@@ -444,7 +473,7 @@ def build_current_affairs_reels(today_label: str) -> list[dict[str, Any]]:
                 "source": "Reuters",
                 "pubDate": f"Current Affairs • {today_label}",
                 "title": title[:110],
-                "hook": desc[:190] + ("..." if len(desc) > 190 else ""),
+                "hook": trim_words(desc, 320),
                 "takeaways": extract_punchy_takeaways(
                     title,
                     desc,
@@ -589,6 +618,85 @@ def build_wikipedia_reels(now: dt.datetime, today_label: str) -> list[dict[str, 
     return reels
 
 
+def _decode_openalex_abstract(inv_idx: dict[str, list[int]] | None) -> str:
+    if not inv_idx or not isinstance(inv_idx, dict):
+        return ""
+    words: list[tuple[int, str]] = []
+    for word, positions in inv_idx.items():
+        if isinstance(positions, list):
+            for pos in positions:
+                words.append((pos, word))
+    words.sort(key=lambda pair: pair[0])
+    return clean_html(" ".join(w for _, w in words))
+
+
+def build_research_papers_reels(today_label: str) -> list[dict[str, Any]]:
+    """Fetch zero-cost open-access research papers from OpenAlex across Economics, Science, AI, and Bikes & Cars."""
+    topics = [
+        ("Economics", "monetary policy inflation", "Markets"),
+        ("Science", "perovskite solar cells", "Science"),
+        ("AI", "large language model reasoning", "Tech/AI"),
+        ("Bikes & Cars", "motorcycle aerodynamics vehicle", "Tech/AI"),
+    ]
+    reels: list[dict[str, Any]] = []
+    seen_titles: set[str] = set()
+    for topic_label, query, category in topics:
+        encoded = urllib.request.quote(query)
+        url = (
+            "https://api.openalex.org/works"
+            f"?search={encoded}&filter=has_abstract:true,is_oa:true,language:en,from_publication_date:2024-01-01"
+            "&sort=cited_by_count:desc&per-page=4"
+        )
+        data = fetch_json(url)
+        if not data:
+            continue
+        added_for_topic = 0
+        for idx, work in enumerate(data.get("results") or []):
+            title = clean_html(work.get("title") or "")
+            if not title or title.lower() in seen_titles:
+                continue
+            abstract = _decode_openalex_abstract(work.get("abstract_inverted_index"))
+            loc = work.get("primary_location") or {}
+            paper_url = (loc.get("landing_page_url") or work.get("doi") or "").strip()
+            if not paper_url.startswith(("http://", "https://")):
+                paper_url = (work.get("id") or "").strip()
+            if not abstract or not paper_url.startswith(("http://", "https://")):
+                continue
+            seen_titles.add(title.lower())
+            added_for_topic += 1
+            reels.append({
+                "id": f"paper-{re.sub(r'[^a-z0-9]+', '-', topic_label.lower())}-{idx}-{dt.datetime.now(dt.timezone.utc):%Y%m%d}",
+                "edition": "morning" if len(reels) % 2 == 0 else "evening",
+                "category": category,
+                "source": "Nature" if category == "Science" else "OpenAlex Research",
+                "pubDate": f"Research • {topic_label} • {today_label}",
+                "title": title[:110],
+                "hook": trim_words(abstract, 320),
+                "takeaways": extract_punchy_takeaways(
+                    title,
+                    abstract,
+                    f"Peer-reviewed open-access {topic_label} paper indexed via OpenAlex.",
+                ),
+                "whyItMatters": f"Open-access {topic_label} research reveals real-world engineering, economic, and scientific shifts early.",
+                "sourceUrl": paper_url,
+                "imageUrl": pick_image(category, len(reels)),
+                "relatedModelId": match_mental_model(title, abstract, category),
+                "quiz": {
+                    "question": f"Why read distilled {topic_label} research papers alongside daily headlines?",
+                    "options": [
+                        "Research papers show the underlying data and mechanisms before mainstream hype",
+                        "Headlines always explain methodology in full",
+                        "Empirical evidence is irrelevant to real-world decisions",
+                    ],
+                    "correctIndex": 0,
+                    "explanation": "Primary research separates measurable engineering or economic gains from marketing noise.",
+                },
+            })
+            if added_for_topic >= 3:
+                break
+    return reels
+
+
 def build_arxiv_reels(today_label: str) -> list[dict[str, Any]]:
     raw_xml = fetch_text("https://export.arxiv.org/rss/cs.AI")
     if not raw_xml:
@@ -598,7 +706,7 @@ def build_arxiv_reels(today_label: str) -> list[dict[str, Any]]:
         root = ET.fromstring(raw_xml)
         for idx, item in enumerate(root.findall(".//item")[:2]):
             title = (item.findtext("title") or "").strip().replace("\n", " ")
-            link = (item.findtext("link") or "").strip()
+            link = extract_item_link(item)
             desc = (item.findtext("description") or "").strip().replace("\n", " ")
             if not title or not link:
                 continue
@@ -609,7 +717,7 @@ def build_arxiv_reels(today_label: str) -> list[dict[str, Any]]:
                 "source": "Nature",
                 "pubDate": today_label,
                 "title": title[:110],
-                "hook": desc[:190] + ("..." if len(desc) > 190 else ""),
+                "hook": trim_words(desc, 320),
                 "takeaways": [
                     "Fresh open-access AI research preprint from arXiv cs.AI.",
                     desc[:135] if desc else "Explores new reasoning or efficiency techniques.",
@@ -645,9 +753,9 @@ def build_podcast_reels(today_label: str) -> list[dict[str, Any]]:
             root = ET.fromstring(raw_xml)
             for idx, item in enumerate(root.findall(".//item")[:3]):
                 title = clean_html(item.findtext("title") or "")
-                link = (item.findtext("link") or feed_url).strip()
+                link = extract_item_link(item, feed_url)
                 summary = clean_html(item.findtext("description") or "")
-                if not title or not summary:
+                if not title or not summary or not link:
                     continue
                 takeaways = extract_punchy_takeaways(
                     title,
@@ -661,7 +769,7 @@ def build_podcast_reels(today_label: str) -> list[dict[str, Any]]:
                     "source": "Podcasts",
                     "pubDate": f"{show_name} • {today_label}",
                     "title": title[:110],
-                    "hook": summary[:190] + ("..." if len(summary) > 190 else ""),
+                    "hook": trim_words(summary, 320),
                     "takeaways": takeaways,
                     "whyItMatters": f"Distilled from {show_name} so you get the core thesis in 60 seconds instead of 45 minutes.",
                     "sourceUrl": link,
@@ -711,6 +819,7 @@ def main() -> None:
         + build_hn_reels(today_label)
         + build_podcast_reels(today_label)
         + build_wikipedia_reels(now, today_label)
+        + build_research_papers_reels(today_label)
         + build_arxiv_reels(today_label)
     )
 
