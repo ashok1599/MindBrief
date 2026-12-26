@@ -96,8 +96,12 @@ def pick_image(category: str, index: int, item: ET.Element | None = None) -> str
     return pool[index % len(pool)]
 
 PODCAST_FEEDS = [
+    ("Paisa Vaisa (India Finance)", "https://feeds.megaphone.fm/IVM4997101997", "Markets"),
+    ("The Seen & The Unseen (India)", "https://feeds.megaphone.fm/IVM2697458735", "India"),
     ("NPR Planet Money", "https://feeds.npr.org/510289/podcast.xml", "Markets"),
+    ("NPR The Indicator", "https://feeds.npr.org/510325/podcast.xml", "Markets"),
     ("a16z Podcast", "https://feeds.simplecast.com/JGE3yC0V", "Tech/AI"),
+    ("Y Combinator Startup Podcast", "https://feeds.transistor.fm/y-combinator-podcast", "Leadership"),
 ]
 
 
@@ -207,22 +211,33 @@ def build_bse_filings_reels(now: dt.datetime, today_label: str) -> list[dict[str
     except Exception:
         return []
 
+    skip_noise = (
+        "closure of trading window",
+        "trading window",
+        "loss of share",
+        "reg. 74(5)",
+        "regulation 74",
+        "certificate under reg",
+    )
     reels: list[dict[str, Any]] = []
-    for idx, row in enumerate((data.get("Table") or [])[:8]):
+    for idx, row in enumerate((data.get("Table") or [])[:40]):
         company = (row.get("SLONGNAME") or "").strip()
         subject = clean_html(row.get("NEWSSUB") or "")
         cat_name = (row.get("CATEGORYNAME") or "Corporate Filing").strip()
-        attach = (row.get("ATTACHMENTNAME") or "").strip()
+        scrip_cd = str(row.get("SCRIP_CD") or "").strip()
         if not company or not subject:
             continue
-        pdf_url = (
-            f"https://www.bseindia.com/xml-data/corpfiling/AttachLive/{attach}"
-            if attach
-            else "https://www.bseindia.com/corporates/ann.html"
+        if any(noise in subject.lower() for noise in skip_noise):
+            continue
+        # Screener company page loads reliably on mobile with financials, AGM & filings.
+        company_url = (
+            f"https://www.screener.in/company/{scrip_cd}/"
+            if scrip_cd.isdigit()
+            else "https://www.screener.in/"
         )
         reels.append({
-            "id": f"bse-{idx}-{date_str}",
-            "edition": "morning",
+            "id": f"bse-{scrip_cd or idx}-{date_str}-{len(reels)}",
+            "edition": "morning" if len(reels) % 2 == 0 else "evening",
             "category": "Markets",
             "source": "BSE Filings",
             "pubDate": f"{cat_name} • {today_label}",
@@ -234,7 +249,7 @@ def build_bse_filings_reels(now: dt.datetime, today_label: str) -> list[dict[str
                 f"Official BSE exchange disclosure under {cat_name}.",
             ),
             "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-            "sourceUrl": pdf_url,
+            "sourceUrl": company_url,
             "imageUrl": pick_image("Markets", idx + 2),
             "relatedModelId": match_mental_model(company, subject, "Markets"),
             "quiz": {
@@ -248,6 +263,8 @@ def build_bse_filings_reels(now: dt.datetime, today_label: str) -> list[dict[str
                 "explanation": "Primary filings give exact board, AGM, and earnings facts without spin.",
             },
         })
+        if len(reels) >= 6:
+            break
     return reels
 
 

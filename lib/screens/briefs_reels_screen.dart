@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:bitewise/models/brief_reel.dart';
 import 'package:bitewise/services/brief_audio_service.dart';
@@ -258,8 +259,6 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
       animation: widget.state,
       builder: (context, _) {
         final reels = widget.state.filteredBriefs;
-        final activeCategory =
-            widget.state.selectedBriefCategory?.label ?? 'All Topics';
 
         return Container(
           color: const Color(0xFF050507),
@@ -369,110 +368,118 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Row(
-                                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: [
-                              Flexible(
-                                child: _EditionSwitcher(
-                                  current: widget.state.briefEdition,
-                                  onChanged: (ed) {
-                                    widget.state.setBriefEdition(ed);
-                                    _resetFeedPosition();
-                                  },
-                                ),
-                              ),
-                              const SizedBox(width: 6),
-                              GestureDetector(
-                                onTap: _toggleAudioBrief,
-                                child: Container(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 10,
-                                    vertical: 7,
+                                children: [
+                                  Expanded(
+                                    child: _EditionSwitcher(
+                                      current: widget.state.briefEdition,
+                                      onChanged: (ed) {
+                                        widget.state.setBriefEdition(ed);
+                                        _resetFeedPosition();
+                                      },
+                                    ),
                                   ),
-                                  decoration: BoxDecoration(
-                                    color: _audioPlaying
-                                        ? Colors.white
-                                        : Colors.black.withOpacity(0.55),
-                                    borderRadius: BorderRadius.circular(999),
-                                    border: Border.all(color: Colors.white24),
-                                  ),
-                                  child: Icon(
-                                    _audioPlaying
-                                        ? Icons.stop_rounded
-                                        : Icons.headphones_rounded,
-                                    size: 15,
-                                    color: _audioPlaying
-                                        ? Colors.black
-                                        : Colors.white,
-                                  ),
-                                ),
-                              ),
-                              const SizedBox(width: 6),
-                              GestureDetector(
-                                onTap: _openFilterAndSourcesSheet,
-                                child: Container(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 12,
-                                    vertical: 7,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: Colors.black.withOpacity(0.55),
-                                    borderRadius: BorderRadius.circular(999),
-                                    border: Border.all(color: Colors.white24),
-                                  ),
-                                  child: Row(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      const Icon(
-                                        Icons.tune_rounded,
-                                        size: 14,
-                                        color: Colors.white,
+                                  const SizedBox(width: 8),
+                                  GestureDetector(
+                                    onTap: _toggleAudioBrief,
+                                    child: Container(
+                                      width: 38,
+                                      height: 38,
+                                      decoration: BoxDecoration(
+                                        color: _audioPlaying
+                                            ? Colors.white
+                                            : Colors.black.withOpacity(0.58),
+                                        shape: BoxShape.circle,
+                                        border: Border.all(color: Colors.white24),
                                       ),
-                                      const SizedBox(width: 6),
-                                      Text(
-                                        activeCategory,
-                                        style: const TextStyle(
+                                      child: Icon(
+                                        _audioPlaying
+                                            ? Icons.stop_rounded
+                                            : Icons.headphones_rounded,
+                                        size: 18,
+                                        color: _audioPlaying
+                                            ? Colors.black
+                                            : Colors.white,
+                                      ),
+                                    ),
+                                  ),
+                                  const SizedBox(width: 6),
+                                  GestureDetector(
+                                    onTap: _openFilterAndSourcesSheet,
+                                    child: Tooltip(
+                                      message: 'Topics & Sources',
+                                      child: Container(
+                                        width: 38,
+                                        height: 38,
+                                        decoration: BoxDecoration(
+                                          color: Colors.black.withOpacity(0.58),
+                                          shape: BoxShape.circle,
+                                          border: Border.all(color: Colors.white24),
+                                        ),
+                                        child: const Icon(
+                                          Icons.tune_rounded,
+                                          size: 18,
                                           color: Colors.white,
-                                          fontSize: 11,
-                                          fontWeight: FontWeight.w600,
                                         ),
                                       ),
-                                    ],
+                                    ),
                                   ),
+                                ],
+                              ),
+                              const SizedBox(height: 8),
+                              SizedBox(
+                                height: 32,
+                                child: ListView(
+                                  scrollDirection: Axis.horizontal,
+                                  children: [
+                                    _QuickTopicChip(
+                                      label: 'All',
+                                      selected:
+                                          widget.state.selectedBriefCategory ==
+                                                  null &&
+                                              !widget.state.podcastsOnly,
+                                      onTap: () {
+                                        widget.state.selectBriefCategory(null);
+                                        _resetFeedPosition();
+                                      },
+                                    ),
+                                    _QuickTopicChip(
+                                      label: 'India',
+                                      selected:
+                                          widget.state.selectedBriefCategory ==
+                                              BriefCategory.india,
+                                      onTap: () {
+                                        widget.state.selectBriefCategory(
+                                          BriefCategory.india,
+                                        );
+                                        _resetFeedPosition();
+                                      },
+                                    ),
+                                    _QuickTopicChip(
+                                      label: '🎙️ Podcasts',
+                                      selected: widget.state.podcastsOnly,
+                                      onTap: () {
+                                        widget.state.selectPodcastsOnly();
+                                        _resetFeedPosition();
+                                      },
+                                    ),
+                                    for (final cat in BriefCategory.values.where(
+                                      (c) =>
+                                          c != BriefCategory.mentalModels &&
+                                          c != BriefCategory.india,
+                                    ))
+                                      _QuickTopicChip(
+                                        label: cat.label,
+                                        selected:
+                                            widget.state.selectedBriefCategory ==
+                                                cat,
+                                        onTap: () {
+                                          widget.state.selectBriefCategory(cat);
+                                          _resetFeedPosition();
+                                        },
+                                      ),
+                                  ],
                                 ),
                               ),
-                            ],
-                          ),
-                          const SizedBox(height: 8),
-                          SizedBox(
-                            height: 30,
-                            child: ListView(
-                              scrollDirection: Axis.horizontal,
-                              children: [
-                                _QuickTopicChip(
-                                  label: 'All',
-                                  selected:
-                                      widget.state.selectedBriefCategory == null,
-                                  onTap: () {
-                                    widget.state.selectBriefCategory(null);
-                                    _resetFeedPosition();
-                                  },
-                                ),
-                                for (final cat in BriefCategory.values.where(
-                                  (c) => c != BriefCategory.mentalModels,
-                                ))
-                                  _QuickTopicChip(
-                                    label: cat.label,
-                                    selected:
-                                        widget.state.selectedBriefCategory ==
-                                            cat,
-                                    onTap: () {
-                                      widget.state.selectBriefCategory(cat);
-                                      _resetFeedPosition();
-                                    },
-                                  ),
-                              ],
-                            ),
-                          ),
                         ],
                       ),
                     ),
@@ -551,21 +558,23 @@ class _EditionSwitcher extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
+      height: 38,
       padding: const EdgeInsets.all(3),
       decoration: BoxDecoration(
-        color: Colors.black.withOpacity(0.55),
+        color: Colors.black.withOpacity(0.62),
         borderRadius: BorderRadius.circular(999),
         border: Border.all(color: Colors.white24),
       ),
       child: Row(
-        mainAxisSize: MainAxisSize.min,
         children: [
           for (final ed in BriefEdition.values)
-            Flexible(
+            Expanded(
               child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
                 onTap: () => onChanged(ed),
-                child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                child: AnimatedContainer(
+                  duration: const Duration(milliseconds: 180),
+                  alignment: Alignment.center,
                   decoration: BoxDecoration(
                     color: current == ed ? Colors.white : Colors.transparent,
                     borderRadius: BorderRadius.circular(999),
@@ -575,19 +584,16 @@ class _EditionSwitcher extends StatelessWidget {
                     children: [
                       Icon(
                         ed.icon,
-                        size: 13,
+                        size: 14,
                         color: current == ed ? Colors.black : Colors.white70,
                       ),
-                      const SizedBox(width: 4),
-                      Flexible(
-                        child: Text(
-                          ed.label,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            fontSize: 11,
-                            fontWeight: FontWeight.w600,
-                            color: current == ed ? Colors.black : Colors.white70,
-                          ),
+                      const SizedBox(width: 5),
+                      Text(
+                        ed.label,
+                        style: TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w700,
+                          color: current == ed ? Colors.black : Colors.white70,
                         ),
                       ),
                     ],
@@ -659,7 +665,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
     return Stack(
       fit: StackFit.expand,
       children: [
-        // Calm gradient + editorial image background
+        // Full-bleed background photo with partial top view
         Container(
           decoration: BoxDecoration(
             gradient: LinearGradient(
@@ -687,28 +693,28 @@ class _BriefReelCardState extends State<_BriefReelCard> {
             gradient: LinearGradient(
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
-              stops: [0.0, 0.34, 0.66, 1.0],
+              stops: [0.0, 0.28, 0.55, 1.0],
               colors: [
-                Color(0xB809090B),
-                Color(0x6609090B),
-                Color(0xE009090B),
-                Color(0xFC09090B),
+                Color(0xA609090B),
+                Color(0x2609090B),
+                Color(0xCC09090B),
+                Color(0xF809090B),
               ],
             ),
           ),
         ),
 
-        // Bottom-Anchored Frosted Editorial Reading Card
+        // Eye-level Editorial Reading Card (leaves top ~30% photo clearly visible)
         Positioned(
           left: 12,
           right: 68,
-          bottom: 16,
+          bottom: 14,
           child: Container(
-            padding: const EdgeInsets.fromLTRB(0, 14, 0, 14),
+            padding: const EdgeInsets.fromLTRB(0, 12, 0, 12),
             decoration: BoxDecoration(
-              color: const Color(0xDE0C0C11),
+              color: const Color(0xDF0C0C11),
               borderRadius: BorderRadius.circular(22),
-              border: Border.all(color: Colors.white.withOpacity(0.12)),
+              border: Border.all(color: Colors.white.withOpacity(0.14)),
               boxShadow: [
                 BoxShadow(
                   color: Colors.black.withOpacity(0.45),
@@ -723,27 +729,86 @@ class _BriefReelCardState extends State<_BriefReelCard> {
               children: [
                 // Clear Reel Counter + First-Card Swipe Guide
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(18, 0, 18, 8),
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text(
-                        'Brief ${widget.reelNumber} of ${widget.totalReels}',
-                        style: TextStyle(
-                          color: Colors.white.withOpacity(0.65),
-                          fontSize: 11,
-                          fontWeight: FontWeight.w600,
+                      Expanded(
+                        child: Text(
+                          '${widget.reel.category.label.toUpperCase()} • ${widget.reelNumber}/${widget.totalReels}',
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: Color(0xFFFCD34D),
+                            fontSize: 10.5,
+                            fontWeight: FontWeight.w700,
+                            letterSpacing: 0.6,
+                          ),
                         ),
                       ),
-                      if (widget.reelNumber == 1)
-                        Flexible(
-                          child: Text(
-                            'Swipe ↑ for next',
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
-                              color: Colors.white.withOpacity(0.55),
-                              fontSize: 11,
-                              fontWeight: FontWeight.w500,
+                      if (widget.reelNumber == 1) ...[
+                        const SizedBox(width: 8),
+                        const Text(
+                          'Swipe ↑ for next',
+                          style: TextStyle(
+                            color: Colors.white70,
+                            fontSize: 10.5,
+                            fontWeight: FontWeight.w500,
+                          ),
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
+
+                // Interactive 3-Step Self-Paced Pills (Hook · Takeaways · Why)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                  child: Row(
+                    children: [
+                      for (final entry in const [
+                        (0, 'Hook'),
+                        (1, 'Takeaways'),
+                        (2, 'Why'),
+                      ])
+                        Expanded(
+                          child: GestureDetector(
+                            onTap: () {
+                              if (_slideController.hasClients) {
+                                _slideController.animateToPage(
+                                  entry.$1,
+                                  duration: const Duration(milliseconds: 240),
+                                  curve: Curves.easeOutCubic,
+                                );
+                              }
+                            },
+                            child: Container(
+                              margin: EdgeInsets.only(
+                                right: entry.$1 < 2 ? 6 : 0,
+                              ),
+                              padding: const EdgeInsets.symmetric(vertical: 4),
+                              decoration: BoxDecoration(
+                                border: Border(
+                                  top: BorderSide(
+                                    width: 2.5,
+                                    color: entry.$1 <= _slideIndex
+                                        ? Colors.white
+                                        : Colors.white24,
+                                  ),
+                                ),
+                              ),
+                              child: Text(
+                                entry.$2,
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                  color: entry.$1 == _slideIndex
+                                      ? Colors.white
+                                      : Colors.white54,
+                                  fontSize: 10.5,
+                                  fontWeight: entry.$1 == _slideIndex
+                                      ? FontWeight.w700
+                                      : FontWeight.w500,
+                                ),
+                              ),
                             ),
                           ),
                         ),
@@ -751,93 +816,39 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                   ),
                 ),
 
-                // Interactive 3-Step Self-Paced Pills (Hook · Takeaways · Why)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(18, 0, 18, 10),
-                  child: Row(
-                  children: [
-                    for (final entry in const [
-                      (0, 'Hook'),
-                      (1, 'Takeaways'),
-                      (2, 'Why'),
-                    ])
-                      Expanded(
-                        child: GestureDetector(
-                          onTap: () {
-                            if (_slideController.hasClients) {
-                              _slideController.animateToPage(
-                                entry.$1,
-                                duration: const Duration(milliseconds: 240),
-                                curve: Curves.easeOutCubic,
-                              );
-                            }
-                          },
-                          child: Container(
-                            margin: EdgeInsets.only(right: entry.$1 < 2 ? 6 : 0),
-                            padding: const EdgeInsets.symmetric(vertical: 4),
-                            decoration: BoxDecoration(
-                              border: Border(
-                                top: BorderSide(
-                                  width: 2.5,
-                                  color: entry.$1 <= _slideIndex
-                                      ? Colors.white
-                                      : Colors.white24,
-                                ),
-                              ),
-                            ),
-                            child: Text(
-                              entry.$2,
-                              textAlign: TextAlign.center,
-                              style: TextStyle(
-                                color: entry.$1 == _slideIndex
-                                    ? Colors.white
-                                    : Colors.white54,
-                                fontSize: 10,
-                                fontWeight: entry.$1 == _slideIndex
-                                    ? FontWeight.w700
-                                    : FontWeight.w500,
-                              ),
-                            ),
-                          ),
-                        ),
+                if (widget.isReviewDue)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 4,
                       ),
-                  ],
-                ),
-              ),
-
-              if (widget.isReviewDue)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 0, 72, 10),
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 10,
-                      vertical: 4,
-                    ),
-                    decoration: BoxDecoration(
-                      color: const Color(0xFF6366F1),
-                      borderRadius: BorderRadius.circular(999),
-                    ),
-                    child: const Text(
-                      '🔄 Review Due • +35 XP',
-                      style: TextStyle(
-                        color: Colors.white,
-                        fontSize: 11,
-                        fontWeight: FontWeight.w700,
+                      decoration: BoxDecoration(
+                        color: const Color(0xFF6366F1),
+                        borderRadius: BorderRadius.circular(999),
+                      ),
+                      child: const Text(
+                        '🔄 Review Due • +35 XP',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 11,
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                     ),
                   ),
-                ),
 
-              // 3-Slide Carousel
-              SizedBox(
-                height: 295,
-                child: PageView(
+                // 3-Slide Carousel sized cleanly to content
+                SizedBox(
+                  height: widget.reel.intuitionHook != null ? 275 : 195,
+                  child: PageView(
                   controller: _slideController,
                   onPageChanged: (i) => setState(() => _slideIndex = i),
                   children: [
                     // Slide 1: Hook
                     Align(
-                      alignment: Alignment.bottomLeft,
+                      alignment: Alignment.topLeft,
                       child: SingleChildScrollView(
                         padding: const EdgeInsets.symmetric(horizontal: 18),
                         child: Column(
@@ -853,30 +864,30 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                               letterSpacing: 1.0,
                             ),
                           ),
-                          const SizedBox(height: 8),
+                          const SizedBox(height: 4),
                           Text(
                             widget.reel.title,
                             maxLines: widget.reel.intuitionHook != null ? 2 : 3,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
                               color: Color(0xFFF4F4F5),
-                              fontSize: 22,
+                              fontSize: 19,
                               fontWeight: FontWeight.w800,
-                              height: 1.2,
+                              height: 1.16,
                             ),
                           ),
-                          const SizedBox(height: 8),
+                          const SizedBox(height: 6),
                           Text(
                             widget.reel.hook,
                             maxLines: widget.reel.intuitionHook != null ? 2 : 4,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
                               color: Color(0xFFE4E4E7),
-                              fontSize: 14.5,
-                              height: 1.48,
+                              fontSize: 14,
+                              height: 1.44,
                             ),
                           ),
-                          const SizedBox(height: 12),
+                          const SizedBox(height: 8),
                           if (widget.reel.intuitionHook != null)
                             _IntuitionCheckBox(
                               hook: widget.reel.intuitionHook!,
@@ -899,7 +910,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
 
                     // Slide 2: Key Takeaways
                     Align(
-                      alignment: Alignment.bottomLeft,
+                      alignment: Alignment.topLeft,
                       child: SingleChildScrollView(
                         padding: const EdgeInsets.symmetric(horizontal: 18),
                         child: Column(
@@ -949,7 +960,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
 
                     // Slide 3: Why It Matters + Quiz CTA
                     Align(
-                      alignment: Alignment.bottomLeft,
+                      alignment: Alignment.topLeft,
                       child: SingleChildScrollView(
                         padding: const EdgeInsets.symmetric(horizontal: 18),
                         child: Column(
@@ -1035,45 +1046,45 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                 ),
               ),
 
-              // Subtle Source Attribution Footer
-              Padding(
-                padding: const EdgeInsets.fromLTRB(18, 12, 18, 0),
-                child: GestureDetector(
-                  onTap: widget.onOpenSource,
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 12,
-                      vertical: 6,
-                    ),
-                    decoration: BoxDecoration(
-                      color: Colors.white.withOpacity(0.1),
-                      borderRadius: BorderRadius.circular(999),
-                      border: Border.all(color: Colors.white24),
-                    ),
-                    child: Text(
-                      widget.reel.source == 'Podcasts'
-                          ? '🎙️ ${widget.reel.pubDate} • Listen in Browser ↗'
-                          : '${widget.reel.source} • ${widget.reel.pubDate} • Read Original ↗',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(
-                        color: Color(0xFFF4F4F5),
-                        fontSize: 11.5,
-                        fontWeight: FontWeight.w600,
+                          // Source Attribution Footer
+                          Padding(
+                            padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+                            child: GestureDetector(
+                              onTap: widget.onOpenSource,
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 12,
+                                  vertical: 6,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: Colors.white.withOpacity(0.1),
+                                  borderRadius: BorderRadius.circular(999),
+                                  border: Border.all(color: Colors.white24),
+                                ),
+                                child: Text(
+                                  widget.reel.source == 'Podcasts'
+                                      ? '🎙️ ${widget.reel.pubDate} • Listen in Browser ↗'
+                                      : '${widget.reel.source} • ${widget.reel.pubDate} • Read Original ↗',
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(
+                                    color: Color(0xFFF4F4F5),
+                                    fontSize: 11.5,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   ),
-                ),
-              ),
-            ],
-          ),
-          ),
-        ),
 
         // Minimal Action Rail (Save + Quiz + Share)
         Positioned(
-          right: 12,
-          bottom: 32,
+          right: 10,
+          bottom: 24,
           child: Column(
             children: [
               _RailActionButton(
@@ -1651,16 +1662,37 @@ class _ShareInsightSheet extends StatelessWidget {
             children: [
               Expanded(
                 child: FilledButton.icon(
-                  onPressed: () {
-                    Clipboard.setData(ClipboardData(text: _formattedText()));
+                  onPressed: () async {
                     Navigator.of(context).pop();
-                    onCopied();
+                    try {
+                      await SharePlus.instance.share(
+                        ShareParams(
+                          text: _formattedText(),
+                          subject: reel.title,
+                        ),
+                      );
+                    } catch (_) {
+                      await Clipboard.setData(
+                        ClipboardData(text: _formattedText()),
+                      );
+                      onCopied();
+                    }
                   },
-                  icon: const Icon(Icons.copy_rounded, size: 18),
-                  label: const Text('Copy Insight Card'),
+                  icon: const Icon(Icons.ios_share_rounded, size: 18),
+                  label: const Text('Share to Apps'),
                 ),
               ),
-              const SizedBox(width: 10),
+              const SizedBox(width: 8),
+              OutlinedButton.icon(
+                onPressed: () {
+                  Clipboard.setData(ClipboardData(text: _formattedText()));
+                  Navigator.of(context).pop();
+                  onCopied();
+                },
+                icon: const Icon(Icons.copy_rounded, size: 16),
+                label: const Text('Copy'),
+              ),
+              const SizedBox(width: 4),
               TextButton(
                 onPressed: () => Navigator.of(context).pop(),
                 child: const Text(

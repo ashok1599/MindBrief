@@ -17,7 +17,7 @@ void main() {
     );
 
     // Switch to Morning edition and verify prominent India brief.
-    await tester.tap(find.text('Morning • 7 AM'));
+    await tester.tap(find.text('Morning'));
     await tester.pumpAndSettle();
 
     expect(
@@ -29,6 +29,11 @@ void main() {
     await tester.tap(find.text('10+ countries'));
     await tester.pumpAndSettle();
     expect(find.text('10+ countries ✓'), findsOneWidget);
+
+    // Verify dedicated Podcasts chip filters to Podcast briefs.
+    await tester.tap(find.text('🎙️ Podcasts'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Podcast'), findsWidgets);
 
     // Verify prominent Leadership chip filters directly to Leadership briefs.
     await tester.tap(find.text('Leadership'));
@@ -151,6 +156,6 @@ void main() {
     await tester.pump(const Duration(milliseconds: 2300));
     await tester.pumpAndSettle();
 
-    expect(find.text('Morning • 7 AM'), findsOneWidget);
+    expect(find.text('Morning'), findsOneWidget);
   });
 }

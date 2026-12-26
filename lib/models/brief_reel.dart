@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 
 /// Time-of-day edition for DailyPulse smart briefs.
 enum BriefEdition {
-  morning('Morning • 7 AM', Icons.wb_sunny_rounded),
-  evening('Evening • 6 PM', Icons.nights_stay_rounded);
+  morning('Morning', Icons.wb_sunny_rounded),
+  evening('Evening', Icons.nights_stay_rounded);
 
   const BriefEdition(this.label, this.icon);
 

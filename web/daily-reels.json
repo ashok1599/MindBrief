@@ -1,20 +1,74 @@
 {
-  "generatedAt": "2026-12-26T07:57:33.024469+00:00",
+  "generatedAt": "2026-12-26T08:19:38.664358+00:00",
   "reels": [
     {
-      "id": "bse-0-20261226",
+      "id": "bse-539837-20261226-0",
       "edition": "morning",
       "category": "Markets",
       "source": "BSE Filings",
-      "pubDate": "Company Update \u2022 Dec 26, 2026",
-      "title": "Jhaveri Credits & Capital Ltd: Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Resi",
-      "hook": "Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Resignation of Director",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Raghav Productivity Enhancers Ltd: Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SA",
+      "hook": "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
       "takeaways": [
-        "Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Resignation of Director",
-        "Official BSE exchange disclosure under Company Update."
+        "29(2) of SEBI (SAST) Regulations, 2011",
+        "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7c434dcf-18b7-4a34-b740-808ece59316f.pdf",
+      "sourceUrl": "https://www.screener.in/company/539837/",
+      "imageUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-531456-20261226-1",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Minaxi Textiles Ltd: Minaxi Textiles Ltd - 531456 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulation",
+      "hook": "Minaxi Textiles Ltd - 531456 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+      "takeaways": [
+        "29(2) of SEBI (SAST) Regulations, 2011",
+        "Minaxi Textiles Ltd - 531456 - Disclosures under Reg."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.screener.in/company/531456/",
+      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-542665-20261226-2",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Neogen Chemicals Ltd: Neogen Chemicals Ltd - 542665 - Disclosures under Reg. 29(1) of SEBI (SAST) Regulatio",
+      "hook": "Neogen Chemicals Ltd - 542665 - Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011",
+      "takeaways": [
+        "29(1) of SEBI (SAST) Regulations, 2011",
+        "Neogen Chemicals Ltd - 542665 - Disclosures under Reg."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.screener.in/company/542665/",
       "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
@@ -29,20 +83,47 @@
       }
     },
     {
-      "id": "bse-1-20261226",
-      "edition": "morning",
+      "id": "bse-500243-20261226-3",
+      "edition": "evening",
       "category": "Markets",
       "source": "BSE Filings",
       "pubDate": "Company Update \u2022 Dec 26, 2026",
-      "title": "Alliance Integrated Metaliks Ltd: Alliance Integrated Metaliks Ltd - 534064 - Announcement under Regulation 30 (LODR)-P",
-      "hook": "Alliance Integrated Metaliks Ltd - 534064 - Announcement under Regulation 30 (LODR)-Preferential Issue",
+      "title": "Kirloskar Industries Ltd: Kirloskar Industries Ltd - 500243 - Update Of Material Subsidiary.",
+      "hook": "Kirloskar Industries Ltd - 500243 - Update Of Material Subsidiary.",
       "takeaways": [
-        "Alliance Integrated Metaliks Ltd - 534064 - Announcement under Regulation 30 (LODR)-Preferential Issue",
+        "Kirloskar Industries Ltd - 500243 - Update Of Material Subsidiary.",
         "Official BSE exchange disclosure under Company Update."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/af3b913d-41d6-4eda-8285-13c5b3db35d1.pdf",
+      "sourceUrl": "https://www.screener.in/company/500243/",
       "imageUrl": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-539837-20261226-4",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Raghav Productivity Enhancers Ltd: Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SA",
+      "hook": "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+      "takeaways": [
+        "29(2) of SEBI (SAST) Regulations, 2011",
+        "Raghav Productivity Enhancers Ltd - 539837 - Disclosures under Reg."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.screener.in/company/539837/",
+      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
       "quiz": {
         "question": "Why check primary exchange filings (BSE/NSE) directly?",
@@ -56,156 +137,21 @@
       }
     },
     {
-      "id": "bse-2-20261226",
-      "edition": "morning",
+      "id": "bse-531550-20261226-5",
+      "edition": "evening",
       "category": "Markets",
       "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Mahamaya Steel Industries Ltd: Mahamaya Steel Industries Ltd - 513554 - Closure of Trading Window",
-      "hook": "Mahamaya Steel Industries Ltd - 513554 - Closure of Trading Window",
+      "pubDate": "Company Update \u2022 Dec 26, 2026",
+      "title": "Jhaveri Credits & Capital Ltd: Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Chan",
+      "hook": "Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Change in Management",
       "takeaways": [
-        "Mahamaya Steel Industries Ltd - 513554 - Closure of Trading Window",
-        "Official BSE exchange disclosure under Insider Trading / SAST."
+        "Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Change in Management",
+        "Official BSE exchange disclosure under Company Update."
       ],
       "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2c875439-fdd4-42bc-9220-76623987c602.pdf",
-      "imageUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-second-order",
-      "quiz": {
-        "question": "Why check primary exchange filings (BSE/NSE) directly?",
-        "options": [
-          "They deliver verified disclosures and numbers before market rumors",
-          "They replace reading financial statements",
-          "They guarantee short-term price gains"
-        ],
-        "correctIndex": 0,
-        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
-      }
-    },
-    {
-      "id": "bse-3-20261226",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Global Surfaces Ltd: Global Surfaces Ltd - 543829 - Closure of Trading Window",
-      "hook": "Global Surfaces Ltd - 543829 - Closure of Trading Window",
-      "takeaways": [
-        "Global Surfaces Ltd - 543829 - Closure of Trading Window",
-        "Official BSE exchange disclosure under Insider Trading / SAST."
-      ],
-      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e68ebd1-2c8d-47e9-9200-f12c4a550738.pdf",
-      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-second-order",
-      "quiz": {
-        "question": "Why check primary exchange filings (BSE/NSE) directly?",
-        "options": [
-          "They deliver verified disclosures and numbers before market rumors",
-          "They replace reading financial statements",
-          "They guarantee short-term price gains"
-        ],
-        "correctIndex": 0,
-        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
-      }
-    },
-    {
-      "id": "bse-4-20261226",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Q&T Foods Ltd: Q&T Foods Ltd - 544872 - Closure of Trading Window",
-      "hook": "Q&T Foods Ltd - 544872 - Closure of Trading Window",
-      "takeaways": [
-        "Q&T Foods Ltd - 544872 - Closure of Trading Window",
-        "Official BSE exchange disclosure under Insider Trading / SAST."
-      ],
-      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/776693db-4afb-4858-85fb-c59b3d9bda2d.pdf",
-      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-second-order",
-      "quiz": {
-        "question": "Why check primary exchange filings (BSE/NSE) directly?",
-        "options": [
-          "They deliver verified disclosures and numbers before market rumors",
-          "They replace reading financial statements",
-          "They guarantee short-term price gains"
-        ],
-        "correctIndex": 0,
-        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
-      }
-    },
-    {
-      "id": "bse-5-20261226",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "BSE Filings",
-      "pubDate": "Others \u2022 Dec 26, 2026",
-      "title": "Jhaveri Credits & Capital Ltd: Jhaveri Credits & Capital Ltd - 531550 - Board Meeting Outcome for Board Meeting Outc",
-      "hook": "Jhaveri Credits & Capital Ltd - 531550 - Board Meeting Outcome for Board Meeting Outcome Held Today, I.E. December 26, 2026",
-      "takeaways": [
-        "Jhaveri Credits & Capital Ltd - 531550 - Board Meeting Outcome for Board Meeting Outcome Held Today, I.E.",
-        "Official BSE exchange disclosure under Others."
-      ],
-      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d92b2d07-a97b-4f34-9179-ab63e56fdd1b.pdf",
+      "sourceUrl": "https://www.screener.in/company/531550/",
       "imageUrl": "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-attention-residue",
-      "quiz": {
-        "question": "Why check primary exchange filings (BSE/NSE) directly?",
-        "options": [
-          "They deliver verified disclosures and numbers before market rumors",
-          "They replace reading financial statements",
-          "They guarantee short-term price gains"
-        ],
-        "correctIndex": 0,
-        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
-      }
-    },
-    {
-      "id": "bse-6-20261226",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "Shahlon Silk Industries Ltd: Shahlon Silk Industries Ltd - 542862 - Closure of Trading Window",
-      "hook": "Shahlon Silk Industries Ltd - 542862 - Closure of Trading Window",
-      "takeaways": [
-        "Shahlon Silk Industries Ltd - 542862 - Closure of Trading Window",
-        "Official BSE exchange disclosure under Insider Trading / SAST."
-      ],
-      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ffa3480e-7909-4925-a554-b1efe98953a6.pdf",
-      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-second-order",
-      "quiz": {
-        "question": "Why check primary exchange filings (BSE/NSE) directly?",
-        "options": [
-          "They deliver verified disclosures and numbers before market rumors",
-          "They replace reading financial statements",
-          "They guarantee short-term price gains"
-        ],
-        "correctIndex": 0,
-        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
-      }
-    },
-    {
-      "id": "bse-7-20261226",
-      "edition": "morning",
-      "category": "Markets",
-      "source": "BSE Filings",
-      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
-      "title": "NIBE Ltd: NIBE Ltd - 535136 - Closure of Trading Window",
-      "hook": "NIBE Ltd - 535136 - Closure of Trading Window",
-      "takeaways": [
-        "NIBE Ltd - 535136 - Closure of Trading Window",
-        "Official BSE exchange disclosure under Insider Trading / SAST."
-      ],
-      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
-      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d0777cc-95b0-4a4c-808f-40d2b98b27c5.pdf",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-second-order",
+      "relatedModelId": "mm-chestertons-fence",
       "quiz": {
         "question": "Why check primary exchange filings (BSE/NSE) directly?",
         "options": [
@@ -223,16 +169,16 @@
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Rohit Pawar calls meeting of NCP(SP) leaders who quit over Delimitation Bill",
-      "hook": "Earlier this month, Rohit Pawar resigned as NCP(SP) general secretary and in-charge, calling the party's support for the women's reservation-linked Delimitation Bill \u2018shocking\u2019",
+      "title": "50 acres to be donated for setting up Knowledge City in Jewargi: Ajay Dharam Singh",
+      "hook": "The Minister was speaking at a mass wedding ceremony organised by the Dharam Singh Foundation in Jewargi, Kalaburagi district, to mark the 90th birth anniversary of his father and former CM ...",
       "takeaways": [
-        "Earlier this month, Rohit Pawar resigned as NCP(SP) general secretary and in-charge, calling the party's support for the women's reservation-link",
-        "Reported by The Hindu on Dec 26, 2026."
+        "Dharam Singh, on December 25.",
+        "The Minister was speaking at a mass wedding ceremony organised by the Dharam Singh Foundation in Jewargi, Kalaburagi district, to mark the 90th b"
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-calls-meeting-of-ncpsp-leaders-who-quit-over-delimitation-bill/article71858609.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/tu2avy/article71858619.ece/alternates/LANDSCAPE_1200/PTI12_18_2026_000106A.jpg",
-      "relatedModelId": "mm-attention-residue",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/50-acres-to-be-donated-for-setting-up-knowledge-city-in-jewargi-ajay-dharam-singh/article71856480.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/q3uh73/article71858645.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_18_30_14_2_AJAY_DHARAM_SINGH_2.JPEG",
+      "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -250,15 +196,15 @@
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawada",
-      "hook": "Officials said about 1.25 lakh devotees offered prayers to Goddess Durga on Friday, adding that the heavy footfall is likely to continue on Saturday and Sunday",
+      "title": "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
+      "hook": "Union Minister Nitin Gadkari said some motorists hide or tamper with their registration plates to avoid paying tolls, with some even smearing cow dung on them before driving through",
       "takeaways": [
-        "Officials said about 1.25 lakh devotees offered prayers to Goddess Durga on Friday, adding that the heavy footfall is likely to continue on Satur",
+        "Union Minister Nitin Gadkari said some motorists hide or tamper with their registration plates to avoid paying tolls, with some even smearing cow",
         "Reported by The Hindu on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/cities/Vijayawada/vip-darshan-suspended-in-view-of-pilgrim-rush-at-kanaka-durga-temple-in-vijayawada/article71858534.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/2r7q32/article71858612.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2012.16.19%201.jpeg",
+      "sourceUrl": "https://www.thehindu.com/news/national/how-is-the-govt-tackling-toll-evasion-in-its-multi-lane-free-flow-system-explained/article71858377.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/56hdxv/article71858432.ece/alternates/LANDSCAPE_1200/TOLL%20PLAZA%20STORY%20DELHI%202025_18_09_10.jpg",
       "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -277,16 +223,16 @@
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
-      "hook": "The police said Merileve was arrested last month for illegally entering India through Dhanushkodi in Ramanathapuram district using a fake passport. He was lodged at the Cheyyar Foreigner Spe...",
+      "title": "MLAs, MPs, former Ministers, legislators invited for Sunday\u2019s general council meeting of the AIADMK: \u201cAgri\u201d Kr",
+      "hook": "In the wake of rebellion against his leadership in mid-May, Edappadi Palaniswami removed close to 30 district secretaries from their positions and replaced them with his nominees",
       "takeaways": [
-        "He was lodged at the Cheyyar Foreigner Special Camp.",
-        "The police said Merileve was arrested last month for illegally entering India through Dhanushkodi in Ramanathapuram district using a fake passpor"
+        "In the wake of rebellion against his leadership in mid-May, Edappadi Palaniswami removed close to 30 district secretaries from their positions an",
+        "Reported by The Hindu on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/us-national-arrested-in-fake-passport-case-escapes-tn-police-custody-nabbed-in-cuddalore-district/article71858450.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/g7oxzl/article71858525.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2011.58.00.jpeg",
-      "relatedModelId": "mm-map-territory",
+      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/mlas-mps-former-ministers-legislators-invited-for-sundays-general-council-meeting-of-the-aiadmk-agri-krishnamurthy/article71858627.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/w0t1mw/article71858646.ece/alternates/LANDSCAPE_1200/IMG_EDAPPADI_K_PALANISWA_2_1_BEDN8GL0.jpg",
+      "relatedModelId": "mm-attention-residue",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -304,15 +250,15 @@
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
-      "hook": "The Pradhan Mantri Rashtriya Bal Puraskar is India\u2019s annual national award for children in bravery, art and culture, environment, science and tech, social service, and sports",
+      "title": "Political, social Leaders pay tribute to Dr. Mukhtar Ahmad Ansari on 146th birth anniversary",
+      "hook": "The occasion was also marked by the Annual Function of the institution, bringing together prominent political leaders, social representatives, educationists and a large number of local resid...",
       "takeaways": [
-        "The Pradhan Mantri Rashtriya Bal Puraskar is India\u2019s annual national award for children in bravery, art and culture, environment, science and tec",
+        "The occasion was also marked by the Annual Function of the institution, bringing together prominent political leaders, social representatives, ed",
         "Reported by The Hindu on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/article71858595.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/hwhfwn/article71858604.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-26%20125945.png",
+      "sourceUrl": "https://www.thehindu.com/news/national/uttar-pradesh/political-social-leaders-pay-tribute-to-dr-mukhtar-ahmad-ansari-on-146th-birth-anniversary/article71856959.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/e048s9/article71858642.ece/alternates/LANDSCAPE_1200/ansari.jpg",
       "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -331,15 +277,15 @@
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
-      "hook": "At least eight workers, all from Assam, were killed in the explosion at a coal mine in Meghalaya\u2019s East Jaintia Hills district, while several other people are feared trapped",
+      "title": "UP man booked for allegedly making objectionable remarks about Christianity in videos",
+      "hook": "The accused allegedly posted videos from outside a church in Ballia on Christmas, making remarks about establishing a Hindu nation and accusing Christian missionaries of religious conversion...",
       "takeaways": [
-        "At least eight workers, all from Assam, were killed in the explosion at a coal mine in Meghalaya\u2019s East Jaintia Hills district, while several oth",
+        "The accused allegedly posted videos from outside a church in Ballia on Christmas, making remarks about establishing a Hindu nation and accusing C",
         "Reported by The Hindu on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/ehiff8/article71502803.ece/alternates/LANDSCAPE_1200/03_RAHUL_GANDHI_PC_29_08_DELHI.jpg",
+      "sourceUrl": "https://www.thehindu.com/news/national/uttar-pradesh/up-man-booked-for-allegedly-making-objectionable-remarks-about-christianity-in-videos/article71858585.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/vua0av/article71858616.ece/alternates/LANDSCAPE_1200/iStock-1323017775%201.jpg",
       "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -358,17 +304,16 @@
       "category": "India",
       "source": "The Hindu",
       "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
-      "title": "Racing horses, galloping migration | From Jodhpur to Japan",
-      "hook": "Hundreds of young men from Jodhpur and its surrounding villages in Rajasthan are turning horse-training into a global economic opportunity and a passport to a better life. Pop-up communities...",
+      "title": "Why is DRDO developing High Endurance Autonomous Underwater Vehicle? | Explained",
+      "hook": "The indigenous underwater platform is designed to undertake prolonged surveillance, map the seabed and improve India\u2019s underwater domain awareness",
       "takeaways": [
-        "Serish Nanisetti tracks the trend.",
-        "Pop-up communities of these legendary horse-whisperers can be spotted in Japan, New Zealand, England, Germany, and West Asian countries.",
-        "Hundreds of young men from Jodhpur and its surrounding villages in Rajasthan are turning horse-training into a global economic opportunity and a"
+        "The indigenous underwater platform is designed to undertake prolonged surveillance, map the seabed and improve India\u2019s underwater domain awarenes",
+        "Reported by The Hindu on Dec 26, 2026."
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
-      "sourceUrl": "https://www.thehindu.com/news/national/racing-horses-galloping-migration-from-jodhpur-to-japan/article71857220.ece",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/f9or4i/article71857250.ece/alternates/LANDSCAPE_1200/Hyderabad%20Race%20Course%2007.jpg",
-      "relatedModelId": "mm-asymmetric-barbell",
+      "sourceUrl": "https://www.thehindu.com/news/national/why-is-drdo-developing-high-endurance-autonomous-underwater-vehicle-explained/article71858640.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/9bq8i6/article71858614.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000223B.jpg",
+      "relatedModelId": "mm-map-territory",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
@@ -556,7 +501,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -583,7 +528,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -610,7 +555,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -638,7 +583,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-base-rates",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -666,7 +611,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "Lu Wang",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-goodharts-law",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -693,7 +638,7 @@
       ],
       "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-second-order",
       "quiz": {
         "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
@@ -937,7 +882,35 @@
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "imageUrl": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-first-principles",
+      "quiz": {
+        "question": "Why is tracking primary builder discussions useful for operators?",
+        "options": [
+          "It surfaces early technical & adoption shifts before mainstream consensus",
+          "It replaces talking to customers",
+          "It guarantees zero market risk"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
+      }
+    },
+    {
+      "id": "hn-51025885",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Hacker News",
+      "pubDate": "Dec 26, 2026",
+      "title": "Shellvetica",
+      "hook": "Trending among builders today with 1452 points and 168 technical comments.",
+      "takeaways": [
+        "Community signal: 1452 upvotes from engineers and founders.",
+        "Active discussion (168 comments) debating real-world trade-offs.",
+        "Tap Read Original below to inspect the primary source directly."
+      ],
+      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
+      "sourceUrl": "https://eieio.games/shellvetica/",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -957,15 +930,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Freenet 1.0",
-      "hook": "Trending among builders today with 994 points and 336 technical comments.",
+      "hook": "Trending among builders today with 1020 points and 337 technical comments.",
       "takeaways": [
-        "Community signal: 994 upvotes from engineers and founders.",
-        "Active discussion (336 comments) debating real-world trade-offs.",
+        "Community signal: 1020 upvotes from engineers and founders.",
+        "Active discussion (337 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://freenet.org/about/news/freenet-1-0/",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -985,15 +958,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "The Grug Brained Developer (2022)",
-      "hook": "Trending among builders today with 634 points and 201 technical comments.",
+      "hook": "Trending among builders today with 640 points and 201 technical comments.",
       "takeaways": [
-        "Community signal: 634 upvotes from engineers and founders.",
+        "Community signal: 640 upvotes from engineers and founders.",
         "Active discussion (201 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://grugbrain.dev/",
-      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -1013,14 +986,42 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Found a backdoor on my NixOS laptop",
-      "hook": "Trending among builders today with 564 points and 459 technical comments.",
+      "hook": "Trending among builders today with 574 points and 463 technical comments.",
       "takeaways": [
-        "Community signal: 564 upvotes from engineers and founders.",
-        "Active discussion (459 comments) debating real-world trade-offs.",
+        "Community signal: 574 upvotes from engineers and founders.",
+        "Active discussion (463 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-first-principles",
+      "quiz": {
+        "question": "Why is tracking primary builder discussions useful for operators?",
+        "options": [
+          "It surfaces early technical & adoption shifts before mainstream consensus",
+          "It replaces talking to customers",
+          "It guarantees zero market risk"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
+      }
+    },
+    {
+      "id": "hn-51053147",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Hacker News",
+      "pubDate": "Dec 26, 2026",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "hook": "Trending among builders today with 359 points and 571 technical comments.",
+      "takeaways": [
+        "Community signal: 359 upvotes from engineers and founders.",
+        "Active discussion (571 comments) debating real-world trade-offs.",
+        "Tap Read Original below to inspect the primary source directly."
+      ],
+      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51053147",
       "imageUrl": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
@@ -1041,43 +1042,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Inference Cooperative",
-      "hook": "Trending among builders today with 357 points and 119 technical comments.",
+      "hook": "Trending among builders today with 358 points and 121 technical comments.",
       "takeaways": [
-        "Community signal: 357 upvotes from engineers and founders.",
-        "Active discussion (119 comments) debating real-world trade-offs.",
+        "Community signal: 358 upvotes from engineers and founders.",
+        "Active discussion (121 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://docs.inference.coop/",
       "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-first-principles",
-      "quiz": {
-        "question": "Why is tracking primary builder discussions useful for operators?",
-        "options": [
-          "It surfaces early technical & adoption shifts before mainstream consensus",
-          "It replaces talking to customers",
-          "It guarantees zero market risk"
-        ],
-        "correctIndex": 0,
-        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
-      }
-    },
-    {
-      "id": "hn-51053147",
-      "edition": "morning",
-      "category": "Tech/AI",
-      "source": "Hacker News",
-      "pubDate": "Dec 26, 2026",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "hook": "Trending among builders today with 344 points and 556 technical comments.",
-      "takeaways": [
-        "Community signal: 344 upvotes from engineers and founders.",
-        "Active discussion (556 comments) debating real-world trade-offs.",
-        "Tap Read Original below to inspect the primary source directly."
-      ],
-      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51053147",
-      "imageUrl": "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -1097,44 +1070,16 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "hook": "Trending among builders today with 341 points and 217 technical comments.",
+      "hook": "Trending among builders today with 349 points and 225 technical comments.",
       "takeaways": [
-        "Community signal: 341 upvotes from engineers and founders.",
-        "Active discussion (217 comments) debating real-world trade-offs.",
+        "Community signal: 349 upvotes from engineers and founders.",
+        "Active discussion (225 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-chestertons-fence",
-      "quiz": {
-        "question": "Why is tracking primary builder discussions useful for operators?",
-        "options": [
-          "It surfaces early technical & adoption shifts before mainstream consensus",
-          "It replaces talking to customers",
-          "It guarantees zero market risk"
-        ],
-        "correctIndex": 0,
-        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
-      }
-    },
-    {
-      "id": "hn-51054158",
-      "edition": "morning",
-      "category": "Tech/AI",
-      "source": "Hacker News",
-      "pubDate": "Dec 26, 2026",
-      "title": "End of an Era",
-      "hook": "Trending among builders today with 299 points and 269 technical comments.",
-      "takeaways": [
-        "Community signal: 299 upvotes from engineers and founders.",
-        "Active discussion (269 comments) debating real-world trade-offs.",
-        "Tap Read Original below to inspect the primary source directly."
-      ],
-      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
-      "sourceUrl": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
         "options": [
@@ -1231,6 +1176,90 @@
       }
     },
     {
+      "id": "pod-npr-the-indicator-0-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "NPR The Indicator \u2022 Dec 26, 2026",
+      "title": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
+      "hook": "Rage. That\u2019s what consumers are feeling right now. Just think about the modern consumer experience: hidden fees, ballooning customer support wait times (perpetually experiencing higher call ...",
+      "takeaways": [
+        "Support public media by subscribing to NPR+ and enjoy perks for over 25 podcasts like this one.",
+        "Your Next Listen \u2013Over 2,000 episodes in our archive on the NPR App Connect with The Indicator from Planet Money \u2013 The Indicator newsletter \u2014 a w",
+        "Learn more at plus.npr.org ."
+      ],
+      "whyItMatters": "Distilled from NPR The Indicator so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6081630/consumers-are-mad-as-hell-and-arent-going-to-take-it-anymore-encore",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+2+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff7%2F66%2F7b086767441f8946c19f9fd548a6%2F5cbaa84a-8d23-4eea-8500-28268305882e.jpg",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from NPR The Indicator?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-npr-the-indicator-1-20261226",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "NPR The Indicator \u2022 Dec 26, 2026",
+      "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+      "hook": "Help us pick the economic story that defined 2026! Was it sky high oil prices? An increasingly AI-centered stock market? Or the 10-Year Treasury yield? Let us know who made the best argument...",
+      "takeaways": [
+        "Or the 10-Year Treasury yield?",
+        "An increasingly AI-centered stock market?",
+        "Help us pick the economic story that defined 2026!"
+      ],
+      "whyItMatters": "Distilled from NPR The Indicator so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F06%2F926434fa471bb9e0e3372dbc4033%2Fe87afbad-37d0-409e-994a-3be1169233d8.jpg",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from NPR The Indicator?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-npr-the-indicator-2-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "NPR The Indicator \u2022 Dec 26, 2026",
+      "title": "Is Cheesecake Factory the G.O.A.T. of restaurant chains?",
+      "hook": "Perhaps no business is having a swaggier year than The Cheesecake Factory. From memes to share price, the notoriously expansive American restaurant chain is everywhere in popular culture. Ho...",
+      "takeaways": [
+        "Episode description here.",
+        "Support public media by subscribing to NPR+ and enjoy perks for over 25 podcasts like this one.",
+        "Your Next Listen \u2013 Chasing the American Dream at Outback Steakhouse \u2013Over 2,000 episodes in our archive on the NPR App Connect with The Indicator"
+      ],
+      "whyItMatters": "Distilled from NPR The Indicator so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6085752/is-cheesecake-factory-the-g-o-a-t-of-restaurant-chains",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F6f%2Fe74a4fd94074abb95d3ad3f02b81%2F374542e1-99ce-4bc4-a302-888b752abcb8.jpg",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from NPR The Indicator?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
       "id": "pod-a16z-podcast-0-20261226",
       "edition": "morning",
       "category": "Tech/AI",
@@ -1245,7 +1274,7 @@
       ],
       "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
       "sourceUrl": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
-      "imageUrl": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-base-rates",
       "quiz": {
         "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
@@ -1273,7 +1302,7 @@
       ],
       "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
       "sourceUrl": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
-      "imageUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-occams-razor",
       "quiz": {
         "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
@@ -1301,7 +1330,7 @@
       ],
       "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
       "sourceUrl": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea",
-      "imageUrl": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-goodharts-law",
       "quiz": {
         "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
@@ -1605,7 +1634,7 @@
       ],
       "whyItMatters": "Tracking open research papers highlights capabilities 6\u201312 months before commercial rollout.",
       "sourceUrl": "https://arxiv.org/abs/2612.39780",
-      "imageUrl": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-goodharts-law",
       "quiz": {
         "question": "Why follow open-access preprints before commercial product launches?",
@@ -1633,7 +1662,7 @@
       ],
       "whyItMatters": "Tracking open research papers highlights capabilities 6\u201312 months before commercial rollout.",
       "sourceUrl": "https://arxiv.org/abs/2612.39815",
-      "imageUrl": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-compounding-flywheel",
       "quiz": {
         "question": "Why follow open-access preprints before commercial product launches?",

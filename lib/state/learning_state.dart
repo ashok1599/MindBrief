@@ -56,6 +56,7 @@ class LearningState extends ChangeNotifier {
 
   BriefEdition _briefEdition;
   BriefCategory? _selectedBriefCategory;
+  bool _podcastsOnly = false;
 
   List<MicroLesson> get allLessons => List.unmodifiable(_lessons);
   int get dailyGoalXp => _dailyGoalXp;
@@ -131,6 +132,7 @@ class LearningState extends ChangeNotifier {
 
   BriefEdition get briefEdition => _briefEdition;
   BriefCategory? get selectedBriefCategory => _selectedBriefCategory;
+  bool get podcastsOnly => _podcastsOnly;
   Map<String, bool> get briefSources => Map.unmodifiable(_briefSources);
   int get completedBriefCount => _completedBriefIds.length;
   int get savedBriefCount => _savedBriefTimes.length;
@@ -336,6 +338,9 @@ class LearningState extends ChangeNotifier {
   List<BriefReel> get filteredBriefs {
     final matching = _briefs.where((reel) {
       if (_briefSources[reel.source] == false) return false;
+      if (_podcastsOnly) {
+        return reel.source == 'Podcasts';
+      }
       if (_selectedBriefCategory != null) {
         return reel.category == _selectedBriefCategory;
       }
@@ -360,12 +365,20 @@ class LearningState extends ChangeNotifier {
     if (_briefEdition == edition) return;
     _briefEdition = edition;
     _selectedBriefCategory = null;
+    _podcastsOnly = false;
     notifyListeners();
     _persistState();
   }
 
   void selectBriefCategory(BriefCategory? category) {
     _selectedBriefCategory = category;
+    _podcastsOnly = false;
+    notifyListeners();
+  }
+
+  void selectPodcastsOnly() {
+    _podcastsOnly = true;
+    _selectedBriefCategory = null;
     notifyListeners();
   }
 
