@@ -6,6 +6,10 @@ import 'package:bitewise/models/brief_reel.dart';
 const Map<String, bool> defaultBriefSources = {
   'Reuters': true,
   'Mint': true,
+  'ET Markets': true,
+  'The Hindu': true,
+  'PIB India': true,
+  'BSE Filings': true,
   'First Round': true,
   'Hacker News': true,
   'Podcasts': true,

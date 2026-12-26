@@ -68,17 +68,31 @@ IMAGE_POOLS = {
 }
 
 
+_USED_IMAGES: set[str] = set()
+
+
 def pick_image(category: str, index: int, item: ET.Element | None = None) -> str:
     if item is not None:
         for elem in item.iter():
             tag = elem.tag.lower()
             if tag.endswith("content") or tag.endswith("thumbnail") or tag.endswith("enclosure"):
                 url = elem.attrib.get("url", "")
-                if url.startswith("http") and any(
+                if url.startswith("http") and url not in _USED_IMAGES and any(
                     ext in url.lower() for ext in (".jpg", ".jpeg", ".png", ".webp")
                 ):
+                    _USED_IMAGES.add(url)
                     return url
     pool = IMAGE_POOLS.get(category) or IMAGE_POOLS["World"]
+    for offset in range(len(pool)):
+        candidate = pool[(index + offset) % len(pool)]
+        if candidate not in _USED_IMAGES:
+            _USED_IMAGES.add(candidate)
+            return candidate
+    for fallback_pool in IMAGE_POOLS.values():
+        for candidate in fallback_pool:
+            if candidate not in _USED_IMAGES:
+                _USED_IMAGES.add(candidate)
+                return candidate
     return pool[index % len(pool)]
 
 PODCAST_FEEDS = [
@@ -125,6 +139,36 @@ def clean_html(raw: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def extract_punchy_takeaways(title: str, summary: str, context_note: str) -> list[str]:
+    """Extract up to 3 crisp factual sentences, prioritizing hard numbers."""
+    raw_sentences = [
+        s.strip()
+        for s in re.split(r"(?<=[.!?])\s+", summary)
+        if len(s.strip()) >= 22
+    ]
+    # Rank sentences with numbers/currency/percentages first for Inshorts-style punch
+    scored = sorted(
+        raw_sentences,
+        key=lambda s: (
+            1 if re.search(r"(\d|%|₹|Cr|crore|lakh|\$|bn|mn)", s, re.I) else 0,
+            -len(s),
+        ),
+        reverse=True,
+    )
+    picks: list[str] = []
+    for s in scored:
+        cleaned = s[:145].rstrip(" ,;:")
+        if cleaned and cleaned not in picks:
+            picks.append(cleaned)
+        if len(picks) == 3:
+            break
+    if not picks and summary:
+        picks.append(summary[:145])
+    while len(picks) < 2:
+        picks.append(context_note)
+    return picks[:3]
+
+
 def fetch_json(url: str) -> dict[str, Any] | None:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     try:
@@ -143,19 +187,86 @@ def fetch_text(url: str) -> str | None:
         return None
 
 
+def build_bse_filings_reels(now: dt.datetime, today_label: str) -> list[dict[str, Any]]:
+    date_str = now.strftime("%Y%m%d")
+    url = (
+        "https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w"
+        f"?pageno=1&strCat=-1&strPrevDate={date_str}&strScrip=&strSearch=P&strToDate={date_str}&strType=C"
+    )
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+            "Referer": "https://www.bseindia.com/",
+            "Accept": "application/json",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        return []
+
+    reels: list[dict[str, Any]] = []
+    for idx, row in enumerate((data.get("Table") or [])[:8]):
+        company = (row.get("SLONGNAME") or "").strip()
+        subject = clean_html(row.get("NEWSSUB") or "")
+        cat_name = (row.get("CATEGORYNAME") or "Corporate Filing").strip()
+        attach = (row.get("ATTACHMENTNAME") or "").strip()
+        if not company or not subject:
+            continue
+        pdf_url = (
+            f"https://www.bseindia.com/xml-data/corpfiling/AttachLive/{attach}"
+            if attach
+            else "https://www.bseindia.com/corporates/ann.html"
+        )
+        reels.append({
+            "id": f"bse-{idx}-{date_str}",
+            "edition": "morning",
+            "category": "Markets",
+            "source": "BSE Filings",
+            "pubDate": f"{cat_name} • {today_label}",
+            "title": f"{company}: {subject[:85]}",
+            "hook": subject[:190] + ("..." if len(subject) > 190 else ""),
+            "takeaways": extract_punchy_takeaways(
+                company,
+                subject,
+                f"Official BSE exchange disclosure under {cat_name}.",
+            ),
+            "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+            "sourceUrl": pdf_url,
+            "imageUrl": pick_image("Markets", idx + 2),
+            "relatedModelId": match_mental_model(company, subject, "Markets"),
+            "quiz": {
+                "question": "Why check primary exchange filings (BSE/NSE) directly?",
+                "options": [
+                    "They deliver verified disclosures and numbers before market rumors",
+                    "They replace reading financial statements",
+                    "They guarantee short-term price gains",
+                ],
+                "correctIndex": 0,
+                "explanation": "Primary filings give exact board, AGM, and earnings facts without spin.",
+            },
+        })
+    return reels
+
+
 def build_india_reels(today_label: str) -> list[dict[str, Any]]:
     feeds = [
-        ("Mint", "https://www.livemint.com/rss/news"),
-        ("Mint", "https://economictimes.indiatimes.com/rssfeedstopstories.cms"),
+        ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss", "India"),
+        ("PIB India", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "India"),
+        ("Mint", "https://www.livemint.com/rss/news", "India"),
+        ("ET Markets", "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms", "Markets"),
+        ("Mint", "https://www.livemint.com/rss/markets", "Markets"),
     ]
     reels: list[dict[str, Any]] = []
-    for source_name, url in feeds:
+    for source_name, url, category in feeds:
         raw_xml = fetch_text(url)
         if not raw_xml:
             continue
         try:
             root = ET.fromstring(raw_xml)
-            for idx, item in enumerate(root.findall(".//item")[:2]):
+            for idx, item in enumerate(root.findall(".//item")[:6]):
                 title = clean_html(item.findtext("title") or "")
                 link = (item.findtext("link") or "").strip()
                 desc = clean_html(item.findtext("description") or "")
@@ -163,35 +274,35 @@ def build_india_reels(today_label: str) -> list[dict[str, Any]]:
                     continue
                 reels.append({
                     "id": f"in-{idx}-{dt.datetime.now(dt.timezone.utc):%Y%m%d}-{len(reels)}",
-                    "edition": "morning",
-                    "category": "India",
+                    "edition": "morning" if len(reels) % 2 == 0 else "evening",
+                    "category": category,
                     "source": source_name,
-                    "pubDate": today_label,
+                    "pubDate": f"India Current Affairs • {today_label}" if category == "India" else today_label,
                     "title": title[:110],
                     "hook": desc[:190] + ("..." if len(desc) > 190 else ""),
-                    "takeaways": [
-                        desc[:140] if desc else "Key Indian market & policy development.",
-                        "Relevant to Indian builders, operators, and investors.",
-                        "Tap Read Original below for full coverage.",
-                    ],
-                    "whyItMatters": "Tracking India-specific policy, infra, and capital shifts early compounds decision quality.",
+                    "takeaways": extract_punchy_takeaways(
+                        title,
+                        desc,
+                        f"Reported by {source_name} on {today_label}.",
+                    ),
+                    "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
                     "sourceUrl": link,
-                    "imageUrl": pick_image("India", len(reels), item),
-                    "relatedModelId": match_mental_model(title, desc, "India"),
+                    "imageUrl": pick_image(category, len(reels), item),
+                    "relatedModelId": match_mental_model(title, desc, category),
                     "quiz": {
-                        "question": "Why track local policy & infrastructure shifts alongside global tech news?",
+                        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
                         "options": [
-                            "Local rails and policy create asymmetric domestic opportunities",
+                            "Domestic policy, governance, and capital flows directly shape outcomes",
                             "Global trends apply identically everywhere",
                             "Local execution constraints rarely matter",
                         ],
                         "correctIndex": 0,
-                        "explanation": "Domestic policy and digital rails directly shape unit economics and distribution.",
+                        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes.",
                     },
                 })
         except Exception:
             continue
-        if len(reels) >= 3:
+        if len(reels) >= 24:
             break
     return reels
 
@@ -243,11 +354,11 @@ def build_leadership_reels(today_label: str) -> list[dict[str, Any]]:
 
 
 def build_hn_reels(today_label: str) -> list[dict[str, Any]]:
-    data = fetch_json("https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=6")
+    data = fetch_json("https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=12")
     if not data:
         return []
     reels: list[dict[str, Any]] = []
-    for idx, hit in enumerate(data.get("hits", [])[:4]):
+    for idx, hit in enumerate(data.get("hits", [])[:8]):
         title = (hit.get("title") or "").strip()
         url = hit.get("url") or f"https://news.ycombinator.com/item?id={hit.get('objectID', '')}"
         if not title:
@@ -283,6 +394,52 @@ def build_hn_reels(today_label: str) -> list[dict[str, Any]]:
                 "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early.",
             },
         })
+    return reels
+
+
+def build_current_affairs_reels(today_label: str) -> list[dict[str, Any]]:
+    raw_xml = fetch_text("https://feeds.bbci.co.uk/news/world/rss.xml")
+    if not raw_xml:
+        return []
+    reels: list[dict[str, Any]] = []
+    try:
+        root = ET.fromstring(raw_xml)
+        for idx, item in enumerate(root.findall(".//item")[:2]):
+            title = clean_html(item.findtext("title") or "")
+            link = (item.findtext("link") or "").strip()
+            desc = clean_html(item.findtext("description") or "")
+            if not title or not link:
+                continue
+            reels.append({
+                "id": f"ca-world-{idx}-{dt.datetime.now(dt.timezone.utc):%Y%m%d}",
+                "edition": "morning" if idx == 0 else "evening",
+                "category": "World",
+                "source": "Reuters",
+                "pubDate": f"Current Affairs • {today_label}",
+                "title": title[:110],
+                "hook": desc[:190] + ("..." if len(desc) > 190 else ""),
+                "takeaways": extract_punchy_takeaways(
+                    title,
+                    desc,
+                    f"Global current affairs update ({today_label}).",
+                ),
+                "whyItMatters": "Global policy and geopolitical shifts ripple quickly into energy, trade, and currency markets.",
+                "sourceUrl": link,
+                "imageUrl": pick_image("World", idx + 1, item),
+                "relatedModelId": match_mental_model(title, desc, "World"),
+                "quiz": {
+                    "question": "Why follow global current affairs alongside local market news?",
+                    "options": [
+                        "Geopolitical shifts directly move energy, shipping, and currency flows",
+                        "Global events never affect domestic markets",
+                        "Headlines replace long-term strategy",
+                    ],
+                    "correctIndex": 0,
+                    "explanation": "Macro and geopolitical developments shape supply chains, rates, and capital flows.",
+                },
+            })
+    except Exception:
+        return []
     return reels
 
 
@@ -328,7 +485,7 @@ def build_wikipedia_reels(now: dt.datetime, today_label: str) -> list[dict[str, 
         })
 
     mostread = (data.get("mostread") or {}).get("articles", [])
-    for idx, art in enumerate(mostread[:2]):
+    for idx, art in enumerate(mostread[:5]):
         title = art.get("normalizedtitle") or art.get("title")
         extract = (art.get("extract") or "").strip()
         if not title or not extract:
@@ -363,6 +520,45 @@ def build_wikipedia_reels(now: dt.datetime, today_label: str) -> list[dict[str, 
                 "explanation": "Grounding news in foundational context separates signal from noise.",
             },
         })
+
+    # Interesting Fact from Wikipedia "On This Day"
+    on_this_day = data.get("onthisday") or []
+    for idx, ev in enumerate(on_this_day[:4]):
+        text = (ev.get("text") or "").strip()
+        year = ev.get("year")
+        pages = ev.get("pages") or []
+        page = pages[0] if pages else {}
+        page_url = (page.get("content_urls") or {}).get("desktop", {}).get("page", "https://en.wikipedia.org")
+        thumb = (page.get("originalimage") or page.get("thumbnail") or {}).get("source") or pick_image("History", idx + 1)
+        if text:
+            reels.append({
+                "id": f"wiki-fact-{now:%Y%m%d}-{idx}",
+                "edition": "evening",
+                "category": "History",
+                "source": "Wikipedia",
+                "pubDate": f"On This Day ({year})" if year else today_label,
+                "title": f"On This Day ({year}): {text[:80]}" if year else text[:95],
+                "hook": text[:190] + ("..." if len(text) > 190 else ""),
+                "takeaways": extract_punchy_takeaways(
+                    text,
+                    text,
+                    "Verified historical milestone from Wikipedia On This Day.",
+                ),
+                "whyItMatters": "Surprising historical milestones sharpen your intuition for how fast technology and institutions change.",
+                "sourceUrl": page_url,
+                "imageUrl": thumb,
+                "relatedModelId": "mm-base-rates",
+                "quiz": {
+                    "question": "Why revisit surprising historical milestones regularly?",
+                    "options": [
+                        "They calibrate base rates on how fast industries and societies transform",
+                        "They replace modern financial data",
+                        "History never rhymes with modern cycles",
+                    ],
+                    "correctIndex": 0,
+                    "explanation": "Historical base rates keep forecasts grounded in how real-world change unfolds.",
+                },
+            })
     return reels
 
 
@@ -420,44 +616,41 @@ def build_podcast_reels(today_label: str) -> list[dict[str, Any]]:
             continue
         try:
             root = ET.fromstring(raw_xml)
-            item = root.find(".//item")
-            if item is None:
-                continue
-            title = clean_html(item.findtext("title") or "")
-            link = (item.findtext("link") or feed_url).strip()
-            summary = clean_html(item.findtext("description") or "")
-            if not title or not summary:
-                continue
-            sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", summary) if len(s.strip()) > 25]
-            takeaways = sentences[:3] if len(sentences) >= 3 else [
-                summary[:140],
-                f"Episode summary from {show_name}.",
-                "Tap Read Original below to listen to the full episode.",
-            ]
-            reels.append({
-                "id": f"pod-{re.sub(r'[^a-z0-9]+', '-', show_name.lower())}-{dt.datetime.now(dt.timezone.utc):%Y%m%d}",
-                "edition": "evening",
-                "category": category,
-                "source": "Podcasts",
-                "pubDate": f"{show_name} • {today_label}",
-                "title": title[:110],
-                "hook": summary[:190] + ("..." if len(summary) > 190 else ""),
-                "takeaways": takeaways,
-                "whyItMatters": f"Distilled from {show_name} so you get the core thesis in 60 seconds instead of 45 minutes.",
-                "sourceUrl": link,
-                "imageUrl": pick_image("Podcasts", len(reels), item),
-                "relatedModelId": match_mental_model(title, summary, category),
-                "quiz": {
-                    "question": f"What is the main advantage of reviewing a 60-second brief from {show_name}?",
-                    "options": [
-                        "Captures the core thesis quickly and links to the full episode if you want depth",
-                        "Replaces all primary thinking",
-                        "Removes the need for active recall",
-                    ],
-                    "correctIndex": 0,
-                    "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time.",
-                },
-            })
+            for idx, item in enumerate(root.findall(".//item")[:3]):
+                title = clean_html(item.findtext("title") or "")
+                link = (item.findtext("link") or feed_url).strip()
+                summary = clean_html(item.findtext("description") or "")
+                if not title or not summary:
+                    continue
+                takeaways = extract_punchy_takeaways(
+                    title,
+                    summary,
+                    f"Episode summary from {show_name}.",
+                )
+                reels.append({
+                    "id": f"pod-{re.sub(r'[^a-z0-9]+', '-', show_name.lower())}-{idx}-{dt.datetime.now(dt.timezone.utc):%Y%m%d}",
+                    "edition": "morning" if idx % 2 == 0 else "evening",
+                    "category": category,
+                    "source": "Podcasts",
+                    "pubDate": f"{show_name} • {today_label}",
+                    "title": title[:110],
+                    "hook": summary[:190] + ("..." if len(summary) > 190 else ""),
+                    "takeaways": takeaways,
+                    "whyItMatters": f"Distilled from {show_name} so you get the core thesis in 60 seconds instead of 45 minutes.",
+                    "sourceUrl": link,
+                    "imageUrl": pick_image("Podcasts", len(reels), item),
+                    "relatedModelId": match_mental_model(title, summary, category),
+                    "quiz": {
+                        "question": f"What is the main advantage of reviewing a 60-second brief from {show_name}?",
+                        "options": [
+                            "Captures the core thesis quickly and links to the full episode if you want depth",
+                            "Replaces all primary thinking",
+                            "Removes the need for active recall",
+                        ],
+                        "correctIndex": 0,
+                        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time.",
+                    },
+                })
         except Exception:
             continue
     return reels
@@ -467,7 +660,9 @@ def main() -> None:
     now = dt.datetime.now(dt.timezone.utc)
     today_label = now.strftime("%b %d, %Y")
     reels = (
-        build_india_reels(today_label)
+        build_bse_filings_reels(now, today_label)
+        + build_india_reels(today_label)
+        + build_current_affairs_reels(today_label)
         + build_leadership_reels(today_label)
         + build_hn_reels(today_label)
         + build_podcast_reels(today_label)

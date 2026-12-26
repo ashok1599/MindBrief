@@ -275,7 +275,7 @@ const List<BriefReel> extraTopicBriefs = [
         'Strong unit economics are the ultimate strategic freedom when capital tightens.',
     sourceUrl: 'https://www.reuters.com/markets/',
     imageUrl:
-        'https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1080&q=80',
     quiz: BriefQuiz(
       question: 'What strategic advantage do sub-12-month CAC payback businesses hold?',
       options: [
@@ -465,7 +465,7 @@ const List<BriefReel> extraTopicBriefs = [
         'Great R&D cultures pair real-world constraints with freedom to explore first principles.',
     sourceUrl: 'https://en.wikipedia.org/wiki/Bell_Labs',
     imageUrl:
-        'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1080&q=80',
     quiz: BriefQuiz(
       question: 'What fueled Bell Labs’ extraordinary run of inventions?',
       options: [
@@ -496,7 +496,7 @@ const List<BriefReel> extraTopicBriefs = [
         'Clean unit-level visibility is still what separates durable companies from chaotic ones.',
     sourceUrl: 'https://en.wikipedia.org/wiki/Double-entry_bookkeeping',
     imageUrl:
-        'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1080&q=80',
     quiz: BriefQuiz(
       question: 'Why did double-entry bookkeeping accelerate Renaissance commerce?',
       options: [
@@ -529,7 +529,7 @@ const List<BriefReel> extraTopicBriefs = [
         'Global interdependence creates both massive efficiency and strategic supply-chain risk.',
     sourceUrl: 'https://www.reuters.com/technology/',
     imageUrl:
-        'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1080&q=80',
     quiz: BriefQuiz(
       question: 'Why is replicating the semiconductor supply chain in one country so hard?',
       options: [
@@ -560,7 +560,7 @@ const List<BriefReel> extraTopicBriefs = [
         'Physical geography quietly dictates freight rates, energy security, and supply-chain buffers.',
     sourceUrl: 'https://en.wikipedia.org/wiki/Strait_of_Malacca',
     imageUrl:
-        'https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1080&q=80',
     quiz: BriefQuiz(
       question: 'Why is the Strait of Malacca strategically critical to global trade?',
       options: [
@@ -571,6 +571,74 @@ const List<BriefReel> extraTopicBriefs = [
       correctIndex: 0,
       explanation:
           'Its narrow geography makes it a vital link between Indian Ocean and Pacific trade.',
+    ),
+  ),
+  // INTERESTING FACTS & CURRENT AFFAIRS
+  BriefReel(
+    id: 'fact-venus-day-year',
+    edition: BriefEdition.evening,
+    category: BriefCategory.science,
+    source: 'Nature',
+    pubDate: 'Interesting Fact',
+    relatedModelId: 'mm-first-principles',
+    intuitionHook: IntuitionHook(
+      prompt: 'Fun fact guess: on Venus, which is longer?',
+      options: ['A day on Venus', 'A year on Venus', 'They are equal'],
+      correctIndex: 0,
+    ),
+    title: 'A Single Day on Venus Lasts Longer Than an Entire Venusian Year',
+    hook: 'Venus spins backward so slowly that it completes an orbit around the Sun in 225 Earth days—before finishing one 243-day rotation.',
+    takeaways: [
+      'One sidereal rotation on Venus takes 243 Earth days, while its orbit takes 224.7 days.',
+      'It also rotates clockwise (retrograde), so the Sun rises in the west.',
+      'Thick sulfuric-acid clouds trap heat, making Venus hotter than Mercury at ~465°C.',
+    ],
+    whyItMatters:
+        'Counter-intuitive facts remind us not to assume Earth’s familiar rhythms apply elsewhere in nature or markets.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Venus',
+    imageUrl:
+        'https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'Why is a day on Venus longer than its year?',
+      options: [
+        'Its axial rotation (243 Earth days) is slower than its orbit (225 days)',
+        'Venus is closer to the Sun than Mercury',
+        'Venus has two moons slowing it down',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Venus takes 243 Earth days to spin once on its axis versus 225 days to orbit the Sun.',
+    ),
+  ),
+  BriefReel(
+    id: 'fact-octopus-hearts',
+    edition: BriefEdition.morning,
+    category: BriefCategory.science,
+    source: 'Nature',
+    pubDate: 'Interesting Fact',
+    relatedModelId: 'mm-antifragility',
+    title: 'Octopuses Have Three Hearts, Nine Brains, and Copper-Based Blue Blood',
+    hook: 'Two hearts pump blood to the gills while a third circulates it to the body—and two-thirds of its neurons live in its arms.',
+    takeaways: [
+      'Copper-rich hemocyanin makes octopus blood blue and efficient in cold, low-oxygen water.',
+      'Each arm has its own neural cluster capable of tasting and gripping independently.',
+      'Its systemic heart actually pauses while swimming, which is why octopuses prefer crawling.',
+    ],
+    whyItMatters:
+        'Distributed intelligence—where local nodes act fast without waiting on HQ—is nature’s original edge architecture.',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Octopus',
+    imageUrl:
+        'https://images.unsplash.com/photo-1545671913-b89ac1b4ac10?auto=format&fit=crop&w=1080&q=80',
+    quiz: BriefQuiz(
+      question: 'Why is octopus blood blue instead of red?',
+      options: [
+        'It uses copper-based hemocyanin instead of iron-based hemoglobin',
+        'It reflects ocean water',
+        'It lacks oxygen completely',
+      ],
+      correctIndex: 0,
+      explanation:
+          'Hemocyanin uses copper to bind oxygen efficiently in cold, deep ocean environments.',
     ),
   ),
 ];

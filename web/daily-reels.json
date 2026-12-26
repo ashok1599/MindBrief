@@ -1,116 +1,925 @@
 {
-  "generatedAt": "2026-12-26T07:36:42.422160+00:00",
+  "generatedAt": "2026-12-26T07:57:33.024469+00:00",
   "reels": [
+    {
+      "id": "bse-0-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Company Update \u2022 Dec 26, 2026",
+      "title": "Jhaveri Credits & Capital Ltd: Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Resi",
+      "hook": "Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Resignation of Director",
+      "takeaways": [
+        "Jhaveri Credits & Capital Ltd - 531550 - Announcement under Regulation 30 (LODR)-Resignation of Director",
+        "Official BSE exchange disclosure under Company Update."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7c434dcf-18b7-4a34-b740-808ece59316f.pdf",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-1-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Company Update \u2022 Dec 26, 2026",
+      "title": "Alliance Integrated Metaliks Ltd: Alliance Integrated Metaliks Ltd - 534064 - Announcement under Regulation 30 (LODR)-P",
+      "hook": "Alliance Integrated Metaliks Ltd - 534064 - Announcement under Regulation 30 (LODR)-Preferential Issue",
+      "takeaways": [
+        "Alliance Integrated Metaliks Ltd - 534064 - Announcement under Regulation 30 (LODR)-Preferential Issue",
+        "Official BSE exchange disclosure under Company Update."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/af3b913d-41d6-4eda-8285-13c5b3db35d1.pdf",
+      "imageUrl": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-2-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Mahamaya Steel Industries Ltd: Mahamaya Steel Industries Ltd - 513554 - Closure of Trading Window",
+      "hook": "Mahamaya Steel Industries Ltd - 513554 - Closure of Trading Window",
+      "takeaways": [
+        "Mahamaya Steel Industries Ltd - 513554 - Closure of Trading Window",
+        "Official BSE exchange disclosure under Insider Trading / SAST."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2c875439-fdd4-42bc-9220-76623987c602.pdf",
+      "imageUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-3-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Global Surfaces Ltd: Global Surfaces Ltd - 543829 - Closure of Trading Window",
+      "hook": "Global Surfaces Ltd - 543829 - Closure of Trading Window",
+      "takeaways": [
+        "Global Surfaces Ltd - 543829 - Closure of Trading Window",
+        "Official BSE exchange disclosure under Insider Trading / SAST."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e68ebd1-2c8d-47e9-9200-f12c4a550738.pdf",
+      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-4-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Q&T Foods Ltd: Q&T Foods Ltd - 544872 - Closure of Trading Window",
+      "hook": "Q&T Foods Ltd - 544872 - Closure of Trading Window",
+      "takeaways": [
+        "Q&T Foods Ltd - 544872 - Closure of Trading Window",
+        "Official BSE exchange disclosure under Insider Trading / SAST."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/776693db-4afb-4858-85fb-c59b3d9bda2d.pdf",
+      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-5-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Others \u2022 Dec 26, 2026",
+      "title": "Jhaveri Credits & Capital Ltd: Jhaveri Credits & Capital Ltd - 531550 - Board Meeting Outcome for Board Meeting Outc",
+      "hook": "Jhaveri Credits & Capital Ltd - 531550 - Board Meeting Outcome for Board Meeting Outcome Held Today, I.E. December 26, 2026",
+      "takeaways": [
+        "Jhaveri Credits & Capital Ltd - 531550 - Board Meeting Outcome for Board Meeting Outcome Held Today, I.E.",
+        "Official BSE exchange disclosure under Others."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d92b2d07-a97b-4f34-9179-ab63e56fdd1b.pdf",
+      "imageUrl": "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-attention-residue",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-6-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "Shahlon Silk Industries Ltd: Shahlon Silk Industries Ltd - 542862 - Closure of Trading Window",
+      "hook": "Shahlon Silk Industries Ltd - 542862 - Closure of Trading Window",
+      "takeaways": [
+        "Shahlon Silk Industries Ltd - 542862 - Closure of Trading Window",
+        "Official BSE exchange disclosure under Insider Trading / SAST."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ffa3480e-7909-4925-a554-b1efe98953a6.pdf",
+      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
+    {
+      "id": "bse-7-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "BSE Filings",
+      "pubDate": "Insider Trading / SAST \u2022 Dec 26, 2026",
+      "title": "NIBE Ltd: NIBE Ltd - 535136 - Closure of Trading Window",
+      "hook": "NIBE Ltd - 535136 - Closure of Trading Window",
+      "takeaways": [
+        "NIBE Ltd - 535136 - Closure of Trading Window",
+        "Official BSE exchange disclosure under Insider Trading / SAST."
+      ],
+      "whyItMatters": "Exchange filings give investors primary facts before secondary commentary catches up.",
+      "sourceUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d0777cc-95b0-4a4c-808f-40d2b98b27c5.pdf",
+      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why check primary exchange filings (BSE/NSE) directly?",
+        "options": [
+          "They deliver verified disclosures and numbers before market rumors",
+          "They replace reading financial statements",
+          "They guarantee short-term price gains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primary filings give exact board, AGM, and earnings facts without spin."
+      }
+    },
     {
       "id": "in-0-20261226-0",
       "edition": "morning",
       "category": "India",
-      "source": "Mint",
-      "pubDate": "Dec 26, 2026",
-      "title": "'We are open': Ashwini Vaishnaw on criminal punishment against online platforms, calls for algorithm transpare",
-      "hook": "Asked if the algorithm model was fundamentally a problem, Union Minister Ashwini Vaishnaw agreed, saying that it's because \u201cthe entire algorithm, the recommendation systems, are basically de...",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Rohit Pawar calls meeting of NCP(SP) leaders who quit over Delimitation Bill",
+      "hook": "Earlier this month, Rohit Pawar resigned as NCP(SP) general secretary and in-charge, calling the party's support for the women's reservation-linked Delimitation Bill \u2018shocking\u2019",
       "takeaways": [
-        "Asked if the algorithm model was fundamentally a problem, Union Minister Ashwini Vaishnaw agreed, saying that it's because \u201cthe entire algor",
-        "Relevant to Indian builders, operators, and investors.",
-        "Tap Read Original below for full coverage."
+        "Earlier this month, Rohit Pawar resigned as NCP(SP) general secretary and in-charge, calling the party's support for the women's reservation-link",
+        "Reported by The Hindu on Dec 26, 2026."
       ],
-      "whyItMatters": "Tracking India-specific policy, infra, and capital shifts early compounds decision quality.",
-      "sourceUrl": "https://www.livemint.com/news/india/we-are-open-ashwini-vaishnaw-on-criminal-punishment-against-online-platforms-calls-for-algorithm-transparency-11798263525845.html",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PTI12-24-2026-000446B-0_1798263567192_L5hK_1798263574028_XpwT_7fa4297c-63aa-4bd0-80fa-1e10b523634a_bGUH.jpg",
-      "relatedModelId": "mm-map-territory",
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-calls-meeting-of-ncpsp-leaders-who-quit-over-delimitation-bill/article71858609.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/tu2avy/article71858619.ece/alternates/LANDSCAPE_1200/PTI12_18_2026_000106A.jpg",
+      "relatedModelId": "mm-attention-residue",
       "quiz": {
-        "question": "Why track local policy & infrastructure shifts alongside global tech news?",
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
-          "Local rails and policy create asymmetric domestic opportunities",
+          "Domestic policy, governance, and capital flows directly shape outcomes",
           "Global trends apply identically everywhere",
           "Local execution constraints rarely matter"
         ],
         "correctIndex": 0,
-        "explanation": "Domestic policy and digital rails directly shape unit economics and distribution."
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
       }
     },
     {
       "id": "in-1-20261226-1",
+      "edition": "evening",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawada",
+      "hook": "Officials said about 1.25 lakh devotees offered prayers to Goddess Durga on Friday, adding that the heavy footfall is likely to continue on Saturday and Sunday",
+      "takeaways": [
+        "Officials said about 1.25 lakh devotees offered prayers to Goddess Durga on Friday, adding that the heavy footfall is likely to continue on Satur",
+        "Reported by The Hindu on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/cities/Vijayawada/vip-darshan-suspended-in-view-of-pilgrim-rush-at-kanaka-durga-temple-in-vijayawada/article71858534.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/2r7q32/article71858612.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2012.16.19%201.jpeg",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-2-20261226-2",
+      "edition": "morning",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
+      "hook": "The police said Merileve was arrested last month for illegally entering India through Dhanushkodi in Ramanathapuram district using a fake passport. He was lodged at the Cheyyar Foreigner Spe...",
+      "takeaways": [
+        "He was lodged at the Cheyyar Foreigner Special Camp.",
+        "The police said Merileve was arrested last month for illegally entering India through Dhanushkodi in Ramanathapuram district using a fake passpor"
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/us-national-arrested-in-fake-passport-case-escapes-tn-police-custody-nabbed-in-cuddalore-district/article71858450.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/g7oxzl/article71858525.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2011.58.00.jpeg",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-3-20261226-3",
+      "edition": "evening",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
+      "hook": "The Pradhan Mantri Rashtriya Bal Puraskar is India\u2019s annual national award for children in bravery, art and culture, environment, science and tech, social service, and sports",
+      "takeaways": [
+        "The Pradhan Mantri Rashtriya Bal Puraskar is India\u2019s annual national award for children in bravery, art and culture, environment, science and tec",
+        "Reported by The Hindu on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/article71858595.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/hwhfwn/article71858604.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-26%20125945.png",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-4-20261226-4",
+      "edition": "morning",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
+      "hook": "At least eight workers, all from Assam, were killed in the explosion at a coal mine in Meghalaya\u2019s East Jaintia Hills district, while several other people are feared trapped",
+      "takeaways": [
+        "At least eight workers, all from Assam, were killed in the explosion at a coal mine in Meghalaya\u2019s East Jaintia Hills district, while several oth",
+        "Reported by The Hindu on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ehiff8/article71502803.ece/alternates/LANDSCAPE_1200/03_RAHUL_GANDHI_PC_29_08_DELHI.jpg",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-5-20261226-5",
+      "edition": "evening",
+      "category": "India",
+      "source": "The Hindu",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Racing horses, galloping migration | From Jodhpur to Japan",
+      "hook": "Hundreds of young men from Jodhpur and its surrounding villages in Rajasthan are turning horse-training into a global economic opportunity and a passport to a better life. Pop-up communities...",
+      "takeaways": [
+        "Serish Nanisetti tracks the trend.",
+        "Pop-up communities of these legendary horse-whisperers can be spotted in Japan, New Zealand, England, Germany, and West Asian countries.",
+        "Hundreds of young men from Jodhpur and its surrounding villages in Rajasthan are turning horse-training into a global economic opportunity and a"
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.thehindu.com/news/national/racing-horses-galloping-migration-from-jodhpur-to-japan/article71857220.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/f9or4i/article71857250.ece/alternates/LANDSCAPE_1200/Hyderabad%20Race%20Course%2007.jpg",
+      "relatedModelId": "mm-asymmetric-barbell",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-0-20261226-6",
       "edition": "morning",
       "category": "India",
       "source": "Mint",
-      "pubDate": "Dec 26, 2026",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "\u2018Sick after the first night\u2019: Entrepreneur slams Goa's expensive taxis, poor hotel conditions and contaminated",
+      "hook": "LawSikho CEO Ramanuj Mukherjee criticised Goa\u2019s tourism infrastructure after a recent visit, citing costly taxis, poor hotel conditions and suspected sewage contamination at beaches.&nbsp;",
+      "takeaways": [
+        "LawSikho CEO Ramanuj Mukherjee criticised Goa\u2019s tourism infrastructure after a recent visit, citing costly taxis, poor hotel conditions and suspe",
+        "Reported by Mint on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/news/trends/sick-after-the-first-night-entrepreneur-slams-goas-expensive-taxis-poor-hotel-conditions-and-contaminated-beaches-11798271350827.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Goa_1798271627894_I0zi_1798271642125_dwsF_ab146237-14af-48b4-956d-2a7378d6594c_7xM0.jpg",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-1-20261226-7",
+      "edition": "evening",
+      "category": "India",
+      "source": "Mint",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "'We are open': Ashwini Vaishnaw on criminal punishment against online platforms, calls for algorithm transpare",
+      "hook": "Asked if the algorithm model was fundamentally a problem, Union Minister Ashwini Vaishnaw agreed, saying that it's because \u201cthe entire algorithm, the recommendation systems, are basically de...",
+      "takeaways": [
+        "Asked if the algorithm model was fundamentally a problem, Union Minister Ashwini Vaishnaw agreed, saying that it's because \u201cthe entire algorithm",
+        "Reported by Mint on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/news/india/we-are-open-ashwini-vaishnaw-on-criminal-punishment-against-online-platforms-calls-for-algorithm-transparency-11798263525845.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PTI12-24-2026-000446B-0_1798263567192_L5hK_1798263574028_XpwT_7fa4297c-63aa-4bd0-80fa-1e10b523634a_bGUH.jpg",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-2-20261226-8",
+      "edition": "morning",
+      "category": "India",
+      "source": "Mint",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
       "title": "Meghalaya rat-hole coal mine blast: At least 8 people from Assam feared dead, several trapped | What we know s",
       "hook": "At least eight workers from Assam are feared dead after an explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills district. While Assam officials have reported casualti...",
       "takeaways": [
-        "At least eight workers from Assam are feared dead after an explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills dist",
-        "Relevant to Indian builders, operators, and investors.",
-        "Tap Read Original below for full coverage."
+        "While Assam officials have reported casualties, Meghalaya Police say no bodies have been recovered and the death toll remains unverified.",
+        "At least eight workers from Assam are feared dead after an explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills district."
       ],
-      "whyItMatters": "Tracking India-specific policy, infra, and capital shifts early compounds decision quality.",
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
       "sourceUrl": "https://www.livemint.com/news/india/meghalaya-rat-hole-coal-mine-blast-at-least-8-people-from-assam-feared-dead-several-trapped-what-we-know-so-far-11798262192807.html",
       "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/2-0-376877637-coal-0_1680527205278_1798263001050_RMX4_6403d713-50a0-464c-b645-fac9b0b61be1_pVNK.jpg",
       "relatedModelId": "mm-map-territory",
       "quiz": {
-        "question": "Why track local policy & infrastructure shifts alongside global tech news?",
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
-          "Local rails and policy create asymmetric domestic opportunities",
+          "Domestic policy, governance, and capital flows directly shape outcomes",
           "Global trends apply identically everywhere",
           "Local execution constraints rarely matter"
         ],
         "correctIndex": 0,
-        "explanation": "Domestic policy and digital rails directly shape unit economics and distribution."
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
       }
     },
     {
-      "id": "in-0-20261226-2",
-      "edition": "morning",
+      "id": "in-3-20261226-9",
+      "edition": "evening",
       "category": "India",
       "source": "Mint",
-      "pubDate": "Dec 26, 2026",
-      "title": "Chandigarh Election Result 2026: Who is winning?",
-      "hook": "",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "IMD forecast weather today, December 26: Heavy snowfall, rain and fog predicted; check affected states",
+      "hook": "An active western disturbance is expected to bring heavy rain, snowfall and possible hailstorms to parts of northern India through December 29, with the strongest activity forecast for Decem...",
       "takeaways": [
-        "Key Indian market & policy development.",
-        "Relevant to Indian builders, operators, and investors.",
-        "Tap Read Original below for full coverage."
+        "An active western disturbance is expected to bring heavy rain, snowfall and possible hailstorms to parts of northern India through December 29, w",
+        "Reported by Mint on Dec 26, 2026."
       ],
-      "whyItMatters": "Tracking India-specific policy, infra, and capital shifts early compounds decision quality.",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/new-updates/chandigarh-election-result-2026-bjp-vs-congress-vs-aap-who-is-winning-mc-nagar-nigam-chunav-check-full-winner-list/articleshow/137053805.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1080&q=80",
-      "relatedModelId": "mm-map-territory",
-      "quiz": {
-        "question": "Why track local policy & infrastructure shifts alongside global tech news?",
-        "options": [
-          "Local rails and policy create asymmetric domestic opportunities",
-          "Global trends apply identically everywhere",
-          "Local execution constraints rarely matter"
-        ],
-        "correctIndex": 0,
-        "explanation": "Domestic policy and digital rails directly shape unit economics and distribution."
-      }
-    },
-    {
-      "id": "in-1-20261226-3",
-      "edition": "morning",
-      "category": "India",
-      "source": "Mint",
-      "pubDate": "Dec 26, 2026",
-      "title": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
-      "hook": "",
-      "takeaways": [
-        "Key Indian market & policy development.",
-        "Relevant to Indian builders, operators, and investors.",
-        "Tap Read Original below for full coverage."
-      ],
-      "whyItMatters": "Tracking India-specific policy, infra, and capital shifts early compounds decision quality.",
-      "sourceUrl": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-26-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137054515.cms",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1080&q=80",
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/news/india/imd-forecast-weather-today-december-26-heavy-snowfall-rain-and-fog-predicted-check-affected-states-11798255195033.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/snowfall_1798255640490_prOX_1798255648144_rvsZ_c4c70e87-a22f-450f-a457-ef5c7276bd4d_DY69.jpg",
       "relatedModelId": "mm-base-rates",
       "quiz": {
-        "question": "Why track local policy & infrastructure shifts alongside global tech news?",
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
         "options": [
-          "Local rails and policy create asymmetric domestic opportunities",
+          "Domestic policy, governance, and capital flows directly shape outcomes",
           "Global trends apply identically everywhere",
           "Local execution constraints rarely matter"
         ],
         "correctIndex": 0,
-        "explanation": "Domestic policy and digital rails directly shape unit economics and distribution."
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-4-20261226-10",
+      "edition": "morning",
+      "category": "India",
+      "source": "Mint",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "Amazon leads H-1B approval for new employment with 6,000 petitions among 25 companies: Check full list",
+      "hook": "Amazon topped H-1B approvals for new employment among 25 major US companies in FY26, while Google, Infosys and TCS also recorded significant gains. The NFAP report highlights changing approv...",
+      "takeaways": [
+        "Amazon topped H-1B approvals for new employment among 25 major US companies in FY26, while Google, Infosys and TCS also recorded significant gain",
+        "The NFAP report highlights changing approval trends, denial rates and the growing role of smaller employers."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/news/india/amazon-leads-h-1b-approval-for-new-employment-with-6-000-petitions-among-25-companies-check-full-list-11798248589231.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/H-1B_visa_approvals_AI_image_1798249210678_Rdea_1798249210839_w5mO_e98aadc9-f6ea-4440-8cce-de47aa24724f_7tvz.jpg",
+      "relatedModelId": "mm-base-rates",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-5-20261226-11",
+      "edition": "evening",
+      "category": "India",
+      "source": "Mint",
+      "pubDate": "India Current Affairs \u2022 Dec 26, 2026",
+      "title": "More than 400 US flights canceled, thousands left without power as storms stretch into Christmas Day: Report",
+      "hook": "Holiday air travel was affected as airlines worked to get back on track after disruptions the day before. Bad weather complicated the journeys of more than 121 million people expected to tra...",
+      "takeaways": [
+        "Bad weather complicated the journeys of more than 121 million people expected to travel before and after Christmas.",
+        "Holiday air travel was affected as airlines worked to get back on track after disruptions the day before."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/news/world/more-than-400-us-flights-canceled-thousands-left-without-power-as-storms-stretch-into-christmas-day-report-11798248216611.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/storm_1798248323422_r38b_1798248323561_VkOB_1e0e2107-302b-4f07-8eb1-d33d2a11db8b_B6kd.jpg",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-0-20261226-12",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "ET Markets",
+      "pubDate": "Dec 26, 2026",
+      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "hook": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
+      "takeaways": [
+        "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging",
+        "Reported by ET Markets on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-1-20261226-13",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "ET Markets",
+      "pubDate": "Dec 26, 2026",
+      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+      "hook": "Here are the biggest laggards that have dragged the index down this year.",
+      "takeaways": [
+        "Here are the biggest laggards that have dragged the index down this year.",
+        "Reported by ET Markets on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-2-20261226-14",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "ET Markets",
+      "pubDate": "Dec 26, 2026",
+      "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "hook": "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+      "takeaways": [
+        "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+        "Reported by ET Markets on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-3-20261226-15",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "ET Markets",
+      "pubDate": "Dec 26, 2026",
+      "title": "EM stocks, currencies gain as US-China trade truce extended",
+      "hook": "Emerging-market stocks and currencies rallied after an extension of the US-China trade truce eased global-commerce fears. MSCI\u2019s emerging-market index gained 1%, while Taiwan\u2019s shares rose 2...",
+      "takeaways": [
+        "A weaker dollar lifted currencies, with the yuan reaching its highest level since July 2022.",
+        "MSCI\u2019s emerging-market index gained 1%, while Taiwan\u2019s shares rose 2% on technology strength.",
+        "SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-base-rates",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-4-20261226-16",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "ET Markets",
+      "pubDate": "Dec 26, 2026",
+      "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+      "hook": "Wall Street\u2019s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut ra...",
+      "takeaways": [
+        "Wall Street\u2019s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment.",
+        "Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&P 500 targets tied to earnings, valuations a",
+        "Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and reshape portfolios across bonds"
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "Lu Wang",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-goodharts-law",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-5-20261226-17",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "ET Markets",
+      "pubDate": "Dec 26, 2026",
+      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+      "hook": "Here are the 10 biggest Nifty gainers of 2026.",
+      "takeaways": [
+        "Here are the 10 biggest Nifty gainers of 2026.",
+        "Reported by ET Markets on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-0-20261226-18",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Mint",
+      "pubDate": "Dec 26, 2026",
+      "title": "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels ",
+      "hook": "Nifty prediction for Monday by experts: Stock market experts said that the Nifty index breached its four-week consolidation range of 25,500\u201326,000 and clsed below 20 DMA. Experts said that N...",
+      "takeaways": [
+        "Experts said that Nifty may fall up to 25,000 in short-term, while resistance is at 25,500.",
+        "Nifty prediction for Monday by experts: Stock market experts said that the Nifty index breached its four-week consolidation range of 25,500\u201326,00"
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Nifty_Prediction_Monday_Dec_28_1798267907402_cRUp_1798267915656_xoPR_e91a03aa-e118-4fc1-9d0b-33d2b69d890e_9DEy.png",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-1-20261226-19",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "Mint",
+      "pubDate": "Dec 26, 2026",
+      "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happen",
+      "hook": "Karur Vysya Bank has restored its DLite mobile banking app after briefly suspending services over suspicious IP activity. The bank says it blocked the identified IPs, is monitoring the situa...",
+      "takeaways": [
+        "Karur Vysya Bank has restored its DLite mobile banking app after briefly suspending services over suspicious IP activity.",
+        "The bank says it blocked the identified IPs, is monitoring the situation, and found no material impact on banking operations."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/karur_vysya_1798265075250_cwh9_1798265075830_00la_2e0d6705-2aef-4f3d-841c-faf8719e3cf5_SiYM.png",
+      "relatedModelId": "mm-attention-residue",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-2-20261226-20",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Mint",
+      "pubDate": "Dec 26, 2026",
+      "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns",
+      "hook": "Transline Technologies IPO date: The mainboard issue is set to open on 28 December 2026, and will remain open until 30 Ddecember 2026",
+      "takeaways": [
+        "Transline Technologies IPO date: The mainboard issue is set to open on 28 December 2026, and will remain open until 30 Ddecember 2026",
+        "Reported by Mint on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Transline_Technologies_IPO_date_review_price_news_1798262663106_iyeM_1798262663237_9gLI_7cf9ae07-e029-498f-9fe7-d9900a49efa4_ONbA.png",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-3-20261226-21",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "Mint",
+      "pubDate": "Dec 26, 2026",
+      "title": "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
+      "hook": "Investors will watch whether Berkshire Hathaway becomes a sustained net buyer of stocks, increases buybacks and reduces its cash balance below $350 billion.&nbsp;",
+      "takeaways": [
+        "Investors will watch whether Berkshire Hathaway becomes a sustained net buyer of stocks, increases buybacks and reduces its cash balance below $3",
+        "Reported by Mint on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/can-greg-abel-recreate-buffetts-market-bottom-signal-what-berkshires-357-billion-cash-pile-tells-investors-11798258116779.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/dd_w_1746454061198_1798262280060_QNn0_063816d2-220a-4cc5-836f-f1a6e1c01968_l0o4.jpg",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-4-20261226-22",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Mint",
+      "pubDate": "Dec 26, 2026",
+      "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and oth",
+      "hook": "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard offerings: Oswal Cables, Shriram Food Industries and Transline Technologies.&nbsp...",
+      "takeaways": [
+        "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard offerings: Oswal Cables, Shriram Foo",
+        "Reported by Mint on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/gagg_1798261284279_V4ep_1798261294871_hlPV_3c8e675b-2806-451d-b7dc-4b8fd687a381_wkTC.png",
+      "relatedModelId": "mm-asymmetric-barbell",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "in-5-20261226-23",
+      "edition": "evening",
+      "category": "Markets",
+      "source": "Mint",
+      "pubDate": "Dec 26, 2026",
+      "title": "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, S",
+      "hook": "Stock market outlook: Mehul Kothari of Anand Rathi believes the near-term outlook remains cautious",
+      "takeaways": [
+        "Stock market outlook: Mehul Kothari of Anand Rathi believes the near-term outlook remains cautious",
+        "Reported by Mint on Dec 26, 2026."
+      ],
+      "whyItMatters": "Tracking Indian policy, governance, and market shifts early sharpens both civic and capital decisions.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Mehul_Kothari_Anand_Rathi_Stock_Recommendations_1798257672125_X6lt_1798257672271_G08c_e0f71df6-123a-46aa-b852-40a0577a5e2d_vVJr.png",
+      "relatedModelId": "mm-second-order",
+      "quiz": {
+        "question": "Why track local Indian current affairs & policy shifts alongside global tech news?",
+        "options": [
+          "Domestic policy, governance, and capital flows directly shape outcomes",
+          "Global trends apply identically everywhere",
+          "Local execution constraints rarely matter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Domestic policy, liquidity, and governance cycles drive local outcomes."
+      }
+    },
+    {
+      "id": "ca-world-0-20261226",
+      "edition": "morning",
+      "category": "World",
+      "source": "Reuters",
+      "pubDate": "Current Affairs \u2022 Dec 26, 2026",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "hook": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+      "takeaways": [
+        "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+        "Global current affairs update (Dec 26, 2026)."
+      ],
+      "whyItMatters": "Global policy and geopolitical shifts ripple quickly into energy, trade, and currency markets.",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "Why follow global current affairs alongside local market news?",
+        "options": [
+          "Geopolitical shifts directly move energy, shipping, and currency flows",
+          "Global events never affect domestic markets",
+          "Headlines replace long-term strategy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Macro and geopolitical developments shape supply chains, rates, and capital flows."
+      }
+    },
+    {
+      "id": "ca-world-1-20261226",
+      "edition": "evening",
+      "category": "World",
+      "source": "Reuters",
+      "pubDate": "Current Affairs \u2022 Dec 26, 2026",
+      "title": "China warns of global economic chaos over US chip law",
+      "hook": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "takeaways": [
+        "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "Global current affairs update (Dec 26, 2026)."
+      ],
+      "whyItMatters": "Global policy and geopolitical shifts ripple quickly into energy, trade, and currency markets.",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "relatedModelId": "mm-compounding-flywheel",
+      "quiz": {
+        "question": "Why follow global current affairs alongside local market news?",
+        "options": [
+          "Geopolitical shifts directly move energy, shipping, and currency flows",
+          "Global events never affect domestic markets",
+          "Headlines replace long-term strategy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Macro and geopolitical developments shape supply chains, rates, and capital flows."
       }
     },
     {
@@ -120,15 +929,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "hook": "Trending among builders today with 1917 points and 694 technical comments.",
+      "hook": "Trending among builders today with 1920 points and 694 technical comments.",
       "takeaways": [
-        "Community signal: 1917 upvotes from engineers and founders.",
+        "Community signal: 1920 upvotes from engineers and founders.",
         "Active discussion (694 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -148,15 +957,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Freenet 1.0",
-      "hook": "Trending among builders today with 978 points and 335 technical comments.",
+      "hook": "Trending among builders today with 994 points and 336 technical comments.",
       "takeaways": [
-        "Community signal: 978 upvotes from engineers and founders.",
-        "Active discussion (335 comments) debating real-world trade-offs.",
+        "Community signal: 994 upvotes from engineers and founders.",
+        "Active discussion (336 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://freenet.org/about/news/freenet-1-0/",
-      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -176,15 +985,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "The Grug Brained Developer (2022)",
-      "hook": "Trending among builders today with 630 points and 199 technical comments.",
+      "hook": "Trending among builders today with 634 points and 201 technical comments.",
       "takeaways": [
-        "Community signal: 630 upvotes from engineers and founders.",
-        "Active discussion (199 comments) debating real-world trade-offs.",
+        "Community signal: 634 upvotes from engineers and founders.",
+        "Active discussion (201 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://grugbrain.dev/",
-      "imageUrl": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -204,15 +1013,15 @@
       "source": "Hacker News",
       "pubDate": "Dec 26, 2026",
       "title": "Found a backdoor on my NixOS laptop",
-      "hook": "Trending among builders today with 561 points and 457 technical comments.",
+      "hook": "Trending among builders today with 564 points and 459 technical comments.",
       "takeaways": [
-        "Community signal: 561 upvotes from engineers and founders.",
-        "Active discussion (457 comments) debating real-world trade-offs.",
+        "Community signal: 564 upvotes from engineers and founders.",
+        "Active discussion (459 comments) debating real-world trade-offs.",
         "Tap Read Original below to inspect the primary source directly."
       ],
       "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
       "sourceUrl": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-first-principles",
       "quiz": {
         "question": "Why is tracking primary builder discussions useful for operators?",
@@ -226,17 +1035,129 @@
       }
     },
     {
-      "id": "pod-npr-planet-money-20261226",
-      "edition": "evening",
+      "id": "hn-51050669",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Hacker News",
+      "pubDate": "Dec 26, 2026",
+      "title": "Inference Cooperative",
+      "hook": "Trending among builders today with 357 points and 119 technical comments.",
+      "takeaways": [
+        "Community signal: 357 upvotes from engineers and founders.",
+        "Active discussion (119 comments) debating real-world trade-offs.",
+        "Tap Read Original below to inspect the primary source directly."
+      ],
+      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
+      "sourceUrl": "https://docs.inference.coop/",
+      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-first-principles",
+      "quiz": {
+        "question": "Why is tracking primary builder discussions useful for operators?",
+        "options": [
+          "It surfaces early technical & adoption shifts before mainstream consensus",
+          "It replaces talking to customers",
+          "It guarantees zero market risk"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
+      }
+    },
+    {
+      "id": "hn-51053147",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Hacker News",
+      "pubDate": "Dec 26, 2026",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "hook": "Trending among builders today with 344 points and 556 technical comments.",
+      "takeaways": [
+        "Community signal: 344 upvotes from engineers and founders.",
+        "Active discussion (556 comments) debating real-world trade-offs.",
+        "Tap Read Original below to inspect the primary source directly."
+      ],
+      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51053147",
+      "imageUrl": "https://images.unsplash.com/photo-1461360370896-922624d12a74?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-first-principles",
+      "quiz": {
+        "question": "Why is tracking primary builder discussions useful for operators?",
+        "options": [
+          "It surfaces early technical & adoption shifts before mainstream consensus",
+          "It replaces talking to customers",
+          "It guarantees zero market risk"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
+      }
+    },
+    {
+      "id": "hn-51053188",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Hacker News",
+      "pubDate": "Dec 26, 2026",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "hook": "Trending among builders today with 341 points and 217 technical comments.",
+      "takeaways": [
+        "Community signal: 341 upvotes from engineers and founders.",
+        "Active discussion (217 comments) debating real-world trade-offs.",
+        "Tap Read Original below to inspect the primary source directly."
+      ],
+      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
+      "sourceUrl": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "Why is tracking primary builder discussions useful for operators?",
+        "options": [
+          "It surfaces early technical & adoption shifts before mainstream consensus",
+          "It replaces talking to customers",
+          "It guarantees zero market risk"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
+      }
+    },
+    {
+      "id": "hn-51054158",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Hacker News",
+      "pubDate": "Dec 26, 2026",
+      "title": "End of an Era",
+      "hook": "Trending among builders today with 299 points and 269 technical comments.",
+      "takeaways": [
+        "Community signal: 299 upvotes from engineers and founders.",
+        "Active discussion (269 comments) debating real-world trade-offs.",
+        "Tap Read Original below to inspect the primary source directly."
+      ],
+      "whyItMatters": "High-signal builder discussions often surface platform shifts weeks before mainstream media.",
+      "sourceUrl": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-first-principles",
+      "quiz": {
+        "question": "Why is tracking primary builder discussions useful for operators?",
+        "options": [
+          "It surfaces early technical & adoption shifts before mainstream consensus",
+          "It replaces talking to customers",
+          "It guarantees zero market risk"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practitioner discussions reveal real-world constraints and emerging tools early."
+      }
+    },
+    {
+      "id": "pod-npr-planet-money-0-20261226",
+      "edition": "morning",
       "category": "Markets",
       "source": "Podcasts",
       "pubDate": "NPR Planet Money \u2022 Dec 26, 2026",
       "title": "The most economic holiday movie (Classic)",
       "hook": "Go to: donate.npr.org to give to NPR plus.npr.org to join NPR+ for bonus episodes. Hee-haw! Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 classic 'It...",
       "takeaways": [
-        "Go to: donate.npr.org to give to NPR plus.npr.org to join NPR+ for bonus episodes.",
-        "Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 classic 'It's A Wonderful Life' with some very Planet Money commentary celebrating that this just might be the most economic holiday movie of all time.",
-        "Get ready for: CPI adjustments, how a copyright lapse helped make the film more popular, and what exactly a 'Building and Loan' is and more."
+        "(Note: This episode originally ran in 2023 .) Mentioned in this episode: - The cost of free donuts - The Indicator from Planet Money where Kenny",
+        "Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 classic 'It's A Wonderful Life' with some very Planet Mone",
+        "(Why not click follow on Planet Money in this app right now too while you\u2019re at it.) Read: - Our weekly longform Planet Money newsletter - Our we"
       ],
       "whyItMatters": "Distilled from NPR Planet Money so you get the core thesis in 60 seconds instead of 45 minutes.",
       "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6090506/wonderful-life-bank-run-movie-club",
@@ -254,22 +1175,134 @@
       }
     },
     {
-      "id": "pod-a16z-podcast-20261226",
+      "id": "pod-npr-planet-money-1-20261226",
       "edition": "evening",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "NPR Planet Money \u2022 Dec 26, 2026",
+      "title": "The Santa Suit (update)",
+      "hook": "This old lawsuit turned out to predict a lot about how business would behave in 2026. The fight was over the following: Are Santa suits clothing? This is a serious question that affects all ...",
+      "takeaways": [
+        "We did a show in 2015 about this case.",
+        "This old lawsuit turned out to predict a lot about how business would behave in 2026.",
+        "(Note: A version of this episode originally ran in 2015 .) Read: Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life Our"
+      ],
+      "whyItMatters": "Distilled from NPR Planet Money so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F90%2F1334ecb5456fa908531d79da3761%2Fa23312d6-f480-4231-991b-c1ebe9675605.png",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from NPR Planet Money?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-npr-planet-money-2-20261226",
+      "edition": "morning",
+      "category": "Markets",
+      "source": "Podcasts",
+      "pubDate": "NPR Planet Money \u2022 Dec 26, 2026",
+      "title": "Beware: the skincare sales trap",
+      "hook": "This episode is a warning for holiday shoppers. If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French ...",
+      "takeaways": [
+        "If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French nam",
+        "Read: - Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life - Our weekly longform Planet Money newsletter - Our weekly In",
+        "Learn more at plus.npr.org ."
+      ],
+      "whyItMatters": "Distilled from NPR Planet Money so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2Fc3%2F72ca2050424f8202a6fa4d1c1191%2Fde108d91-f6de-4519-8671-08bf39bd802a.png",
+      "relatedModelId": "mm-chestertons-fence",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from NPR Planet Money?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-a16z-podcast-0-20261226",
+      "edition": "morning",
       "category": "Tech/AI",
       "source": "Podcasts",
       "pubDate": "a16z Podcast \u2022 Dec 26, 2026",
       "title": "REPLAY: Inside Apple Software Design [2019]",
       "hook": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple devel...",
       "takeaways": [
-        "How do you make typing on glass feel natural?",
-        "Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple developed software under Steve Jobs.",
-        "Ken takes us from the early days of building Safari to the first iPhone, describing how teams were organized, what it was like to demo for Jobs, and how Apple\u2019s secrecy shaped the way engineers collaborated."
+        "For more details please see a16z.com/disclosures.",
+        "a16z and its affiliates may maintain investments in the companies discussed.",
+        "Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple develo"
       ],
       "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
       "sourceUrl": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
       "imageUrl": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-base-rates",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-a16z-podcast-1-20261226",
+      "edition": "evening",
+      "category": "Tech/AI",
+      "source": "Podcasts",
+      "pubDate": "a16z Podcast \u2022 Dec 26, 2026",
+      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "hook": "What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, f...",
+      "takeaways": [
+        "For more details please see a16z.com/disclosures.",
+        "a16z and its affiliates may maintain investments in the companies discussed.",
+        "This conversation originally appeared on Starting Greatness and was cross-posted to the a16z feed."
+      ],
+      "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
+      "imageUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-occams-razor",
+      "quiz": {
+        "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
+        "options": [
+          "Captures the core thesis quickly and links to the full episode if you want depth",
+          "Replaces all primary thinking",
+          "Removes the need for active recall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fast synthesis helps you filter which full episodes deserve 45 minutes of your time."
+      }
+    },
+    {
+      "id": "pod-a16z-podcast-2-20261226",
+      "edition": "morning",
+      "category": "Tech/AI",
+      "source": "Podcasts",
+      "pubDate": "a16z Podcast \u2022 Dec 26, 2026",
+      "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "hook": "For this holiday replay, we\u2019re revisiting our 2022 conversation with Neal Stephenson, who coined the term \u201cmetaverse\u201d in Snow Crash three decades earlier and was then building Lamina1, a blo...",
+      "takeaways": [
+        "For more details please see a16z.com/disclosures.",
+        "a16z and its affiliates may maintain investments in the companies discussed.",
+        "For this holiday replay, we\u2019re revisiting our 2022 conversation with Neal Stephenson, who coined the term \u201cmetaverse\u201d in Snow Crash three decades"
+      ],
+      "whyItMatters": "Distilled from a16z Podcast so you get the core thesis in 60 seconds instead of 45 minutes.",
+      "sourceUrl": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea",
+      "imageUrl": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1080&q=80",
+      "relatedModelId": "mm-goodharts-law",
       "quiz": {
         "question": "What is the main advantage of reviewing a 60-second brief from a16z Podcast?",
         "options": [
@@ -366,6 +1399,198 @@
       }
     },
     {
+      "id": "wiki-mr-66131620",
+      "edition": "evening",
+      "category": "World",
+      "source": "Wikipedia",
+      "pubDate": "Dec 26, 2026",
+      "title": "Avengers: Doomsday",
+      "hook": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt ...",
+      "takeaways": [
+        "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel St",
+        "One of today's most-read background topics globally.",
+        "Useful context for connecting current events to foundational facts."
+      ],
+      "whyItMatters": "Checking foundational background prevents reacting to incomplete headlines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "What habit prevents misreading fast-moving headlines?",
+        "options": [
+          "Checking foundational background before reacting",
+          "Sharing headlines without reading context",
+          "Ignoring base rates"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grounding news in foundational context separates signal from noise."
+      }
+    },
+    {
+      "id": "wiki-mr-43373",
+      "edition": "evening",
+      "category": "World",
+      "source": "Wikipedia",
+      "pubDate": "Dec 26, 2026",
+      "title": "Clint Eastwood",
+      "hook": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959\u20131965), Eastwood rose to international fame with his...",
+      "takeaways": [
+        "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959\u20131965), East",
+        "One of today's most-read background topics globally.",
+        "Useful context for connecting current events to foundational facts."
+      ],
+      "whyItMatters": "Checking foundational background prevents reacting to incomplete headlines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "What habit prevents misreading fast-moving headlines?",
+        "options": [
+          "Checking foundational background before reacting",
+          "Sharing headlines without reading context",
+          "Ignoring base rates"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grounding news in foundational context separates signal from noise."
+      }
+    },
+    {
+      "id": "wiki-mr-613120",
+      "edition": "evening",
+      "category": "World",
+      "source": "Wikipedia",
+      "pubDate": "Dec 26, 2026",
+      "title": "Saturday night special",
+      "hook": "Saturday night special is a colloquial term in the United States and Canada for inexpensive, compact, small-caliber handguns made of poor-quality metal. Sometimes known as junk gun...",
+      "takeaways": [
+        "Saturday night special is a colloquial term in the United States and Canada for inexpensive, compact, small-caliber handguns made of poor-qu",
+        "One of today's most-read background topics globally.",
+        "Useful context for connecting current events to foundational facts."
+      ],
+      "whyItMatters": "Checking foundational background prevents reacting to incomplete headlines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saturday_night_special",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/R%C3%B6hm_RG-14_at_Regan_Presidential_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "relatedModelId": "mm-map-territory",
+      "quiz": {
+        "question": "What habit prevents misreading fast-moving headlines?",
+        "options": [
+          "Checking foundational background before reacting",
+          "Sharing headlines without reading context",
+          "Ignoring base rates"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grounding news in foundational context separates signal from noise."
+      }
+    },
+    {
+      "id": "wiki-fact-20261226-0",
+      "edition": "evening",
+      "category": "History",
+      "source": "Wikipedia",
+      "pubDate": "On This Day (2025)",
+      "title": "On This Day (2025): Israel recognises Somaliland as an independent state, becoming the first country",
+      "hook": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+      "takeaways": [
+        "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+        "Verified historical milestone from Wikipedia On This Day."
+      ],
+      "whyItMatters": "Surprising historical milestones sharpen your intuition for how fast technology and institutions change.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Israel-Somaliland_locator.svg/960px-Israel-Somaliland_locator.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "relatedModelId": "mm-base-rates",
+      "quiz": {
+        "question": "Why revisit surprising historical milestones regularly?",
+        "options": [
+          "They calibrate base rates on how fast industries and societies transform",
+          "They replace modern financial data",
+          "History never rhymes with modern cycles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Historical base rates keep forecasts grounded in how real-world change unfolds."
+      }
+    },
+    {
+      "id": "wiki-fact-20261226-1",
+      "edition": "evening",
+      "category": "History",
+      "source": "Wikipedia",
+      "pubDate": "On This Day (2015)",
+      "title": "On This Day (2015): A violent tornado moved through several suburbs of Dallas, United States, killin",
+      "hook": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
+      "takeaways": [
+        "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
+        "Verified historical milestone from Wikipedia On This Day."
+      ],
+      "whyItMatters": "Surprising historical milestones sharpen your intuition for how fast technology and institutions change.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/2015_Garland_tornado_over_highway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "relatedModelId": "mm-base-rates",
+      "quiz": {
+        "question": "Why revisit surprising historical milestones regularly?",
+        "options": [
+          "They calibrate base rates on how fast industries and societies transform",
+          "They replace modern financial data",
+          "History never rhymes with modern cycles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Historical base rates keep forecasts grounded in how real-world change unfolds."
+      }
+    },
+    {
+      "id": "wiki-fact-20261226-2",
+      "edition": "evening",
+      "category": "History",
+      "source": "Wikipedia",
+      "pubDate": "On This Day (2006)",
+      "title": "On This Day (2006): Two earthquakes off the southwest coast of Taiwan damaged submarine communicatio",
+      "hook": "Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.",
+      "takeaways": [
+        "Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting fin",
+        "Verified historical milestone from Wikipedia On This Day."
+      ],
+      "whyItMatters": "Surprising historical milestones sharpen your intuition for how fast technology and institutions change.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2006_Hengchun_earthquakes",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Taiwan_tectonics.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "relatedModelId": "mm-base-rates",
+      "quiz": {
+        "question": "Why revisit surprising historical milestones regularly?",
+        "options": [
+          "They calibrate base rates on how fast industries and societies transform",
+          "They replace modern financial data",
+          "History never rhymes with modern cycles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Historical base rates keep forecasts grounded in how real-world change unfolds."
+      }
+    },
+    {
+      "id": "wiki-fact-20261226-3",
+      "edition": "evening",
+      "category": "History",
+      "source": "Wikipedia",
+      "pubDate": "On This Day (2004)",
+      "title": "On This Day (2004): A major earthquake and tsunami devastated communities around the Indian Ocean, k",
+      "hook": "A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.",
+      "takeaways": [
+        "A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.",
+        "Verified historical milestone from Wikipedia On This Day."
+      ],
+      "whyItMatters": "Surprising historical milestones sharpen your intuition for how fast technology and institutions change.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/US_Navy_050102-N-9593M-040_A_village_near_the_coast_of_Sumatra_lays_in_ruin_after_the_Tsunami_that_struck_South_East_Asia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "relatedModelId": "mm-base-rates",
+      "quiz": {
+        "question": "Why revisit surprising historical milestones regularly?",
+        "options": [
+          "They calibrate base rates on how fast industries and societies transform",
+          "They replace modern financial data",
+          "History never rhymes with modern cycles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Historical base rates keep forecasts grounded in how real-world change unfolds."
+      }
+    },
+    {
       "id": "arxiv-ai-0-20261226",
       "edition": "evening",
       "category": "Science",
@@ -380,7 +1605,7 @@
       ],
       "whyItMatters": "Tracking open research papers highlights capabilities 6\u201312 months before commercial rollout.",
       "sourceUrl": "https://arxiv.org/abs/2612.39780",
-      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1080&q=80",
       "relatedModelId": "mm-goodharts-law",
       "quiz": {
         "question": "Why follow open-access preprints before commercial product launches?",

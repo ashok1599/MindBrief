@@ -153,6 +153,10 @@ class BriefReel {
 const Map<String, List<Color>> sourceGradients = {
   'Reuters': [Color(0xFF431407), Color(0xFF09090B)],
   'Mint': [Color(0xFF7C2D12), Color(0xFF09090B)],
+  'ET Markets': [Color(0xFF7F1D1D), Color(0xFF09090B)],
+  'The Hindu': [Color(0xFF1E3A8A), Color(0xFF09090B)],
+  'PIB India': [Color(0xFF713F12), Color(0xFF09090B)],
+  'BSE Filings': [Color(0xFF14532D), Color(0xFF09090B)],
   'First Round': [Color(0xFF1E3A8A), Color(0xFF09090B)],
   'Hacker News': [Color(0xFF7C2D12), Color(0xFF09090B)],
   'Podcasts': [Color(0xFF581C87), Color(0xFF09090B)],

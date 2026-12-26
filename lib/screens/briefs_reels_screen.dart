@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:url_launcher/url_launcher.dart';
 import 'package:bitewise/models/brief_reel.dart';
 import 'package:bitewise/services/brief_audio_service.dart';
 import 'package:bitewise/state/learning_state.dart';
@@ -159,6 +160,17 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
   }
 
   Future<void> _openOriginalSourceSheet(BriefReel reel) async {
+    final uri = Uri.tryParse(reel.sourceUrl);
+    if (uri != null && (uri.scheme == 'http' || uri.scheme == 'https')) {
+      try {
+        final launched = await launchUrl(
+          uri,
+          mode: LaunchMode.externalApplication,
+        );
+        if (launched) return;
+      } catch (_) {}
+    }
+    if (!mounted) return;
     await showModalBottomSheet<void>(
       context: context,
       backgroundColor: const Color(0xFF09090B),
@@ -686,45 +698,63 @@ class _BriefReelCardState extends State<_BriefReelCard> {
           ),
         ),
 
-        // Bottom-Anchored 3-Slide Reading Canvas
+        // Bottom-Anchored Frosted Editorial Reading Card
         Positioned(
-          left: 0,
-          right: 0,
-          bottom: 24,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              // Clear Reel Counter + Swipe Guide
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 72, 6),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Text(
-                      'Brief ${widget.reelNumber} of ${widget.totalReels}',
-                      style: TextStyle(
-                        color: Colors.white.withOpacity(0.6),
-                        fontSize: 11,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                    Text(
-                      'Swipe ↑ for next',
-                      style: TextStyle(
-                        color: Colors.white.withOpacity(0.55),
-                        fontSize: 11,
-                        fontWeight: FontWeight.w500,
-                      ),
-                    ),
-                  ],
+          left: 12,
+          right: 68,
+          bottom: 16,
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(0, 14, 0, 14),
+            decoration: BoxDecoration(
+              color: const Color(0xDE0C0C11),
+              borderRadius: BorderRadius.circular(22),
+              border: Border.all(color: Colors.white.withOpacity(0.12)),
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.black.withOpacity(0.45),
+                  blurRadius: 24,
+                  offset: const Offset(0, 10),
                 ),
-              ),
+              ],
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // Clear Reel Counter + First-Card Swipe Guide
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 0, 18, 8),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Text(
+                        'Brief ${widget.reelNumber} of ${widget.totalReels}',
+                        style: TextStyle(
+                          color: Colors.white.withOpacity(0.65),
+                          fontSize: 11,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                      if (widget.reelNumber == 1)
+                        Flexible(
+                          child: Text(
+                            'Swipe ↑ for next',
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              color: Colors.white.withOpacity(0.55),
+                              fontSize: 11,
+                              fontWeight: FontWeight.w500,
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
 
-              // Interactive 3-Step Self-Paced Pills (Hook · Takeaways · Why)
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 72, 12),
-                child: Row(
+                // Interactive 3-Step Self-Paced Pills (Hook · Takeaways · Why)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 0, 18, 10),
+                  child: Row(
                   children: [
                     for (final entry in const [
                       (0, 'Hook'),
@@ -800,7 +830,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
 
               // 3-Slide Carousel
               SizedBox(
-                height: 300,
+                height: 295,
                 child: PageView(
                   controller: _slideController,
                   onPageChanged: (i) => setState(() => _slideIndex = i),
@@ -809,7 +839,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                     Align(
                       alignment: Alignment.bottomLeft,
                       child: SingleChildScrollView(
-                        padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
+                        padding: const EdgeInsets.symmetric(horizontal: 18),
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisSize: MainAxisSize.min,
@@ -838,7 +868,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                           const SizedBox(height: 8),
                           Text(
                             widget.reel.hook,
-                            maxLines: widget.reel.intuitionHook != null ? 3 : 4,
+                            maxLines: widget.reel.intuitionHook != null ? 2 : 4,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
                               color: Color(0xFFE4E4E7),
@@ -871,7 +901,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                     Align(
                       alignment: Alignment.bottomLeft,
                       child: SingleChildScrollView(
-                        padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
+                        padding: const EdgeInsets.symmetric(horizontal: 18),
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisSize: MainAxisSize.min,
@@ -921,7 +951,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                     Align(
                       alignment: Alignment.bottomLeft,
                       child: SingleChildScrollView(
-                        padding: const EdgeInsets.fromLTRB(20, 0, 76, 0),
+                        padding: const EdgeInsets.symmetric(horizontal: 18),
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisSize: MainAxisSize.min,
@@ -1007,13 +1037,13 @@ class _BriefReelCardState extends State<_BriefReelCard> {
 
               // Subtle Source Attribution Footer
               Padding(
-                padding: const EdgeInsets.fromLTRB(20, 14, 72, 0),
+                padding: const EdgeInsets.fromLTRB(18, 12, 18, 0),
                 child: GestureDetector(
                   onTap: widget.onOpenSource,
                   child: Container(
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 10,
-                      vertical: 4,
+                      horizontal: 12,
+                      vertical: 6,
                     ),
                     decoration: BoxDecoration(
                       color: Colors.white.withOpacity(0.1),
@@ -1022,13 +1052,13 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                     ),
                     child: Text(
                       widget.reel.source == 'Podcasts'
-                          ? '🎙️ ${widget.reel.pubDate} • Listen ↗'
+                          ? '🎙️ ${widget.reel.pubDate} • Listen in Browser ↗'
                           : '${widget.reel.source} • ${widget.reel.pubDate} • Read Original ↗',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(
-                        color: Color(0xFFE4E4E7),
-                        fontSize: 11,
+                        color: Color(0xFFF4F4F5),
+                        fontSize: 11.5,
                         fontWeight: FontWeight.w600,
                       ),
                     ),
@@ -1036,6 +1066,7 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                 ),
               ),
             ],
+          ),
           ),
         ),
 
