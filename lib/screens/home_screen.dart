@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:bitewise/models/brief_reel.dart';
 import 'package:bitewise/screens/briefs_reels_screen.dart';
 import 'package:bitewise/screens/mental_models_screen.dart';
+import 'package:bitewise/screens/model_reader_screen.dart';
 import 'package:bitewise/state/learning_state.dart';
 import 'package:bitewise/widgets/mindbrief_logo.dart';
 
@@ -468,11 +469,57 @@ class _ProgressTab extends StatelessWidget {
             borderRadius: BorderRadius.circular(16),
             side: BorderSide(color: theme.colorScheme.outlineVariant),
           ),
-          child: SwitchListTile(
-            title: const Text('Daily Reminders (7 AM / 6 PM)'),
-            subtitle: Text('Notifies when a 3-day review is due • ${state.feedSyncLabel}'),
-            value: state.remindersEnabled,
-            onChanged: state.setRemindersEnabled,
+          child: Column(
+            children: [
+              SwitchListTile(
+                title: const Text('Daily Reminders (7 AM / 6 PM)'),
+                subtitle: Text(
+                  state.dueReviewBriefs.isEmpty
+                      ? 'Notifies when a 3-day review is due • ${state.feedSyncLabel}'
+                      : '${state.dueReviewBriefs.length} saved brief(s) ready for 3-day review (+35 XP)',
+                ),
+                value: state.remindersEnabled,
+                onChanged: state.setRemindersEnabled,
+              ),
+              if (state.remindersEnabled && state.spotlightModel != null)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
+                  child: Row(
+                    children: [
+                      const Icon(
+                        Icons.lightbulb_outline_rounded,
+                        size: 18,
+                        color: Colors.amber,
+                      ),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: Text(
+                          'Spotlight: ${state.spotlightModel!.title}',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: theme.textTheme.bodySmall?.copyWith(
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                      TextButton(
+                        onPressed: () {
+                          final model = state.spotlightModel!;
+                          Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => ModelReaderScreen(
+                                model: model,
+                                state: state,
+                              ),
+                            ),
+                          );
+                        },
+                        child: const Text('Master (+25 XP)'),
+                      ),
+                    ],
+                  ),
+                ),
+            ],
           ),
         ),
         const SizedBox(height: 20),

@@ -9,8 +9,16 @@ class BriefAudioService {
     BriefReel reel, {
     void Function()? onDone,
   }) {
-    final script =
-        '${reel.category.label}. ${reel.title}. ${reel.hook} Why it matters: ${reel.whyItMatters}';
+    final parts = <String>[
+      '${reel.category.label}. ${reel.title}.',
+      reel.hook,
+      ...reel.takeaways,
+      'Why it matters: ${reel.whyItMatters}',
+    ];
+    final script = parts
+        .map((p) => p.trim())
+        .where((p) => p.isNotEmpty)
+        .join(' ');
     return impl.speakText(script, onDone: onDone);
   }
 

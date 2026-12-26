@@ -442,7 +442,8 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
                                       selected:
                                           widget.state.selectedBriefCategory ==
                                                   null &&
-                                              !widget.state.podcastsOnly,
+                                              !widget.state.podcastsOnly &&
+                                              !widget.state.researchOnly,
                                       onTap: () {
                                         widget.state.selectBriefCategory(null);
                                         _resetFeedPosition();
@@ -483,6 +484,14 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
                                           _resetFeedPosition();
                                         },
                                       ),
+                                    _QuickTopicChip(
+                                      label: '🔬 Research',
+                                      selected: widget.state.researchOnly,
+                                      onTap: () {
+                                        widget.state.selectResearchOnly();
+                                        _resetFeedPosition();
+                                      },
+                                    ),
                                   ],
                                 ),
                               ),
@@ -517,7 +526,7 @@ class _BriefsReelsScreenState extends State<BriefsReelsScreen> {
                               const SizedBox(width: 10),
                               Expanded(
                                 child: Text(
-                                  'Commute Audio • ${(_currentReelIndex + 1).clamp(1, reels.length)}/${reels.length}',
+                                  'Commute Audio • 100-word brief • ${(_currentReelIndex + 1).clamp(1, reels.length)}/${reels.length}',
                                   overflow: TextOverflow.ellipsis,
                                   style: const TextStyle(
                                     color: Colors.white,
@@ -891,57 +900,143 @@ class _BriefReelCardState extends State<_BriefReelCard> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                          Text(
-                            widget.reel.category.label.toUpperCase(),
-                            style: const TextStyle(
-                              color: Color(0xFFFCD34D),
-                              fontSize: 11,
-                              fontWeight: FontWeight.w700,
-                              letterSpacing: 1.0,
+                            Row(
+                              children: [
+                                Flexible(
+                                  child: Text(
+                                    '${widget.reel.source.toUpperCase()} • ${widget.reel.pubDate.toUpperCase()}',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(
+                                      color: Color(0xFFFCD34D),
+                                      fontSize: 10.5,
+                                      fontWeight: FontWeight.w700,
+                                      letterSpacing: 0.7,
+                                    ),
+                                  ),
+                                ),
+                              ],
                             ),
-                          ),
-                          const SizedBox(height: 4),
-                          Text(
-                            widget.reel.title,
-                            maxLines: widget.reel.intuitionHook != null ? 2 : 3,
-                            overflow: TextOverflow.ellipsis,
-                            style: const TextStyle(
-                              color: Color(0xFFF4F4F5),
-                              fontSize: 19,
-                              fontWeight: FontWeight.w800,
-                              height: 1.16,
-                            ),
-                          ),
-                          const SizedBox(height: 6),
-                          Text(
-                            widget.reel.hook,
-                            maxLines: widget.reel.intuitionHook != null ? 2 : null,
-                            overflow: widget.reel.intuitionHook != null
-                                ? TextOverflow.ellipsis
-                                : null,
-                            style: const TextStyle(
-                              color: Color(0xFFE4E4E7),
-                              fontSize: 14,
-                              height: 1.44,
-                            ),
-                          ),
-                          const SizedBox(height: 8),
-                          if (widget.reel.intuitionHook != null)
-                            _IntuitionCheckBox(
-                              hook: widget.reel.intuitionHook!,
-                              selected: widget.intuitionChoice,
-                              onSelect: widget.onAnswerIntuition,
-                            )
-                          else
+                            const SizedBox(height: 5),
                             Text(
-                              'Swipe left for takeaways →',
-                              style: TextStyle(
-                                color: Colors.white.withOpacity(0.5),
-                                fontSize: 11.5,
-                                fontWeight: FontWeight.w500,
+                              widget.reel.title,
+                              maxLines: widget.reel.intuitionHook != null ? 2 : 3,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                color: Color(0xFFF4F4F5),
+                                fontSize: 19.5,
+                                fontWeight: FontWeight.w800,
+                                height: 1.16,
                               ),
                             ),
-                        ],
+                            const SizedBox(height: 8),
+                            Container(
+                              padding: const EdgeInsets.only(left: 10),
+                              decoration: BoxDecoration(
+                                border: Border(
+                                  left: BorderSide(
+                                    color: grad.first.withOpacity(0.9),
+                                    width: 3,
+                                  ),
+                                ),
+                              ),
+                              child: Text(
+                                widget.reel.hook,
+                                maxLines:
+                                    widget.reel.intuitionHook != null ? 2 : 5,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(
+                                  color: Color(0xFFE4E4E7),
+                                  fontSize: 14,
+                                  height: 1.44,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(height: 10),
+                            if (widget.reel.intuitionHook != null)
+                              _IntuitionCheckBox(
+                                hook: widget.reel.intuitionHook!,
+                                selected: widget.intuitionChoice,
+                                onSelect: widget.onAnswerIntuition,
+                              )
+                            else ...[
+                              if (widget.relatedModel != null)
+                                Padding(
+                                  padding: const EdgeInsets.only(bottom: 8),
+                                  child: InkWell(
+                                    onTap: widget.onOpenModel,
+                                    borderRadius: BorderRadius.circular(10),
+                                    child: Container(
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 10,
+                                        vertical: 6,
+                                      ),
+                                      decoration: BoxDecoration(
+                                        color: Colors.white.withOpacity(0.07),
+                                        borderRadius: BorderRadius.circular(10),
+                                        border: Border.all(
+                                          color: Colors.white12,
+                                        ),
+                                      ),
+                                      child: Row(
+                                        mainAxisSize: MainAxisSize.min,
+                                        children: [
+                                          const Icon(
+                                            Icons.psychology_alt_rounded,
+                                            size: 15,
+                                            color: Color(0xFFA5B4FC),
+                                          ),
+                                          const SizedBox(width: 6),
+                                          Flexible(
+                                            child: Text(
+                                              'Mental Lens: ${widget.relatedModel!.title}',
+                                              maxLines: 1,
+                                              overflow: TextOverflow.ellipsis,
+                                              style: const TextStyle(
+                                                color: Color(0xFFC7D2FE),
+                                                fontSize: 11.5,
+                                                fontWeight: FontWeight.w600,
+                                              ),
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              InkWell(
+                                onTap: () {
+                                  if (_slideController.hasClients) {
+                                    _slideController.animateToPage(
+                                      1,
+                                      duration:
+                                          const Duration(milliseconds: 240),
+                                      curve: Curves.easeOutCubic,
+                                    );
+                                  }
+                                },
+                                borderRadius: BorderRadius.circular(999),
+                                child: Container(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 12,
+                                    vertical: 6,
+                                  ),
+                                  decoration: BoxDecoration(
+                                    color: Colors.white.withOpacity(0.1),
+                                    borderRadius: BorderRadius.circular(999),
+                                  ),
+                                  child: const Text(
+                                    'Read 100-Word Brief →',
+                                    style: TextStyle(
+                                      color: Colors.white,
+                                      fontSize: 12,
+                                      fontWeight: FontWeight.w700,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ],
                         ),
                       ),
                     ),

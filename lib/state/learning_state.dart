@@ -57,6 +57,7 @@ class LearningState extends ChangeNotifier {
   BriefEdition _briefEdition;
   BriefCategory? _selectedBriefCategory;
   bool _podcastsOnly = false;
+  bool _researchOnly = false;
 
   List<MicroLesson> get allLessons => List.unmodifiable(_lessons);
   int get dailyGoalXp => _dailyGoalXp;
@@ -133,6 +134,7 @@ class LearningState extends ChangeNotifier {
   BriefEdition get briefEdition => _briefEdition;
   BriefCategory? get selectedBriefCategory => _selectedBriefCategory;
   bool get podcastsOnly => _podcastsOnly;
+  bool get researchOnly => _researchOnly;
   Map<String, bool> get briefSources => Map.unmodifiable(_briefSources);
   int get completedBriefCount => _completedBriefIds.length;
   int get savedBriefCount => _savedBriefTimes.length;
@@ -152,6 +154,20 @@ class LearningState extends ChangeNotifier {
   int get masteredModelCount => mentalModels
       .where((m) => _completedBriefIds.contains(m.id))
       .length;
+
+  List<BriefReel> get dueReviewBriefs => savedBriefs
+      .where((r) => isBriefReviewDue(r.id))
+      .toList();
+
+  BriefReel? get spotlightModel {
+    final models = mentalModels;
+    if (models.isEmpty) return null;
+    final unmastered =
+        models.where((m) => !_completedBriefIds.contains(m.id)).toList();
+    final pool = unmastered.isNotEmpty ? unmastered : models;
+    final daySeed = DateTime.now().difference(DateTime(2026, 1, 1)).inDays;
+    return pool[daySeed.abs() % pool.length];
+  }
 
   Future<void> loadPersistedState() async {
     if (_loadedFromDisk) return;
@@ -343,6 +359,12 @@ class LearningState extends ChangeNotifier {
       if (_podcastsOnly) {
         return reel.source == 'Podcasts';
       }
+      if (_researchOnly) {
+        return reel.id.startsWith('paper-') ||
+            reel.id.startsWith('arxiv-') ||
+            reel.source == 'OpenAlex Research' ||
+            reel.pubDate.startsWith('Research •');
+      }
       if (_selectedBriefCategory != null) {
         return reel.category == _selectedBriefCategory;
       }
@@ -368,6 +390,7 @@ class LearningState extends ChangeNotifier {
     _briefEdition = edition;
     _selectedBriefCategory = null;
     _podcastsOnly = false;
+    _researchOnly = false;
     notifyListeners();
     _persistState();
   }
@@ -375,11 +398,20 @@ class LearningState extends ChangeNotifier {
   void selectBriefCategory(BriefCategory? category) {
     _selectedBriefCategory = category;
     _podcastsOnly = false;
+    _researchOnly = false;
     notifyListeners();
   }
 
   void selectPodcastsOnly() {
     _podcastsOnly = true;
+    _researchOnly = false;
+    _selectedBriefCategory = null;
+    notifyListeners();
+  }
+
+  void selectResearchOnly() {
+    _researchOnly = true;
+    _podcastsOnly = false;
     _selectedBriefCategory = null;
     notifyListeners();
   }
